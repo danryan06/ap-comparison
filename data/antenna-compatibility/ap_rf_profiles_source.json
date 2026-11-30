@@ -2,8 +2,279 @@
   "schema_name": "apcomparison.external-antenna-profiles-source",
   "schema_version": "1.0.0",
   "description": "Maintainer-authored RF interface profiles for external-capable APs. Public consumers must use exports/antenna-compatibility/v1/ap-profiles.json.",
-  "profile_count": 48,
+  "profile_count": 73,
   "profiles": [
+    {
+      "ap_id": "alcatel-lucent:ap1322",
+      "hardware_profile_id": "alcatel-lucent:ap1322",
+      "vendor": "Alcatel-Lucent",
+      "model": "AP1322",
+      "display_name": "Alcatel-Lucent AP1322",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five",
+                  "count": 2,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "alcatel-lucent-ap1322-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "alcatel-lucent-ap1322-datasheet",
+          "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+          "title": "Alcatel-Lucent AP1322 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Alcatel-Lucent",
+        "model": "AP1322",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× RP-SMA female (ANT0-ANT1 dual-band, ANT2-ANT3 5 GHz)",
+        "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf"
+      },
+      "notes": "Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz.",
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      }
+    },
+    {
+      "ap_id": "alcatel-lucent:ap1362",
+      "hardware_profile_id": "alcatel-lucent:ap1362",
+      "vendor": "Alcatel-Lucent",
+      "model": "AP1362",
+      "display_name": "Alcatel-Lucent AP1362",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 6,
+              "rf_path_count": 6,
+              "path_groups": [
+                {
+                  "path_group_id": "five",
+                  "count": 4,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "two-four",
+                  "count": 2,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "alcatel-lucent-ap1362-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "alcatel-lucent-ap1362-datasheet",
+          "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
+          "title": "Alcatel-Lucent AP1362 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Alcatel-Lucent",
+        "model": "AP1362",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "6× N-type female (ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz), integrated 6KA lightning protection",
+        "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf"
+      },
+      "notes": "Datasheet: 6 N-type female connectors; ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz; integrated 6KA lightning protection.",
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      }
+    },
+    {
+      "ap_id": "alcatel-lucent:ap1542",
+      "hardware_profile_id": "alcatel-lucent:ap1542",
+      "vendor": "Alcatel-Lucent",
+      "model": "AP1542",
+      "display_name": "Alcatel-Lucent AP1542",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [
+                {
+                  "path_group_id": "two-four-five",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five-six",
+                  "count": 4,
+                  "bands": [
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "alcatel-lucent-ap1542-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "alcatel-lucent-ap1542-datasheet",
+          "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+          "title": "Alcatel-Lucent AP1542 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Alcatel-Lucent",
+        "model": "AP1542",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "8× RP-SMA female (4× 2.4/5 GHz, 4× 5/6 GHz)",
+        "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf"
+      },
+      "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz.",
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      }
+    },
     {
       "ap_id": "alcatel-lucent:ap1572",
       "hardware_profile_id": "alcatel-lucent:ap1572",
@@ -202,6 +473,156 @@
       }
     },
     {
+      "ap_id": "allied-telesis:tq7403",
+      "hardware_profile_id": "allied-telesis:tq7403",
+      "vendor": "Allied Telesis",
+      "model": "TQ7403",
+      "display_name": "Allied Telesis TQ7403",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "allied-telesis-tq7403-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "allied-telesis-tq7403-datasheet",
+          "url": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf",
+          "title": "Allied Telesis TQ7403 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Allied Telesis",
+        "model": "TQ7403",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "External antenna connectors (count and type not stated); two 2.4GHz/5GHz dual band external antennas ship in the box",
+        "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf"
+      },
+      "notes": "Quick installation guide: two 2.4GHz/5GHz dual band external antennas ship in the box. Connector family and the total connector count are not stated (the optional TQ0301 patch uses four cables), so the count of 2 reflects the shipped antennas only; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "arista:c-230e",
+      "hardware_profile_id": "arista:c-230e",
+      "vendor": "Arista",
+      "model": "C-230E",
+      "display_name": "Arista C-230E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 6,
+              "rf_path_count": 6,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "arista-c-230e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "arista-c-230e-datasheet",
+          "url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf",
+          "title": "Arista C-230E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Arista",
+        "model": "C-230E",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "6× RP-SMA female",
+        "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf"
+      },
+      "notes": "Datasheet: 6 RP-SMA external connectors (RPSMA female type). The per-connector band map is not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
+        ]
+      }
+    },
+    {
       "ap_id": "arista:c-460e",
       "hardware_profile_id": "arista:c-460e",
       "vendor": "Arista",
@@ -292,6 +713,81 @@
         "status": "incomplete",
         "missing": [
           "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "arista:o-235e",
+      "hardware_profile_id": "arista:o-235e",
+      "vendor": "Arista",
+      "model": "O-235E",
+      "display_name": "Arista O-235E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 6,
+              "rf_path_count": 6,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "arista-o-235e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "arista-o-235e-datasheet",
+          "url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235E-Datasheet.pdf",
+          "title": "Arista O-235E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Arista",
+        "model": "O-235E",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "6× N-type",
+        "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235E-Datasheet.pdf"
+      },
+      "notes": "Datasheet: 6 N-Type external connectors. The per-connector band map is not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
         ]
       }
     },
@@ -1979,6 +2475,81 @@
       }
     },
     {
+      "ap_id": "cisco-meraki:mr86",
+      "hardware_profile_id": "cisco-meraki:mr86",
+      "vendor": "Cisco Meraki",
+      "model": "MR86",
+      "display_name": "Cisco Meraki MR86",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-meraki-mr86-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-meraki-mr86-datasheet",
+          "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR86_Datasheet",
+          "title": "Cisco Meraki MR86 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Cisco Meraki",
+        "model": "MR86",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "External antenna connectors (count and type not stated); compatible antennas: MA-ANT-20/25/27 and AIR-ANT2513P4M-N=; antennas not included",
+        "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR86_Datasheet"
+      },
+      "notes": "Datasheet lists compatible antennas (MA-ANT-20/25/27, AIR-ANT2513P4M-N=) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      }
+    },
+    {
       "ap_id": "cisco:9115axe",
       "hardware_profile_id": "cisco:9115axe",
       "vendor": "Cisco",
@@ -2879,6 +3450,271 @@
       }
     },
     {
+      "ap_id": "extreme:ap305cx",
+      "hardware_profile_id": "extreme:ap305cx",
+      "vendor": "Extreme",
+      "model": "AP305CX",
+      "display_name": "Extreme AP305CX",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap305cx-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap305cx-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d",
+          "title": "Extreme AP305CX datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP305CX",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× RP-SMA (external omnidirectional 2.4/5 GHz dual band antennas)",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d"
+      },
+      "notes": "Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors).",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "extreme:ap310e",
+      "hardware_profile_id": "extreme:ap310e",
+      "vendor": "Extreme",
+      "model": "AP310e",
+      "display_name": "Extreme AP310e",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap310e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "ble-rpsma",
+              "purpose": "iot",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "ble",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap310e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap310e-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
+          "title": "Extreme AP310e datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP310e",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× RP-SMA + 1× RP-SMA for BLE",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5"
+      },
+      "notes": "Datasheet: (4) RP SMA connectors plus (1) RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "extreme:ap360e",
+      "hardware_profile_id": "extreme:ap360e",
+      "vendor": "Extreme",
+      "model": "AP360e",
+      "display_name": "Extreme AP360e",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 5,
+              "rf_path_count": 5,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap360e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap360e-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810",
+          "title": "Extreme AP360e datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP360e",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "5× N-type",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810"
+      },
+      "notes": "Datasheet: (5) N-type connectors. The split between Wi-Fi and BLE ports and the band map are not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      }
+    },
+    {
       "ap_id": "extreme:ap4020fx",
       "hardware_profile_id": "extreme:ap4020fx",
       "vendor": "Extreme",
@@ -3331,6 +4167,112 @@
       }
     },
     {
+      "ap_id": "extreme:ap460e",
+      "hardware_profile_id": "extreme:ap460e",
+      "vendor": "Extreme",
+      "model": "AP460e",
+      "display_name": "Extreme AP460e",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap460e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "ble-n",
+              "purpose": "iot",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "ble",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap460e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap460e-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
+          "title": "Extreme AP460e datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP460e",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "8× N-type + 1× N-type for BLE",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f"
+      },
+      "notes": "Datasheet: 8 N-type connectors plus 1 N-type connector for BLE. The per-connector band map is not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      }
+    },
+    {
       "ap_id": "extreme:ap5022fx",
       "hardware_profile_id": "extreme:ap5022fx",
       "vendor": "Extreme",
@@ -3469,6 +4411,204 @@
         "status": "incomplete",
         "missing": [
           "antenna_configurations.default.external_interfaces.breakout.path_groups.mode-only.bands"
+        ]
+      }
+    },
+    {
+      "ap_id": "extreme:ap510cx",
+      "hardware_profile_id": "extreme:ap510cx",
+      "vendor": "Extreme",
+      "model": "AP510CX",
+      "display_name": "Extreme AP510CX",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five",
+                  "count": 4,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap510cx-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap510cx-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
+          "title": "Extreme AP510CX datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP510CX",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× RP-SMA (2.4 GHz/5 GHz) + 4× RP-SMA (5 GHz)",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21"
+      },
+      "notes": "Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "extreme:ap510e",
+      "hardware_profile_id": "extreme:ap510e",
+      "vendor": "Extreme",
+      "model": "AP510e",
+      "display_name": "Extreme AP510e",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap510e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "ble-rpsma",
+              "purpose": "iot",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "ble",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap510e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap510e-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
+          "title": "Extreme AP510e datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Extreme",
+        "model": "AP510e",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "8× RP-SMA + 1× RP-SMA for BLE",
+        "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1"
+      },
+      "notes": "Datasheet: 8 RP SMA connectors plus 1 RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
         ]
       }
     },
@@ -3643,6 +4783,90 @@
       }
     },
     {
+      "ap_id": "fortinet:fap-233g",
+      "hardware_profile_id": "fortinet:fap-233g",
+      "vendor": "Fortinet",
+      "model": "FAP-233G",
+      "display_name": "Fortinet FAP-233G",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-sma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-233g-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-233g-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+          "title": "Fortinet FAP-233G datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-233G",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "2× SMA (detachable 2.4/5GHz dipoles) + 2× non-detachable 2.4/5/6GHz dipole antennas",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg"
+      },
+      "notes": "QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only the 2 detachable SMA ports are modeled.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-sma.connector.gender"
+        ]
+      }
+    },
+    {
       "ap_id": "fortinet:fap-243k",
       "hardware_profile_id": "fortinet:fap-243k",
       "vendor": "Fortinet",
@@ -3765,6 +4989,194 @@
         "missing": [
           "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender",
           "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "fortinet:fap-432f",
+      "hardware_profile_id": "fortinet:fap-432f",
+      "vendor": "Fortinet",
+      "model": "FAP-432F",
+      "display_name": "Fortinet FAP-432F",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 6,
+              "rf_path_count": 6,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-432f-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-432f-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+          "title": "Fortinet FAP-432F datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-432F",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "N-type (six N-type omni antennas ship: 5× 2.4/5.0GHz, 1× 2.4GHz)",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg"
+      },
+      "notes": "QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). The per-connector map, including which port carries BLE/ZigBee, is not published for this model.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "fortinet:fap-432fr",
+      "hardware_profile_id": "fortinet:fap-432fr",
+      "vendor": "Fortinet",
+      "model": "FAP-432FR",
+      "display_name": "Fortinet FAP-432FR",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 5,
+              "rf_path_count": 5,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 5,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-432fr-datasheet"
+              ]
+            },
+            {
+              "interface_id": "iot-n",
+              "purpose": "iot",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "ble-zigbee",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-432fr-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-432fr-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
+          "title": "Fortinet FAP-432FR datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-432FR",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "6× N-type (5× 2.4GHz/5.0GHz, 1× 2.4GHz BLE/Zigbee)",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg"
+      },
+      "notes": "QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). A1-A4 radiate Radio1/Radio2 at 2.4/5.0GHz; a scanning antenna and a BLE/Zigbee antenna are also labeled. The 5-port group includes the scanning port.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.iot-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender"
         ]
       }
     },
@@ -3921,6 +5333,80 @@
           "antenna_configurations.default.external_interfaces.iot-n.connector.gender",
           "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
           "antenna_configurations.default.external_interfaces.wifi-scan-n.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "fortinet:fap-433f",
+      "hardware_profile_id": "fortinet:fap-433f",
+      "vendor": "Fortinet",
+      "model": "FAP-433F",
+      "display_name": "Fortinet FAP-433F",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-sma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-433f-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-433f-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
+          "title": "Fortinet FAP-433F datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-433F",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "SMA (external dipole antennas)",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg"
+      },
+      "notes": "QuickStart guide lists external dipole antennas with SMA connectors but not the connector count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-sma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-sma.path_groups"
         ]
       }
     },
@@ -4142,6 +5628,173 @@
         "status": "incomplete",
         "missing": [
           "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "fortinet:fap-u432f",
+      "hardware_profile_id": "fortinet:fap-u432f",
+      "vendor": "Fortinet",
+      "model": "FAP-U432F",
+      "display_name": "Fortinet FAP-U432F",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 11,
+              "rf_path_count": 11,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-u432f-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-u432f-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
+          "title": "Fortinet FAP-U432F datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-U432F",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "N-type (supports 11 external 5dBi 2.4/5GHz dual band omni antennas)",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide"
+      },
+      "notes": "QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. The box lists 2.4 GHz, 5 GHz, and dual band antennas without counts, so no band map is modeled.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "fortinet:fap-u433f",
+      "hardware_profile_id": "fortinet:fap-u433f",
+      "vendor": "Fortinet",
+      "model": "FAP-U433F",
+      "display_name": "Fortinet FAP-U433F",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 10,
+              "rf_path_count": 10,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 6,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five",
+                  "count": 4,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "fortinet-fap-u433f-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "fortinet-fap-u433f-datasheet",
+          "url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
+          "title": "Fortinet FAP-U433F datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Fortinet",
+        "model": "FAP-U433F",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "RP-SMA (ships with 6× 2.4/5.0 GHz and 4× 5.0 GHz dipole antennas)",
+        "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide"
+      },
+      "notes": "QuickStart guide: the box includes 6 2.4/5.0 GHz antennas and 4 5.0 GHz antennas (dipole, RP SMA plug). The connector count is taken from the shipped antennas.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
           "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
         ]
       }
@@ -5088,6 +6741,485 @@
       "completeness": {
         "status": "complete",
         "missing": []
+      }
+    },
+    {
+      "ap_id": "tp-link-omada:eap603-outdoor",
+      "hardware_profile_id": "tp-link-omada:eap603-outdoor",
+      "vendor": "TP-Link Omada",
+      "model": "EAP603-Outdoor",
+      "display_name": "TP-Link Omada EAP603-Outdoor",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "tp-link-omada-eap603-outdoor-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "tp-link-omada-eap603-outdoor-datasheet",
+          "url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
+          "title": "TP-Link Omada EAP603-Outdoor datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "TP-Link Omada",
+        "model": "EAP603-Outdoor",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "External omnidirectional antennas (connector type not stated)",
+        "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications"
+      },
+      "notes": "Spec page lists external omnidirectional antenna gains (2 per band) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "tp-link-omada:eap625-outdoor-hd",
+      "hardware_profile_id": "tp-link-omada:eap625-outdoor-hd",
+      "vendor": "TP-Link Omada",
+      "model": "EAP625-Outdoor HD",
+      "display_name": "TP-Link Omada EAP625-Outdoor HD",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "tp-link-omada-eap625-outdoor-hd-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "tp-link-omada-eap625-outdoor-hd-datasheet",
+          "url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
+          "title": "TP-Link Omada EAP625-Outdoor HD datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "TP-Link Omada",
+        "model": "EAP625-Outdoor HD",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "2× external dual-band omni antennas, detachable (connector type not stated)",
+        "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications"
+      },
+      "notes": "Spec page: 2x external dual-band omni antennas, detachable. Connector family not stated; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family"
+        ]
+      }
+    },
+    {
+      "ap_id": "tp-link-omada:eap668-outdoor-hd",
+      "hardware_profile_id": "tp-link-omada:eap668-outdoor-hd",
+      "vendor": "TP-Link Omada",
+      "model": "EAP668-Outdoor HD",
+      "display_name": "TP-Link Omada EAP668-Outdoor HD",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "tp-link-omada-eap668-outdoor-hd-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "tp-link-omada-eap668-outdoor-hd-datasheet",
+          "url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
+          "title": "TP-Link Omada EAP668-Outdoor HD datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "TP-Link Omada",
+        "model": "EAP668-Outdoor HD",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× external dual-band omni antennas (connector type not stated)",
+        "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications"
+      },
+      "notes": "Spec page: 4x external dual-band omni antennas ship. Connector family not stated; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family"
+        ]
+      }
+    },
+    {
+      "ap_id": "tp-link-omada:eap725-outdoor",
+      "hardware_profile_id": "tp-link-omada:eap725-outdoor",
+      "vendor": "TP-Link Omada",
+      "model": "EAP725-Outdoor",
+      "display_name": "TP-Link Omada EAP725-Outdoor",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "tp-link-omada-eap725-outdoor-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "tp-link-omada-eap725-outdoor-datasheet",
+          "url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
+          "title": "TP-Link Omada EAP725-Outdoor datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "TP-Link Omada",
+        "model": "EAP725-Outdoor",
+        "antenna_type": [
+          "Directional",
+          "External"
+        ],
+        "antenna_connectors": "External omnidirectional antennas (connector type not stated) and internal directional antennas",
+        "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications"
+      },
+      "notes": "Spec page lists external omnidirectional antenna gains but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "ubiquiti:u7-outdoor",
+      "hardware_profile_id": "ubiquiti:u7-outdoor",
+      "vendor": "Ubiquiti",
+      "model": "U7 Outdoor",
+      "display_name": "Ubiquiti U7 Outdoor",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "ubiquiti-u7-outdoor-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "ubiquiti-u7-outdoor-datasheet",
+          "url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
+          "title": "Ubiquiti U7 Outdoor datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Ubiquiti",
+        "model": "U7 Outdoor",
+        "antenna_type": [
+          "Directional",
+          "External"
+        ],
+        "antenna_connectors": "2× RP-SMA (two external omni antennas); one directional internal antenna",
+        "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor"
+      },
+      "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors for external antenna; external omni gain is listed for 2.4 and 5 GHz.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      }
+    },
+    {
+      "ap_id": "ubiquiti:u7-pro-outdoor",
+      "hardware_profile_id": "ubiquiti:u7-pro-outdoor",
+      "vendor": "Ubiquiti",
+      "model": "U7 Pro Outdoor",
+      "display_name": "Ubiquiti U7 Pro Outdoor",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "ubiquiti-u7-pro-outdoor-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "ubiquiti-u7-pro-outdoor-datasheet",
+          "url": "https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us",
+          "title": "Ubiquiti U7 Pro Outdoor datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Ubiquiti",
+        "model": "U7 Pro Outdoor",
+        "antenna_type": [
+          "Directional",
+          "External"
+        ],
+        "antenna_connectors": "Directional internal antenna; external omni antenna option (connector type and count not stated)",
+        "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us"
+      },
+      "notes": "Tech specs list external omni antenna gains (2.4 and 5 GHz) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
       }
     }
   ]
