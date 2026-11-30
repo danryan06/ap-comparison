@@ -2505,7 +2505,7 @@
     "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
-    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts unrestricted and applies programmable feature restrictions in the configured priority order to stay within the 802.3af budget; the datasheet does not list which reductions those are. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
     "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
     "antenna_type": [
       "Internal"
@@ -2544,7 +2544,7 @@
     "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
-    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts unrestricted and applies programmable feature restrictions in the configured priority order to stay within the 802.3af budget; the datasheet does not list which reductions those are. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
     "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
     "antenna_type": [
       "Directional"
@@ -3435,8 +3435,8 @@
     ],
     "environmental_certifications_source": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV3-8_AP.pdf",
     "msrp": "unknown",
-    "end_of_sale_date": "8/12/2026",
-    "end_of_support_date": "8/12/2031",
+    "end_of_sale_date": "August 12, 2026",
+    "end_of_support_date": "August 12, 2031",
     "end_of_sale_url": "https://www.cambiumnetworks.com/support/product-lifecycle/",
     "manufacturer_suggested_replacement": "X7-55X"
   },
@@ -6438,9 +6438,9 @@
     "operating_temp_range": "0°C - 40°C (32°F - 104°F) operating",
     "operating_humidity": "5% to 95%",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "January 27th, 2021",
-    "end_of_sale_date": "July 21st, 2021",
-    "end_of_support_date": "July 21st, 2026",
+    "end_of_sale_announcement_date": "January 27, 2021",
+    "end_of_sale_date": "July 21, 2021",
+    "end_of_support_date": "July 21, 2026",
     "end_of_sale_url": "https://documentation.meraki.com/@api/deki/files/15395/MR_Multi_EOS_Notice_May_7_2021.pdf?revision=1",
     "manufacturer_suggested_replacement": "MR46"
   },
@@ -7067,7 +7067,7 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to +40°C operating; -20°C to +70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "4/15/2027",
+    "end_of_sale_date": "April 15, 2027",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/a6c24e7e63be4d90b0e9fbc11e31f6fc?v=96bc60fe",
     "in_box": [
       {
@@ -11765,8 +11765,8 @@
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "3/6/2024 (DD/MM/YYYY)",
-    "end_of_sale_date": "3/12/2024 (DD/MM/YYYY; V1.0 EU/US and V1.60 US)",
+    "end_of_sale_announcement_date": "June 3, 2024",
+    "end_of_sale_date": "December 3, 2024",
     "end_of_sale_url": "https://static.tp-link.com/upload/manual/2026/202611/20261119/EOS%20List_Business-V8.pdf"
   },
   {
@@ -11796,8 +11796,8 @@
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "5/7/2024 (DD/MM/YYYY; V1.0 EU/US)",
-    "end_of_sale_date": "5/1/2025 (DD/MM/YYYY; V1.0 EU/US); 17/8/2025 for V1.60 US",
+    "end_of_sale_announcement_date": "July 5, 2024",
+    "end_of_sale_date": "January 5, 2025",
     "end_of_sale_url": "https://static.tp-link.com/upload/manual/2026/202611/20261119/EOS%20List_Business-V8.pdf",
     "in_box": [
       {
@@ -13198,7 +13198,6 @@
     ],
     "environmental_certifications_source": "https://webresources.ruckuswireless.com/datasheets/r730/ds-ruckus-r730.html",
     "msrp": "unknown",
-    "end_of_sale_date": "not stated (the notice PDF requires a RUCKUS support login)",
     "end_of_sale_url": "https://support.ruckuswireless.com/documents/3914-ruckus-r730-end-of-sale-pre-announcement"
   },
   {
@@ -13552,7 +13551,7 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_date": "February 15, 2026",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
@@ -13601,7 +13600,7 @@
     "antenna_connectors": "7× RP-SMA (6× Wi-Fi, 1× BLE)",
     "operating_temp_range": "-20°C to 55°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_date": "February 15, 2026",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
@@ -14141,7 +14140,7 @@
     "msrp": "unknown",
     "end_of_sale_announcement_date": "April 28, 2025",
     "end_of_sale_date": "October 28, 2025",
-    "end_of_support_date": "10/28/2030 (End-of-Service-Life)",
+    "end_of_support_date": "October 28, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/d1444fba23cd4a03a7a3b0d868b6972a?v=9233401b",
     "manufacturer_suggested_replacement": "AP3000X"
   },
@@ -14182,9 +14181,9 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Nov 25, 2025",
+    "end_of_sale_announcement_date": "November 25, 2025",
     "end_of_sale_date": "May 25, 2026",
-    "end_of_support_date": "5/25/2031 (End-of-Service-Life)",
+    "end_of_support_date": "May 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fd8e44972c774e18956a1cc6f28ea4d5?v=8a1c103b",
     "manufacturer_suggested_replacement": "AP3000 (AP3000X for AP310i-1-WR)",
     "in_box": [
@@ -14219,9 +14218,9 @@
     "antenna_connectors": "4× RP-SMA + 1× RP-SMA for BLE",
     "operating_temp_range": "-20°C to 55°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Nov 25, 2025",
+    "end_of_sale_announcement_date": "November 25, 2025",
     "end_of_sale_date": "May 25, 2026",
-    "end_of_support_date": "5/25/2031 (End-of-Service-Life)",
+    "end_of_support_date": "May 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fd8e44972c774e18956a1cc6f28ea4d5?v=8a1c103b",
     "manufacturer_suggested_replacement": "AP3000X",
     "in_box": [
@@ -14360,8 +14359,8 @@
     "operating_temp_range": "0 to 40°C operating; -40 to 70°C storage",
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
-    "end_of_support_date": "2/15/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "February 15, 2026",
+    "end_of_support_date": "February 15, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "manufacturer_suggested_replacement": "AP4020"
   },
@@ -14404,8 +14403,8 @@
     "environmental_certifications_source": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 25, 2025",
-    "end_of_sale_date": "3/25/2025",
-    "end_of_support_date": "9/24/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "March 25, 2025",
+    "end_of_support_date": "September 24, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/5b0de2988736499f881c541824eb9442?v=154d1bd8",
     "manufacturer_suggested_replacement": "AP4060"
   },
@@ -14445,7 +14444,7 @@
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 25, 2025",
     "end_of_sale_date": "September 24, 2025",
-    "end_of_support_date": "9/24/2030 (End-of-Service-Life)",
+    "end_of_support_date": "September 24, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/5b0de2988736499f881c541824eb9442?v=154d1bd8",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14492,8 +14491,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060 (AP4060X-EG for AP460C-EG)"
   },
@@ -14540,8 +14539,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14588,8 +14587,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14631,8 +14630,8 @@
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
-    "end_of_sale_date": "1/15/2025",
-    "end_of_support_date": "1/15/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "January 15, 2025",
+    "end_of_support_date": "January 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/bb4acd7b9bff49af86d90255b25a336e?v=3c1fee92",
     "manufacturer_suggested_replacement": "AP5010, AP5020"
   },
@@ -14685,9 +14684,9 @@
     "operating_temp_range": "-0°C to 40°C operating; -40°C to 70°C storage",
     "operating_humidity": "10% to 95%",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Oct 17, 2025 (update)",
-    "end_of_sale_date": "12/15/2025",
-    "end_of_support_date": "12/15/2030 (End-of-Service-Life)",
+    "end_of_sale_announcement_date": "October 17, 2025",
+    "end_of_sale_date": "December 15, 2025",
+    "end_of_support_date": "December 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/501b0f739a6249e1b2ad17e960deffca?v=ebae6c5a",
     "manufacturer_suggested_replacement": "AP5020",
     "in_box": [
@@ -14758,8 +14757,8 @@
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
-    "end_of_sale_date": "1/15/2025",
-    "end_of_support_date": "1/15/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "January 15, 2025",
+    "end_of_support_date": "January 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/bb4acd7b9bff49af86d90255b25a336e?v=3c1fee92",
     "manufacturer_suggested_replacement": "AP5010, AP5020",
     "in_box": [
@@ -14817,8 +14816,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
-    "end_of_sale_date": "8/15/2024",
-    "end_of_support_date": "8/15/2029 (End-of-Service-Life)",
+    "end_of_sale_date": "August 15, 2024",
+    "end_of_support_date": "August 15, 2029",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/21bb61b60238478b8edc88715fdf5dca?v=ef9f63c1",
     "manufacturer_suggested_replacement": "AP5050U"
   },
@@ -14848,8 +14847,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
-    "end_of_sale_date": "8/15/2024",
-    "end_of_support_date": "8/15/2029 (End-of-Service-Life)",
+    "end_of_sale_date": "August 15, 2024",
+    "end_of_support_date": "August 15, 2029",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/21bb61b60238478b8edc88715fdf5dca?v=ef9f63c1",
     "manufacturer_suggested_replacement": "AP5050D",
     "in_box": [
