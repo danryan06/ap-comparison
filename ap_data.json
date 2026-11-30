@@ -887,6 +887,35 @@
     "end_of_sale_url": "https://www.arista.com/en/support/advisories-notices/end-of-sale/24140-end-of-sale-of-ap-model-c-200"
   },
   {
+    "vendor": "Arista",
+    "model": "C-250",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 8x8",
+    "min_poe_class": "PoE+ (standard and class not stated)",
+    "recommended_poe": "PoE++ (standard and class not stated) for full function",
+    "behavior_min_power": "On PoE+ (standard and class not stated), USB is off and max EIRP is 28.5 dBm at 5GHz and 25.5 dBm at 2.4GHz. On PoE++ power, the AP has full function. A 12V DC 3.3 A input is an alternative. Power consumption is 34.4 W (max) / 14.0 W (min) / 28.6 W (avg).",
+    "ethernet_ports_speed": "2× 100M/1/2.5 GbE (RJ45, PoE++)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4.92,
+      "5": 6.1
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE",
+      "Scanning radio"
+    ],
+    "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-250-Datasheet.pdf",
+    "dimensions": "230 x 230 x 49 mm (9.1 x 9.1 x 1.9 in)",
+    "weight": "1.390 kg (3 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C ~ +40°C (+32°F ~ +104°F) operating; -40°C ~ +70°C (-40°F ~ +158°F) storage",
+    "operating_humidity": "0% to 95% non-condensing",
+    "msrp": "unknown"
+  },
+  {
     "vendor": "Aruba",
     "model": "AP-504",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
@@ -2243,6 +2272,729 @@
       }
     ],
     "in_box_source": "https://arubanetworking.hpe.com/techdocs/hardware/aps/ap760ex/ig/AP-760EX_Install_Guide_EN.pdf"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-503H",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3)",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists no restrictions; maximum power consumption is 11.4W (4.5W idle). A 12Vdc direct DC input is an alternative (10.0W max); the AP-503H does not support simultaneous PoE and DC power.",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0 uplink, PoE in) + 2× 10M/100M/1 GbE (RJ45, E1-E2 local)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 2.5,
+      "5": 5.6
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "dimensions": "86 (W) x 40 (D) x 150 (H) mm",
+    "weight": "290 g (excluding mount bracket)",
+    "antenna_connectors": "None (integrated semi-directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% non-condensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-505H",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3bt (Class 6) or DC for operation without restrictions",
+    "behavior_min_power": "On 802.3af (Class 3) with IPM disabled, the USB port and PoE-PSE capability are disabled (13.5W max). On 802.3at (Class 4) with IPM disabled, the USB port is disabled (only) if PoE-PSE is enabled, and PoE-PSE is limited to 802.3af power on E1 only (no PSE on E2). On DC or 802.3bt (Class 6), the AP operates without restrictions. With IPM enabled, the AP starts without restrictions and applies configurable feature restrictions in the configured order depending on the PoE budget and actual consumption. Maximum power (AP / with USB and PSE): DC 14W/50W; 802.3bt 14W/51W; 802.3at 14W/25.5W.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0 uplink, PoE in) + 4× 10M/100M/1 GbE (RJ45, E1-E4 local; E1 and E2 PoE out, dual 802.3af or single 802.3at on E1)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 5.2,
+      "5": 5.4
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "dimensions": "86 (W) x 47 (D) x 150 (H) mm",
+    "weight": "360 g (excluding mount bracket)",
+    "antenna_connectors": "None (integrated semi-directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% non-condensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-503",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3)",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists no restrictions. Maximum power consumption is 10.9W (4.7W idle), assuming no power is drawn from USB; drawing 0.5W from USB adds up to 0.7W.",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 1.7,
+      "5": 4.8
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00129290enw",
+    "dimensions": "145 (W) x 145 (D) x 35 (H) mm without mount bracket; 145 x 145 x 51 mm with mount bracket",
+    "weight": "255 g without mount bracket; 270 g with mount bracket",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "generic mount bracket to attach the AP-503 to suspended ceiling rails",
+        "part_number": null
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00129290enw"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-503R",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "N/A",
+    "recommended_poe": "N/A (DC powered)",
+    "behavior_min_power": "Not applicable: the AP is powered by a compatible DC source on the 12V circular or 5V USB-C input and ships with a 12V/18W DC power adapter. Maximum power consumption is 15.4W with up to 5W supplied to a USB device, 10.0W without USB power sourcing, and 4.0W idle.",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0 uplink) + 2× 10M/100M/1 GbE (RJ45, E1-E2 downlink)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.9,
+      "5": 5.1
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00133164enw",
+    "dimensions": "150 (W) x 150 (D) x 39 (H) mm",
+    "weight": "320 g",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "compatible 12V/18W DC power adapter",
+        "part_number": null
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00133164enw"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-534",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 5), dual 802.3at, or DC for operation without restrictions",
+    "behavior_min_power": "On a single 802.3at (Class 4) with IPM disabled, the USB port and the other Ethernet port are disabled; no other restrictions apply (23.3W max). On DC, 802.3bt (Class 5), or 2x 802.3at (Class 4), the AP operates without restrictions (26.4W max on PoE, 23.3W on DC). With IPM enabled, the AP starts up fully unrestricted and applies configurable restrictions in the configured order depending on the PoE budget and actual power. An 802.3af (Class 3 or lower) PoE source is not supported.",
+    "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45, E0 and E1, PoE in, LACP)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "dimensions": "not stated",
+    "weight": "not stated",
+    "antenna_connectors": "4× RP-SMA female (A0-A3, dual band 2.4/5 GHz)",
+    "operating_temp_range": "0°C to +50°C (+32°F to +122°F) operating; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% noncondensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-535",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 5), dual 802.3at, or DC for operation without restrictions",
+    "behavior_min_power": "On a single 802.3at (Class 4) with IPM disabled, the USB port and the other Ethernet port are disabled; no other restrictions apply (23.3W max). On DC, 802.3bt (Class 5), or 2x 802.3at (Class 4), the AP operates without restrictions (26.4W max on PoE, 23.3W on DC). With IPM enabled, the AP starts up fully unrestricted and applies configurable restrictions in the configured order depending on the PoE budget and actual power. An 802.3af (Class 3 or lower) PoE source is not supported.",
+    "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45, E0 and E1, PoE in, LACP)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.5,
+      "5": 5.4
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "dimensions": "240 (W) x 240 (D) x 57 (H) mm (9.4 x 9.4 x 2.2 in), excluding mount bracket",
+    "weight": "1270 g (44.8 oz)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C to +50°C (+32°F to +122°F) operating; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% noncondensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-555",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5 or 2.4/5/5)",
+    "spatial_streams": "4x4 / 8x8 (dual-radio) or 4x4 / 4x4+4x4 (tri-radio, dual 5 GHz)",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 5), dual 802.3at, or DC for operation without restrictions",
+    "behavior_min_power": "On a single 802.3at (Class 4) with IPM disabled, the USB port and the other Ethernet port are disabled, the 5 GHz radio operates in 4x4 mode, and tri-radio operation is disabled (25.1W max). On DC, 802.3bt (Class 5), or 2x 802.3at (Class 4), the AP operates without restrictions (38.2W max on PoE, 32.6W on DC). With IPM enabled, the AP starts up fully unrestricted and applies configurable restrictions in the configured order depending on the PoE budget and actual power. An 802.3af (Class 3 or lower) PoE source is not supported.",
+    "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45, E0 and E1, PoE in, LACP)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4.3,
+      "5": 5.8
+    },
+    "antenna_modes": [
+      {
+        "mode": "Tri-radio (dual 5 GHz)",
+        "antenna_gain_dbi": {
+          "2.4": 4.3,
+          "5-lower": 5.5,
+          "5-upper": 5.6
+        }
+      }
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00064820enw",
+    "dimensions": "260 (W) x 260 (D) x 61 (H) mm (10.2 x 10.2 x 2.3 in), excluding mount bracket",
+    "weight": "1570 g (55.4 oz)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C to +50°C (+32°F to +122°F) operating; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% noncondensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-565EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.2,
+      "5": 5.4
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
+    "weight": "1.03 kg (2.27 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40°C to +55°C (-40°F to +131°F) operating with full solar loading; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 95% non-condensing internal",
+    "ingress_protection": "IP66/67",
+    "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
+    "environmental_certifications": [
+      "Class 1 Division 2",
+      "ATEX Zone 2",
+      "ETSI 300-19-2-4"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-567EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 7.1,
+      "5": 6.8
+    },
+    "beamwidth": {
+      "2.4": "90° x 90°",
+      "5": "90° x 90°"
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
+    "weight": "1.09 kg (2.4 lb)",
+    "antenna_connectors": "None (internal directional antennas)",
+    "operating_temp_range": "-40°C to +55°C (-40°F to +131°F) operating with full solar loading; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 95% non-condensing internal",
+    "ingress_protection": "IP66/67",
+    "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
+    "environmental_certifications": [
+      "Class 1 Division 2",
+      "ATEX Zone 2",
+      "ETSI 300-19-2-4"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-575EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 4x4",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "dual 802.3at/bt PoE (class not stated) for both Ethernet ports",
+    "behavior_min_power": "On a single 802.3at (Class 4) with IPM disabled, the AP disables the other Ethernet port (single port, full function: 26.1W max). On dual-port PoE, max power is 32.0W. With IPM enabled, the AP starts up unrestricted and applies programmable restrictions in the configured order depending on the PoE budget and actual power. Single or dual 802.3af (Class 3 or lower) PoE is not supported.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0, PoE in) + 1× 100M/1 GbE (RJ45, E1, PoE in); LACP",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.4,
+      "5": 5
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "dimensions": "24 (W) x 24 (D) x 27 (H) cm (9.4 x 9.4 x 10.6 in), excluding mount",
+    "weight": "2.5 kg (5.6 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40°C to +65°C (-40°F to +149°F) operating with full solar loading; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% non-condensing internal",
+    "ingress_protection": "IP66/67",
+    "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
+    "environmental_certifications": [
+      "Class 1 Division 2",
+      "ATEX Zone 2",
+      "ETSI 300-19-2-4"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-577EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 4x4",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "dual 802.3at/bt PoE (class not stated) for both Ethernet ports",
+    "behavior_min_power": "On a single 802.3at (Class 4) with IPM disabled, the AP disables the other Ethernet port (single port, full function: 26.1W max). On dual-port PoE, max power is 32.0W. With IPM enabled, the AP starts up unrestricted and applies programmable restrictions in the configured order depending on the PoE budget and actual power. Single or dual 802.3af (Class 3 or lower) PoE is not supported.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0, PoE in) + 1× 100M/1 GbE (RJ45, E1, PoE in); LACP",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 6.8,
+      "5": 5.6
+    },
+    "beamwidth": {
+      "2.4": "90° x 90°",
+      "5": "90° x 90°"
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "dimensions": "23 (W) x 22 (D) x 14 (H) cm (9.0 x 8.7 x 5.6 in), excluding mount",
+    "weight": "2.1 kg (4.6 lb)",
+    "antenna_connectors": "None (internal directional antennas)",
+    "operating_temp_range": "-40°C to +65°C (-40°F to +149°F) operating with full solar loading; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 93% non-condensing internal",
+    "ingress_protection": "IP66/67",
+    "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
+    "environmental_certifications": [
+      "Class 1 Division 2",
+      "ATEX Zone 2",
+      "ETSI 300-19-2-4"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-585EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (Class 6) or AC power",
+    "behavior_min_power": "On 802.3at (class not stated), both radios are reduced to 2 chains and PSE out is disabled (25.5W max with IPM disabled). On 802.3bt Class 5 with LLDP, full function but no PSE support (35.5W). On 802.3bt Class 6, the AP operates without restriction, limited to 802.3af PSE support (49.5W). On AC power (110-240V), the AP operates without restrictions including 802.3af/at PSE support, with upper thermal limitations (71W). On 802.3af, the AP boots but enables no radios, regardless of IPM settings. With IPM enabled, the AP reduces power according to the established IPM policy. Hazardous location APs do not exceed 33dBm total EIRP to stay under ATEX Zone 2 intrinsic safety limits.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, E0, PoE in) + 1× 10 GbE SFP+ (E1) + 1× 10M/100M/1 GbE (RJ45, E2, PoE out up to 802.3at)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4.4,
+      "5": 5.8
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "dimensions": "324 (W) x 313 (D) x 320 (H) mm (12.6 x 12.3 x 9.6 in)",
+    "weight": "5.24 kg (11.5 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40C to +65C (-40F to +149F) operating with full solar loading; -40C to +70C (-40F to +158F) storage and transportation",
+    "operating_humidity": "5% to 93% noncondensing internal",
+    "ingress_protection": "IP66",
+    "hazloc_certification": "Class 1 Div 2; ATEX Zone 2; IECEx",
+    "environmental_certifications": [
+      "Class 1 Div 2",
+      "ATEX Zone 2",
+      "IECEx",
+      "EN 50155",
+      "EN IEC 60079-0",
+      "EN IEC 60079-7",
+      "IEC 60079-0",
+      "IEC 60079-7",
+      "CSA C22.2 No.213-17",
+      "UL 121201"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-587EX",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (Class 6) or AC power",
+    "behavior_min_power": "On 802.3at (class not stated), both radios are reduced to 2 chains and PSE out is disabled (25.5W max with IPM disabled). On 802.3bt Class 5 with LLDP, full function but no PSE support (35.5W). On 802.3bt Class 6, the AP operates without restriction, limited to 802.3af PSE support (49.5W). On AC power (110-240V), the AP operates without restrictions including 802.3af/at PSE support, with upper thermal limitations (71W). On 802.3af, the AP boots but enables no radios, regardless of IPM settings. With IPM enabled, the AP reduces power according to the established IPM policy. Hazardous location APs do not exceed 33dBm total EIRP to stay under ATEX Zone 2 intrinsic safety limits.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, E0, PoE in) + 1× 10 GbE SFP+ (E1) + 1× 10M/100M/1 GbE (RJ45, E2, PoE out up to 802.3at)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 5.8,
+      "5": 6.6
+    },
+    "beamwidth": {
+      "2.4": "90° x 90°",
+      "5": "90° x 90°"
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "dimensions": "302 (W) x 300 (D) x 174 (H) mm (5.9 x 11.8 x 6.9 in)",
+    "weight": "4.51 kg (9.9 lb)",
+    "antenna_connectors": "None (internal directional antennas)",
+    "operating_temp_range": "-40C to +65C (-40F to +149F) operating with full solar loading; -40C to +70C (-40F to +158F) storage and transportation",
+    "operating_humidity": "5% to 93% noncondensing internal",
+    "ingress_protection": "IP66",
+    "hazloc_certification": "Class 1 Div 2; ATEX Zone 2; IECEx",
+    "environmental_certifications": [
+      "Class 1 Div 2",
+      "ATEX Zone 2",
+      "IECEx",
+      "EN 50155",
+      "EN IEC 60079-0",
+      "EN IEC 60079-7",
+      "IEC 60079-0",
+      "IEC 60079-7",
+      "CSA C22.2 No.213-17",
+      "UL 121201"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-605H",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3bt (Class 6) or DC for operation without restrictions",
+    "behavior_min_power": "On 802.3af (Class 3) with IPM disabled, the USB port and POE-PSE capability are disabled. On 802.3at (Class 4) with IPM disabled, the USB port is disabled (only) if POE-PSE is enabled, and POE-PSE is limited to 802.3af power on E1 only (no PSE on E2). On DC or 802.3bt (Class 6), the AP operates without restrictions. With IPM enabled, the AP starts without restrictions and applies configurable feature restrictions in the configured order depending on the PoE budget and actual consumption. Maximum power consumption (AP only / USB adder / PoE-PSE adder): DC 14.9W / 5.8W / 27.5W; PoE 13.9W / 5.8W / 30.1W.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0 uplink, PoE in) + 4× 10M/100M/1 GbE (RJ45, E1-E4 downlink; E1 and E2 PoE out, dual 802.3af or single 802.3at on E1, 30W maximum)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 5.1,
+      "5": 5.1,
+      "6": 5.4
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00136586enw",
+    "dimensions": "105 (W) x 40 (D) x 153 (H) mm",
+    "weight": "500 g",
+    "antenna_connectors": "None (integrated directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-605R",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "N/A",
+    "recommended_poe": "N/A (DC powered)",
+    "behavior_min_power": "Not applicable: the AP is powered by a compatible DC power source and ships with a 48V/5W DC power adapter. Maximum power consumption is 40W; 14.5W without a cellular module and with no power drawn from USB or the E4 PSE port. Worst-case adders: 5.7W for a 5W USB device, 16.0W for a 15.4W PoE device on E4, 3.8W for the AP-605CM12 module.",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0 uplink) + 1× 100M/1/2.5 GbE (RJ45, E1 up/downlink) + 3× 10M/100M/1 GbE (RJ45, E2-E4 downlink; E4 802.3af PoE out, 15.4W max)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 5.5,
+      "5": 5.5,
+      "6": 5.5
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)",
+      "Cellular module interface (4G/5G; AP-605CM12 CAT12 LTE optional or pre-installed)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00133163enw",
+    "dimensions": "225 (W) x 150 (D) x 40 (H) mm",
+    "weight": "900 g",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "compatible 48V/5W DC power adapter",
+        "part_number": null
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00133163enw"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-634",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 5) or DC for operation without restrictions",
+    "behavior_min_power": "On 802.3at (Class 4) with IPM disabled (25.5W budget), the USB port is disabled; both Ethernet ports stay enabled, MIMO stays 2x2, and there is no transmit power reduction. On 802.3bt (Class 5) or DC, the AP operates without restrictions. On 802.3af (Class 3), the AP supports staging only with no radios enabled. With IPM enabled, the AP starts unrestricted and applies configurable restrictions in the configured order to stay within the available budget. Maximum power consumption: DC 20.7W/26.4W, PoE 23.8W/29.4W (without/with USB).",
+    "ethernet_ports_speed": "2× 100M/1/2.5 GbE (RJ45, E0 and E1, PoE in, LACP)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00114648enw",
+    "dimensions": "not stated",
+    "weight": "not stated",
+    "antenna_connectors": "4× RP-SMA female (A0-A1 for 2.4 GHz and 5 GHz, B0-B1 for 6 GHz)",
+    "operating_temp_range": "0°C to +50°C (+32°F to +122°F) operating; -25°C to +55°C (-13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-654",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "4x4 / 4x4 / 4x4",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 6), dual 802.3at, or DC for unrestricted operation",
+    "behavior_min_power": "On 802.3at (Class 4) from a single source with IPM disabled (25.5W budget), the USB port and the second Ethernet port are disabled and MIMO drops to 2x2 with no transmit power reduction. On 802.3bt (Class 5) (40W), the same restrictions apply. On 802.3bt (Class 6) (51W), dual Class 4 + Class 4, Class 5 + Class 3, or DC, the AP is unrestricted. On dual Class 4 + Class 3 (39.4W), USB is disabled and max RF transmit power is reduced by 3 dB with 4x4 MIMO; on dual Class 3 + Class 3 (27.8W), USB is disabled and MIMO is 2x2. A single 802.3af (Class 3) source is not supported. With IPM enabled, the AP starts unrestricted and applies configurable restrictions in the configured order to stay within the available budget. Maximum power consumption: DC 36.0W/42.5W, PoE 40.3W/46.5W (without/with USB).",
+    "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45, E0 and E1, PoE in, LACP)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00119145enw",
+    "dimensions": "not stated",
+    "weight": "not stated",
+    "antenna_connectors": "8× RP-SMA female (A0-A3 for 2.4 GHz and 5 GHz, B0-B3 for 6 GHz)",
+    "operating_temp_range": "0°C to +50°C (+32°F to +122°F) operating; -25°C to +55°C (-13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-674",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt (Class 6) for operation without restrictions",
+    "behavior_min_power": "On 802.3at (Class 4) with IPM disabled (25.5W budget), the USB ports and the SFP port are disabled and the 2.4 GHz radio drops to 1x1; the 5 GHz and 6 GHz radios stay 2x2 with no RF power reduction. On 802.3bt (Class 5) with IPM disabled (40W), the USB-C port is disabled. On 802.3bt (Class 6) (45.5W), the AP operates without restrictions. On 802.3af (Class 3), the AP is for staging only with all radios disabled. With IPM enabled, the AP starts unrestricted and applies reductions per policy or defaults, in the configured order, to stay within the available power budget. Maximum power consumption is 29W without and 45.5W with USB devices attached.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0, PoE in) + 1× SFP fiber port",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Outdoor",
+    "radios_iot_features": [
+      "BLE 5.0",
+      "Zigbee (802.15.4)",
+      "GPS/GNSS (L1)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
+    "dimensions": "290 (W) x 288 (D) x 226 (H) mm (11.4 x 11.3 x 12.3 in)",
+    "weight": "4.2 kg (9.3 lb)",
+    "antenna_connectors": "6× N-type female (2× dual-band 2.4/5 GHz, 2× 6 GHz, 1× 2.4 GHz IoT, 1× GPS/GNSS)",
+    "operating_temp_range": "-40°C to +70°C (-40°F to 158°F) operating, no solar loading; -40°C to +65°C (-40°F to 149°F) with solar loading; -40°C to +70°C (-40°F to +158°F) storage and transportation",
+    "operating_humidity": "5% to 100% noncondensing internal",
+    "ingress_protection": "IP66/67",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "5 dBi IoT omnidirectional direct attach antenna",
+        "part_number": null
+      },
+      {
+        "item": "30 dBi GPS antenna and external mount",
+        "part_number": null
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00136588enw"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-721H",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5 or 2.4/6)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3)",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists no restrictions; the AP-721H is a PoE-PD class 3 device and has no DC input.",
+    "ethernet_ports_speed": "1× 100M/1 GbE (RJ45, E0 uplink, PoE in) + 1× 10M/100M/1 GbE (RJ45, E1 downlink)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.2,
+      "5": 5.1,
+      "6": 4.5
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.4 (upgradeable to BLE 6)",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "dimensions": "90 (W) x 32 (D) x 170 (H) mm",
+    "weight": "280 g (0.62 lb)",
+    "antenna_connectors": "None (integrated directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-723H",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4)",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists 802.3af/at PoE-PD inputs (class 3 or 4) and does not state per-class behavior. IPM is supported; the datasheet does not list its reductions. 48 Vdc direct DC power is an alternative and takes priority over PoE.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0 uplink, PoE in) + 2× 10M/100M/1 GbE (RJ45, E1-E2 downlink)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.8,
+      "5": 5.1,
+      "6": 3.7
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.4 (upgradeable to BLE 6)",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
+    "weight": "463 g (1.02 lb)",
+    "antenna_connectors": "None (integrated directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Aruba",
+    "model": "AP-725H",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3bt (Class 6) or DC for operation without restrictions",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists 802.3af among the supported PoE-PD inputs (class 3, 4, or 6) but does not state what operates at that level. On 802.3at (Class 4) with IPM disabled, the USB port is disabled (only) if POE-PSE is enabled, and POE-PSE is limited to 802.3af power on E1 only (no PSE on E2). On DC or 802.3bt (Class 6) PoE, the AP operates without restrictions. IPM is supported; the datasheet does not list its reductions.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, E0 uplink, PoE in) + 4× 10M/100M/1 GbE (RJ45, E1-E4 downlink; E1 and E2 PoE out, dual 802.3af or single 802.3at on E1, 30W maximum)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.8,
+      "5": 5.1,
+      "6": 3.7
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.4 (upgradeable to BLE 6)",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
+    "weight": "471 g (1.04 lb)",
+    "antenna_connectors": "None (integrated directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
   },
   {
     "vendor": "Cambium",
@@ -3834,6 +4586,393 @@
     "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9130ax/quick/guide/ap9130ax-getstart.html"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9117AXI",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 8x8",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) Cisco UPOE+/UPOE for full feature with USB",
+    "behavior_min_power": "On 802.3af (class not stated), the 2.4 GHz and 5 GHz radios are reduced to 2x2, Ethernet is downgraded to 2.5 Gbps, and USB is off (13.5W). On 802.3at, full feature with 4x4 / 8x8 radios and a 5 Gbps link, USB off (25.4W); USB can be enabled, but the 5 GHz radio is then reduced to 4x4. On 802.3bt (Cisco UPOE+, Cisco UPOE), full feature with USB (28.9W).",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, 802.3bz)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 6
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741989.html",
+    "dimensions": "22 x 22 x 4.93 cm (8.70 x 8.70 x 1.94 in) without mounting bracket and mounting features; 22 x 22 x 5.56 cm (8.70 x 8.70 x 2.19 in) without mounting bracket",
+    "weight": "1.4 kg (3.02 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 50°C (32° to 122°F) operating; -30° to 70°C (-22° to 158°F) storage",
+    "operating_humidity": "10% to 90% (noncondensing)",
+    "msrp": "unknown",
+    "end_of_sale_announcement_date": "October 30, 2020",
+    "end_of_sale_date": "April 30, 2021",
+    "end_of_support_date": "April 30, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/eos-eol-notice-c51-744421.pdf",
+    "manufacturer_suggested_replacement": "C9130AXI"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9120AXP",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ for 4x4 operation and USB",
+    "behavior_min_power": "On 802.3af (class not stated), the AP runs either both radios at 1x1, or one radio (2.4 GHz or 5 GHz) at 2x2 with the other off, with a 1G link and USB off (13.4W). On 802.3at (PoE+), both radios run 4x4 with a 2.5G link and USB (25.5W). 802.3bt Cisco UPOE+/UPOE is also listed as a power input.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, 802.3bz)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+    "dimensions": "21.6 x 21.6 x 5.1 cm (8.5 x 8.05 x 2.0 in), without mounting brackets",
+    "weight": "1.36 kg (3 lb)",
+    "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
+    "operating_temp_range": "-20° to 50°C (-4° to 122°F) operating; -30° to 70°C (-22° to 158°F) storage",
+    "operating_humidity": "10% to 90% (noncondensing)",
+    "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "July 10, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9124AXI",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated), Cisco UPOE, or DC for full operation",
+    "behavior_min_power": "On 802.3at (class not stated), radio 0 and radio 1 run 2x2, the mGig uplink runs at 1G, the SFP works, and PoE output is off. On 802.3af, both radios are disabled (1G uplink, no SFP, no PoE out). On 802.3bt, Cisco UPOE, or DC (24V to 56V), the radios run 4x4 with a 2.5G uplink, SFP, and 802.3af PoE output on the downlink port.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, uplink, PoE in) + 1× 1 GbE SFP + 1× 10M/100M/1 GbE (RJ45, downlink, 802.3af PoE out)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 7,
+      "5": 7
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
+    "weight": "2.9 kg (6.5 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40° to 65°C (-40° to 149°F) with no solar loading; -40° to 55°C (-40° to 131°F) with solar loading; -40° to 85°C (-40° to 185°F) storage",
+    "operating_humidity": "0% to 100% (condensing)",
+    "ingress_protection": "IP66/IP67 (IEC 60529)",
+    "environmental_certifications": [
+      "MIL-STD-810E, Method 514.4"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9124AXD",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated), Cisco UPOE, or DC for full operation",
+    "behavior_min_power": "On 802.3at (class not stated), radio 0 and radio 1 run 2x2, the mGig uplink runs at 1G, the SFP works, and PoE output is off. On 802.3af, both radios are disabled (1G uplink, no SFP, no PoE out). On 802.3bt, Cisco UPOE, or DC (24V to 56V), the radios run 4x4 with a 2.5G uplink, SFP, and 802.3af PoE output on the downlink port.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, uplink, PoE in) + 1× 1 GbE SFP + 1× 10M/100M/1 GbE (RJ45, downlink, 802.3af PoE out)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 9,
+      "5": 9
+    },
+    "beamwidth": {
+      "2.4": "70° x 65°",
+      "5": "55° x 50°"
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
+    "weight": "2.9 kg (6.5 lb)",
+    "antenna_connectors": "None (internal directional antennas)",
+    "operating_temp_range": "-40° to 65°C (-40° to 149°F) with no solar loading; -40° to 55°C (-40° to 131°F) with solar loading; -40° to 85°C (-40° to 185°F) storage",
+    "operating_humidity": "0% to 100% (condensing)",
+    "ingress_protection": "IP66/IP67 (IEC 60529)",
+    "environmental_certifications": [
+      "MIL-STD-810E, Method 514.4"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9124AXE",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5 or 2.4/5/5)",
+    "spatial_streams": "4x4 / 4x4, or 4x4 / 2x2+2x2 (two 5 GHz radios)",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated), Cisco UPOE, or DC for full operation",
+    "behavior_min_power": "On 802.3at (class not stated), radio 0 and radio 1 run 2x2, the mGig uplink runs at 1G, the SFP works, and PoE output is off. On 802.3af, both radios are disabled (1G uplink, no SFP, no PoE out). On 802.3bt, Cisco UPOE, or DC (24V to 56V), the radios run 4x4 with a 2.5G uplink, SFP, and 802.3af PoE output on the downlink port.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, uplink, PoE in) + 1× 1 GbE SFP + 1× 10M/100M/1 GbE (RJ45, downlink, 802.3af PoE out)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
+    "weight": "3.1 kg (7 lb)",
+    "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
+    "operating_temp_range": "-40° to 65°C (-40° to 149°F) with no solar loading; -40° to 55°C (-40° to 131°F) with solar loading; -40° to 85°C (-40° to 185°F) storage",
+    "operating_humidity": "0% to 100% (condensing)",
+    "ingress_protection": "IP66/IP67 (IEC 60529)",
+    "environmental_certifications": [
+      "MIL-STD-810E, Method 514.4"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "C9136I",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "4x4 / 8x8 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) Cisco UPOE for full operation",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, the 2.4 GHz radio runs 2x2, the 5 GHz radio 4x4, and the 6 GHz radio 2x2, with one 2.5G link and USB off (24.4W max). On 802.3af, the AP is for configuration staging only with all radios off (1G link, 13.95W). On 802.3bt (UPOE), the radios run 4x4 / 8x8 / 4x4 with two 5G links and USB at 9W (47.3W max). Above 40°C ambient, the 5 GHz radio shifts from 8x8 to 4x4 and the uplink downgrades to a single 1G.",
+    "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 5,
+      "6": 6
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5",
+      "Environmental sensors (TVOC air quality, temperature, humidity)"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9136-access-point-ds-cte-en.html",
+    "dimensions": "25.1 x 25.1 x 5.6 cm (9.9 x 9.9 x 2.2 in), without mounting brackets",
+    "weight": "1.65 kg (3.6 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 50°C (32° to 122°F) operating; -30° to 70°C (-22° to 158°F) storage",
+    "operating_humidity": "10% to 90% (noncondensing)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "CW9162I",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ or 802.3bt UPOE for full operation",
+    "behavior_min_power": "On 802.3af (class not stated), the 2.4 GHz radio is off, the 5 GHz and 6 GHz (LPI) radios run 1x1, the link runs at 1G, and USB is off (13.3W max). On 802.3at (PoE+) or 802.3bt (UPOE), all three radios run 2x2 with a 2.5G link and USB at 4.5W (25.5W max). 12V DC power (MA-PWR-30W) is an alternative with full operation.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 5,
+      "6": 5
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "BLE 5.1"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/cat-9162-series-access-points-ds.html",
+    "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in), without mounting brackets",
+    "weight": "0.93 kg (2.05 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 50°C (32° to 122°F) operating; -30° to 70°C (-22° to 158°F) storage",
+    "operating_humidity": "10% to 90% (noncondensing)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "IW9165E",
+    "wifi_gen_radios": "Wi-Fi 6E (5/5 or 5/6)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ or 24-48 VDC",
+    "behavior_min_power": "On 802.3af (class not stated) PoE, the 5 GHz and 5/6 GHz radios run 1x1, the multigigabit RJ45 runs at 1 Gbps, and the 1G RJ45 port is off (12.95W budget). On 802.3at (PoE+) or 24-48 VDC, both radios run 2x2 with a 2.5 Gbps link and the 1G port on (20W).",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45/M12 X-code, PoE+ in 802.3af/at, UPOE) + 1× 100M/1 GbE (RJ45)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5 (available with a future software upgrade)",
+      "GPS/GNSS"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "dimensions": "15.2 x 12.4 x 4.3 cm (6.0 x 4.9 x 1.7 in)",
+    "weight": "0.75 kg (1.7 lb)",
+    "antenna_connectors": "4× RP-SMA + 1× SMA (GNSS)",
+    "operating_temp_range": "-40° to +70°C (-40° to +158°F) operating with still air; -40° to +85°C (-40° to +185°F) storage",
+    "operating_humidity": "5% to 95% (noncondensing)",
+    "ingress_protection": "IP30",
+    "environmental_certifications": [
+      "IEC 60068-2-1 (Cold)",
+      "IEC 60068-2-2 (Dry Heat)",
+      "IEC 60068-2-14 (Change of Temperature)",
+      "IEC 60068-2-30 (Damp Heat)",
+      "IEC 60068-2-6 (Vibration)",
+      "IEC 60068-2-27 (Shock)",
+      "IEC 60068-2-32 (Freefall)",
+      "IEC 60068-3-3 (Seismic)",
+      "AAR S9401",
+      "EN 50155",
+      "EN 61373",
+      "EN 50121-4",
+      "EN 50121-3-2"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "IW9165D",
+    "wifi_gen_radios": "Wi-Fi 6E (5/5 or 5/6)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+ or 24-48 VDC",
+    "behavior_min_power": "On 802.3af (class not stated) PoE, the 5 GHz and 5/6 GHz radios run 1x1, the multigigabit RJ45 runs at 1 Gbps, and the 1G RJ45 port is off (12.95W budget). On 802.3at (PoE+) or 24-48 VDC, both radios run 2x2 with a 2.5 Gbps link and the 1G port on (20W).",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45/M12 X-code, PoE+ in 802.3af/at, UPOE) + 1× 100M/1 GbE (RJ45/M12 X-code)",
+    "antenna_type": [
+      "Directional",
+      "External"
+    ],
+    "antenna_gain_dbi": {
+      "5": 15
+    },
+    "beamwidth": {
+      "5": "30° x 30°"
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5 (available with a future software upgrade)",
+      "GPS/GNSS"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "dimensions": "18.3 x 9.1 x 18.0 cm (7.2 x 3.6 x 7.1 in)",
+    "weight": "2.0 kg (4.4 lb)",
+    "antenna_connectors": "Internal directional antenna (15 dBi, 4900-5925 MHz) or 2× N-type external + 1× TNC (GNSS)",
+    "operating_temp_range": "-40° to +60°C (-40° to +140°F) operating with solar load and still air; -50° to +75°C (-58° to +167°F) extended (DC powered) without solar loading; -40° to +85°C (-40° to +185°F) storage",
+    "operating_humidity": "0% to 95% (non-condensing)",
+    "ingress_protection": "IP66 and IP67 (EN/IEC 60529); UL50E Type 4X",
+    "environmental_certifications": [
+      "IEC 60068-2-1 (Cold)",
+      "IEC 60068-2-2 (Dry Heat)",
+      "IEC 60068-2-14 (Change of Temperature)",
+      "IEC 60068-2-30 (Damp Heat)",
+      "IEC 60068-2-6 (Vibration)",
+      "IEC 60068-2-27 (Shock)",
+      "IEC 60068-2-32 (Freefall)",
+      "IEC 60068-3-3 (Seismic)"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "IW9167I",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "4x4 / 4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (UPOE) or 24-48 VDC for full operation",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, the 2.4 GHz, 5 GHz, and 5/6 GHz radios run 2x2, the RJ45 port runs at 1Gbps, and the SFP/SFP+ is limited to 1G (25W). On 802.3bt (UPOE) or 24-48 VDC, all radios run 4x4 with a 5Gbps RJ45 link and SFP/SFP+ (48W).",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45/M12 X-code, PoE+ in, 802.3at/bt, UPOE) + 1× SFP (copper 100M/1/10 GbE or fiber 1/10 GbE)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.95,
+      "5": 4.78,
+      "6": 5.81
+    },
+    "form_factor": "Outdoor",
+    "radios_iot_features": [
+      "BLE 5.1",
+      "Scanning radio",
+      "GPS/GNSS"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "dimensions": "29.2 x 26.7 x 7.6 cm (11.5 x 10.5 x 3.0 in)",
+    "weight": "3.6 kg (8 lb)",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40° to +55°C (-40° to +131°F) operating with solar load and still air; -50° to +65°C (-58° to +149°F) extended (DC powered) without solar loading; -40° to +85°C (-40° to +185°F) storage",
+    "operating_humidity": "0% to 100% (condensing)",
+    "ingress_protection": "IP67 (EN 60529); UL50E Type 4X",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Cisco",
+    "model": "IW9167E-HZ",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "4x4 / 4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (UPOE) or 24-48 VDC for full operation",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, the 2.4 GHz, 5 GHz, and 5/6 GHz radios run 2x2, the RJ45 port runs at 1Gbps, and the SFP/SFP+ is limited to 1G (25W). On 802.3bt (UPOE) or 24-48 VDC, all radios run 4x4 with a 5Gbps RJ45 link and SFP/SFP+ (48W).",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, PoE+ in, 802.3at/bt, UPOE; permanent M25 ports) + 1× SFP (copper 100M/1/10 GbE or fiber 1/10 GbE)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "BLE 5.1",
+      "Scanning radio",
+      "GPS/GNSS"
+    ],
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "dimensions": "29.2 x 26.7 x 7.1 cm (11.5 x 10.5 x 2.8 in)",
+    "weight": "4.3 kg (9.4 lb)",
+    "antenna_connectors": "8× N-type + 1× TNC (GNSS)",
+    "operating_temp_range": "-40° to +70°C (-40° to +158°F) operating with solar load and still air; -50° to +75°C (-58° to +167°F) extended (DC powered) without solar loading; -40° to +85°C (-40° to +185°F) storage",
+    "operating_humidity": "0% to 100% (condensing)",
+    "ingress_protection": "IP66 and IP67 (EN/IEC 60529)",
+    "hazloc_certification": "Class I Division 2 (C1D2); Zone 2/Zone 22 (ec+ic+tc); IECEx; ATEX; UKEx",
+    "environmental_certifications": [
+      "EN 50155 Class TX",
+      "EN 61373",
+      "EN 50121-4",
+      "EN 50121-3-2",
+      "Class I Division 2 (C1D2)",
+      "UL/cUL C1D2",
+      "Zone 2/Zone 22 (ec+ic+tc)",
+      "UL 121201",
+      "CSA C22.2 No 213",
+      "ANSI/UL 60079-0, -7, -11, -31",
+      "IECEx",
+      "ATEX",
+      "UKEx",
+      "IEC/EN 60079-0",
+      "IEC/EN 60079-7",
+      "IEC/EN 60079-11",
+      "IEC/EN 60079-31"
+    ],
+    "environmental_certifications_source": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "msrp": "unknown"
   },
   {
     "vendor": "Cisco Meraki",
@@ -12091,6 +13230,260 @@
     "antenna_connectors": "5× RP-SMA (4× data radio, 1× scan radio)",
     "operating_temp_range": "-20°C to 50°C",
     "msrp": "unknown"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP12",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated) for PoE out on Eth1",
+    "behavior_min_power": "On 802.3af (class not stated), the datasheet lists 802.3af/at PoE and no reduced-power mode; PoE out on Eth1 (class 2) requires 802.3at power.",
+    "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1, PoE out class 2) + 2× 10M/100M/1 GbE (RJ45, Eth2-3) + pass-through",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3,
+      "5": 6
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "Bluetooth 5.0",
+      "Scanning radio (dedicated dual-band third radio)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150848enw",
+    "dimensions": "150 x 100 x 40 mm (5.9 x 3.9 x 1 in)",
+    "weight": "0.6 kg (1.3 lb) excluding mount and accessories",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 40°C (internal antenna)",
+    "operating_humidity": "10% to 90% maximum relative humidity, noncondensing",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP33",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated) or 802.3bt (class not stated)",
+    "behavior_min_power": "On 802.3at (class not stated), the datasheet lists 802.3at and 802.3bt PoE as power options and states no reduced-power mode.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 5,
+      "5": 6
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "Bluetooth 5.0 (virtual BLE 16-element directional array + omni antenna)",
+      "Scanning radio (dedicated dual-band third radio)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150801enw",
+    "dimensions": "202 x 202 x 44 mm (7.95 x 7.95 x 1.73 in)",
+    "weight": "0.98 kg (2.16 lb) excluding mount and accessories",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 40°C (internal antenna)",
+    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "universal bracket",
+        "part_number": null,
+        "qty": 1
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150801enw"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP-723H",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4)",
+    "behavior_min_power": "On 802.3af (Class 3), the datasheet lists 802.3af/at PoE-PD inputs (class 3 or 4) and does not state per-class behavior. IPM is supported; the datasheet does not list its reductions. 48 Vdc direct DC power is an alternative and takes priority over PoE.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, E0 uplink, PoE in) + 2× 10M/100M/1 GbE (RJ45, E1-E2 downlink)",
+    "antenna_type": [
+      "Directional"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 3.8,
+      "5": 5.1,
+      "6": 3.7
+    },
+    "form_factor": "Wallplate",
+    "radios_iot_features": [
+      "BLE 5.4 (upgradeable to BLE 6)",
+      "Zigbee (802.15.4)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
+    "weight": "463 g (1.02 lb)",
+    "antenna_connectors": "None (integrated directional antennas)",
+    "operating_temp_range": "0°C to +40°C (+32°F to +104°F) operating; -25°C to +55°C (+13°F to +131°F) storage",
+    "operating_humidity": "5% to 95% (relative humidity)",
+    "msrp": "unknown"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP43",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5 or 5/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) for PoE PSE out on Eth1",
+    "behavior_min_power": "On 802.3at (class not stated), the datasheet states no reduced-power mode; optional PoE PSE on Eth1 requires 802.3bt on Eth0. A 12V/3A DC power supply is an alternative.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1, optional PoE PSE)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 6
+    },
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "Bluetooth 5.0 (virtual BLE 16-element directional array + omni antenna)",
+      "Scanning radio (dedicated dual-band radio)",
+      "IoT sensors (humidity, pressure, temperature)",
+      "IoT port (digital I/O and analog input)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
+    "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "0° to 40° C (internal antenna)",
+    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "universal bracket",
+        "part_number": null,
+        "qty": 1
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP43E",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) for PoE PSE out on Eth1",
+    "behavior_min_power": "On 802.3at (class not stated), the datasheet states no reduced-power mode; optional PoE PSE on Eth1 requires 802.3bt on Eth0. A 12V/3A DC power supply is an alternative.",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1, optional PoE PSE)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Indoor",
+    "radios_iot_features": [
+      "Bluetooth 5.0 (virtual BLE 16-element directional array + omni antenna)",
+      "Scanning radio (dedicated dual-band radio)",
+      "IoT sensors (humidity, pressure, temperature)",
+      "IoT port (digital I/O and analog input)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
+    "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
+    "antenna_connectors": "6× RP-SMA male (four dual-band for client radios; two dual-band for third radio)",
+    "operating_temp_range": "-20° to 50° C (external antenna)",
+    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "universal bracket",
+        "part_number": null,
+        "qty": 1
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP63",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5 or 5/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) for PoE PSE out on Eth1",
+    "behavior_min_power": "On 802.3at (class not stated), there is no PoE out; the power options list 802.3at PoE (no PoE out) and 802.3bt PoE. Optional 802.3af PoE PSE on Eth1 requires 802.3bt on Eth0. (The I/O table separately describes Eth0 as \"PoE PD (requires 802.3bt)\".)",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1, optional 802.3af PoE PSE)",
+    "antenna_type": [
+      "Internal"
+    ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 6
+    },
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5.0 (vBLE 16-element directional array + omni antenna)",
+      "Scanning radio (dedicated 2x2 dual-band third radio)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
+    "weight": "3.4 kg (7.5 lb) excluding mount and accessories",
+    "antenna_connectors": "None (internal antennas)",
+    "operating_temp_range": "-40° to 55° C with solar loading; -40° to 65° C without solar loading",
+    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "ingress_protection": "IP67 / NEMA 4 compliant",
+    "hazloc_certification": "Class 1, Division 2 for hazardous locations",
+    "environmental_certifications": [
+      "Class 1, Division 2"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "Universal Bracket",
+        "part_number": null,
+        "qty": 1
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw"
+  },
+  {
+    "vendor": "Juniper",
+    "model": "AP63E",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated) for PoE PSE out on Eth1",
+    "behavior_min_power": "On 802.3at (class not stated), there is no PoE out; the power options list 802.3at PoE (no PoE out) and 802.3bt PoE. Optional 802.3af PoE PSE on Eth1 requires 802.3bt on Eth0. (The I/O table separately describes Eth0 as \"PoE PD (requires 802.3bt)\".)",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, Eth0, PoE PD) + 1× 10M/100M/1 GbE (RJ45, Eth1, optional 802.3af PoE PSE)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Outdoor",
+    "hardened": true,
+    "radios_iot_features": [
+      "Bluetooth 5.0 (vBLE 16-element directional array + omni antenna)",
+      "Scanning radio (dedicated 2x2 dual-band third radio)"
+    ],
+    "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
+    "weight": "3.9 kg (8.6 lb) excluding mount and accessories",
+    "antenna_connectors": "6× N-type female (four dual-band for client radios; two dual-band for the third radio)",
+    "operating_temp_range": "-40° to 55° C with solar loading; -40° to 65° C without solar loading",
+    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "ingress_protection": "IP67 / NEMA 4 compliant",
+    "hazloc_certification": "Class 1, Division 2 for hazardous locations",
+    "environmental_certifications": [
+      "Class 1, Division 2"
+    ],
+    "environmental_certifications_source": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "Universal Bracket",
+        "part_number": null,
+        "qty": 1
+      }
+    ],
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw"
   },
   {
     "vendor": "Extreme",

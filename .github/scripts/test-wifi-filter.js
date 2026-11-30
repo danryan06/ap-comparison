@@ -20,6 +20,8 @@ const cases = [
   ['Wi-Fi 6E (2.4/5/5/6)', 'wifi6e', true],
   ['Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)', 'wifi6e', true],
   ['Wi-Fi 6 (2.4/5 or 5/5)', 'wifi6', false],
+  ['Wi-Fi 6 (2.4/5 or 2.4/5/5)', 'wifi6', false],
+  ['Wi-Fi 6E (5/5 or 5/6)', 'wifi6e', true],
   ['Generation not stated (2.4/5/6)', '', true],
   ['Generation not stated (2.4/5)', '', false],
   ['802.11g', '', false]

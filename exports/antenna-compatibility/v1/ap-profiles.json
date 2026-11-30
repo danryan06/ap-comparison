@@ -1,9 +1,9 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T21:09:58Z",
-  "source_revision": "29407284e56bdd73c3d9e3d94369eab161f012e5",
-  "profile_count": 73,
+  "generated_at": "2026-11-30T21:30:22Z",
+  "source_revision": "d2c57839c415ecba85db720c73d2f959f0c8d828",
+  "profile_count": 84,
   "profiles": [
     {
       "ap_id": "alcatel-lucent:ap1322",
@@ -1129,6 +1129,80 @@
       "notes": null
     },
     {
+      "ap_id": "aruba:ap-534",
+      "hardware_profile_id": "aruba:ap-534",
+      "vendor": "Aruba",
+      "model": "AP-534",
+      "display_name": "Aruba AP-534",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-534-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "aruba-ap-534-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00064816enw",
+          "title": "Aruba AP-534 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+      "notes": "Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3)."
+    },
+    {
       "ap_id": "aruba:ap-574",
       "hardware_profile_id": "aruba:ap-574",
       "vendor": "Aruba",
@@ -1312,6 +1386,313 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00121675enw",
       "notes": null
+    },
+    {
+      "ap_id": "aruba:ap-634",
+      "hardware_profile_id": "aruba:ap-634",
+      "vendor": "Aruba",
+      "model": "AP-634",
+      "display_name": "Aruba AP-634",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "two-four-five",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "six",
+                  "count": 2,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-634-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "aruba-ap-634-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00114648enw",
+          "title": "Aruba AP-634 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00114648enw",
+      "notes": "Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA."
+    },
+    {
+      "ap_id": "aruba:ap-654",
+      "hardware_profile_id": "aruba:ap-654",
+      "vendor": "Aruba",
+      "model": "AP-654",
+      "display_name": "Aruba AP-654",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [
+                {
+                  "path_group_id": "two-four-five",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-654-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "aruba-ap-654-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00119145enw",
+          "title": "Aruba AP-654 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00119145enw",
+      "notes": "Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA."
+    },
+    {
+      "ap_id": "aruba:ap-674",
+      "hardware_profile_id": "aruba:ap-674",
+      "vendor": "Aruba",
+      "model": "AP-674",
+      "display_name": "Aruba AP-674",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "six",
+                  "count": 2,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-674-datasheet"
+              ]
+            },
+            {
+              "interface_id": "iot-n",
+              "purpose": "iot",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "ble-zigbee",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-674-datasheet"
+              ]
+            },
+            {
+              "interface_id": "gnss-n",
+              "purpose": "gnss",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "gnss",
+                  "count": 1,
+                  "bands": [],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "aruba-ap-674-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "aruba-ap-674-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00136588enw",
+          "title": "Aruba AP-674 datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
+      "notes": "Datasheet: two NF dual band (2.4/5 GHz) connectors (DB0, DB1), two NF 6 GHz connectors (6G0, 6G1), one NF 2.4 GHz IoT connector (5 dBi antenna included), one NF GPS/GNSS connector (30 dBi antenna included)."
     },
     {
       "ap_id": "aruba:ap-734",
@@ -2590,6 +2971,176 @@
       "notes": "DART-8; detailed per-path band topology left incomplete in v1."
     },
     {
+      "ap_id": "cisco:c9120axp",
+      "hardware_profile_id": "cisco:c9120axp",
+      "vendor": "Cisco",
+      "model": "C9120AXP",
+      "display_name": "Cisco C9120AXP",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "rp-tnc",
+          "label": "Conventional RP-TNC ports",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rptnc",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-tnc",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-c9120axp-datasheet"
+              ]
+            }
+          ]
+        },
+        {
+          "configuration_id": "dart",
+          "label": "Smart antenna connector (DART interface)",
+          "is_default": false,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "dart",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "proprietary_multiport",
+              "connector": {
+                "family": "dart",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [
+                "self_identifying"
+              ],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-c9120axp-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-c9120axp-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+          "title": "Cisco C9120AXP datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.dart.external_interfaces.dart.path_groups",
+          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.gender",
+          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+      "notes": "Datasheet names RP-TNC ports (Self-Identifiable Antenna support on one RP-TNC port) and a smart antenna connector with DART interface, but not the RP-TNC port count. connector_count and rf_path_count 1 are schema placeholders; consumers must return review_required."
+    },
+    {
+      "ap_id": "cisco:c9124axe",
+      "hardware_profile_id": "cisco:c9124axe",
+      "vendor": "Cisco",
+      "model": "C9124AXE",
+      "display_name": "Cisco C9124AXE",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-c9124axe-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-c9124axe-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+          "title": "Cisco C9124AXE datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+      "notes": "Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required."
+    },
+    {
       "ap_id": "cisco:cw9163e",
       "hardware_profile_id": "cisco:cw9163e",
       "vendor": "Cisco",
@@ -2978,6 +3529,215 @@
       "notes": "Directional + external; authored for front-and-back external mode only."
     },
     {
+      "ap_id": "cisco:iw9165d",
+      "hardware_profile_id": "cisco:iw9165d",
+      "vendor": "Cisco",
+      "model": "IW9165D",
+      "display_name": "Cisco IW9165D",
+      "status": "active",
+      "supported_bands": [
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "selectable",
+      "antenna_configurations": [
+        {
+          "configuration_id": "integrated-directional",
+          "label": "Internal directional antenna (15 dBi, 30 x 30 deg)",
+          "is_default": true,
+          "active_bands": [
+            "5"
+          ],
+          "integrated_antenna_groups": [
+            {
+              "group_id": "internal-directional",
+              "count": null,
+              "bands": [
+                "5"
+              ],
+              "removable": false
+            }
+          ],
+          "external_interfaces": []
+        },
+        {
+          "configuration_id": "external-n",
+          "label": "External N-type antenna ports",
+          "is_default": false,
+          "active_bands": [
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9165d-datasheet"
+              ]
+            },
+            {
+              "interface_id": "gnss-tnc",
+              "purpose": "gnss",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "tnc",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "gnss",
+                  "count": 1,
+                  "bands": [],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9165d-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-iw9165d-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+          "title": "Cisco IW9165D datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.external-n.external_interfaces.gnss-tnc.connector.gender",
+          "antenna_configurations.external-n.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.external-n.external_interfaces.wifi-n.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+      "notes": "Datasheet lists a 15 dBi internal directional antenna (4900-5925 MHz) and, separately, 2x N-type antenna ports and 1x TNC GNSS port. How the AP switches between them is not published."
+    },
+    {
+      "ap_id": "cisco:iw9165e",
+      "hardware_profile_id": "cisco:iw9165e",
+      "vendor": "Cisco",
+      "model": "IW9165E",
+      "display_name": "Cisco IW9165E",
+      "status": "active",
+      "supported_bands": [
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9165e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "gnss-sma",
+              "purpose": "gnss",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "gnss",
+                  "count": 1,
+                  "bands": [],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9165e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-iw9165e-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+          "title": "Cisco IW9165E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.gnss-sma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+      "notes": "Datasheet: 4x RP-SMA antenna ports and 1x SMA GNSS port; certified for antenna gains up to 15 dBi (5 GHz). Radios are 5 GHz 2x2 and 5/6 GHz 2x2; the per-port band map is not published."
+    },
+    {
       "ap_id": "cisco:iw9167e",
       "hardware_profile_id": "cisco:iw9167e",
       "vendor": "Cisco",
@@ -3073,6 +3833,103 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
       "notes": "Wi-Fi path band map not published in catalog connector text."
+    },
+    {
+      "ap_id": "cisco:iw9167e-hz",
+      "hardware_profile_id": "cisco:iw9167e-hz",
+      "vendor": "Cisco",
+      "model": "IW9167E-HZ",
+      "display_name": "Cisco IW9167E-HZ",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 8,
+              "rf_path_count": 8,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9167e-hz-datasheet"
+              ]
+            },
+            {
+              "interface_id": "gnss-tnc",
+              "purpose": "gnss",
+              "requirement": "not_part_of_wifi_antenna_solution",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "tnc",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [
+                {
+                  "path_group_id": "gnss",
+                  "count": 1,
+                  "bands": [],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-iw9167e-hz-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-iw9167e-hz-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+          "title": "Cisco IW9167E-HZ datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.gnss-tnc.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+      "notes": "Datasheet (shared with IW9167E): 8x N-type antenna ports and 1x TNC GNSS antenna port; supports Self-Identifiable Antennas. The per-port band map is not published."
     },
     {
       "ap_id": "extreme:ap3000x",
@@ -5637,6 +6494,111 @@
       "notes": "Pin-block path counts are approximate from pin naming; path groups left empty until vendor topology is confirmed."
     },
     {
+      "ap_id": "juniper:ap43e",
+      "hardware_profile_id": "juniper:ap43e",
+      "vendor": "Juniper",
+      "model": "AP43E",
+      "display_name": "Juniper AP43E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "male",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap43e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "scan-rpsma",
+              "purpose": "scan_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": "male",
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band-scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap43e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "juniper-ap43e-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00150854enw",
+          "title": "Juniper AP43E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+      "notes": "Datasheet: six RP-SMA male connectors (four dual-band for client radios; two dual-band for the third radio)."
+    },
+    {
       "ap_id": "juniper:ap45e",
       "hardware_profile_id": "juniper:ap45e",
       "vendor": "Juniper",
@@ -5859,6 +6821,111 @@
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf",
       "notes": "Three proprietary pin blocks; path-band maps incomplete where not stated."
+    },
+    {
+      "ap_id": "juniper:ap63e",
+      "hardware_profile_id": "juniper:ap63e",
+      "vendor": "Juniper",
+      "model": "AP63E",
+      "display_name": "Juniper AP63E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap63e-datasheet"
+              ]
+            },
+            {
+              "interface_id": "scan-n",
+              "purpose": "scan_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": "female",
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band-scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap63e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "juniper-ap63e-datasheet",
+          "url": "https://www.hpe.com/psnow/doc/a00150787enw",
+          "title": "Juniper AP63E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "complete",
+        "missing": []
+      },
+      "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+      "notes": "Datasheet: six N-type female connectors (four dual-band for client radios; two dual-band for the third radio)."
     },
     {
       "ap_id": "linksys:wrt54g",

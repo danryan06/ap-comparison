@@ -91,7 +91,7 @@ Use this template when submitting new AP entries. The canonical JSON template is
   - `"Wi-Fi 7 (2.4/5/6)"`: tri-band Wi-Fi 7
   - `"Wi-Fi 7 (5/6 Low/6 High)"`: separate 6 GHz low and high radios, as the vendor names them
   - `"Wi-Fi 7 (2.4/5 or 2.4/6)"`, `"Wi-Fi 7 (2.4/5 or 5/6)"`: two radios where one switches bands; list the band pairs the vendor documents, joined by "or"
-  - `"Wi-Fi 6 (2.4/5 or 5/5)"`, `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6)"`, `"Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)"`: the same rule with three documented band sets
+  - `"Wi-Fi 6 (2.4/5 or 5/5)"`, `"Wi-Fi 6 (2.4/5 or 2.4/5/5)"`, `"Wi-Fi 6E (5/5 or 5/6)"`, `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6)"`, `"Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)"`: the same rule with three documented band sets
   - `"Wi-Fi 7 (5/5/5/6 or 5/5/6/6)"`, `"Wi-Fi 7 (5/5)"`, `"Wi-Fi 6E (2.4/5/5/6)"`: one entry per radio when the AP has more than one radio in a band
   - `"Generation not stated (2.4/5/6)"`: the vendor document lists the bands but not the Wi-Fi generation or IEEE standard. The Finder then matches no generation box.
   - Do not combine generations (no `"Wi-Fi 6/7"`). Older standards use the IEEE name, e.g. `"802.11g"`.
