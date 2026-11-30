@@ -908,6 +908,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-250-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-250.png",
     "dimensions": "230 x 230 x 49 mm (9.1 x 9.1 x 1.9 in)",
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2295,6 +2296,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "image_url": "images/aruba/aruba-ap-503h.png",
     "dimensions": "86 (W) x 40 (D) x 150 (H) mm",
     "weight": "290 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
@@ -2324,6 +2326,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "image_url": "images/aruba/aruba-ap-505h.png",
     "dimensions": "86 (W) x 47 (D) x 150 (H) mm",
     "weight": "360 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
@@ -2350,6 +2353,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00129290enw",
+    "image_url": "images/aruba/aruba-ap-503.png",
     "dimensions": "145 (W) x 145 (D) x 35 (H) mm without mount bracket; 145 x 145 x 51 mm with mount bracket",
     "weight": "255 g without mount bracket; 270 g with mount bracket",
     "antenna_connectors": "None (internal antennas)",
@@ -2383,6 +2387,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00133164enw",
+    "image_url": "images/aruba/aruba-ap-503r.png",
     "dimensions": "150 (W) x 150 (D) x 39 (H) mm",
     "weight": "320 g",
     "antenna_connectors": "None (internal antennas)",
@@ -2415,6 +2420,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "image_url": "images/aruba/aruba-ap-534.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "4× RP-SMA female (A0-A3, dual band 2.4/5 GHz)",
@@ -2444,6 +2450,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "image_url": "images/aruba/aruba-ap-535.png",
     "dimensions": "240 (W) x 240 (D) x 57 (H) mm (9.4 x 9.4 x 2.2 in), excluding mount bracket",
     "weight": "1270 g (44.8 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -2483,6 +2490,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064820enw",
+    "image_url": "images/aruba/aruba-ap-555.png",
     "dimensions": "260 (W) x 260 (D) x 61 (H) mm (10.2 x 10.2 x 2.3 in), excluding mount bracket",
     "weight": "1570 g (55.4 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -2513,6 +2521,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "image_url": "images/aruba/aruba-ap-565ex.png",
     "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
     "weight": "1.03 kg (2.27 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2555,6 +2564,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "image_url": "images/aruba/aruba-ap-567ex.png",
     "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
     "weight": "1.09 kg (2.4 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2593,6 +2603,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "image_url": "images/aruba/aruba-ap-575ex.png",
     "dimensions": "24 (W) x 24 (D) x 27 (H) cm (9.4 x 9.4 x 10.6 in), excluding mount",
     "weight": "2.5 kg (5.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2635,6 +2646,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "image_url": "images/aruba/aruba-ap-577ex.png",
     "dimensions": "23 (W) x 22 (D) x 14 (H) cm (9.0 x 8.7 x 5.6 in), excluding mount",
     "weight": "2.1 kg (4.6 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2674,6 +2686,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "image_url": "images/aruba/aruba-ap-585ex.png",
     "dimensions": "324 (W) x 313 (D) x 320 (H) mm (12.6 x 12.3 x 9.6 in)",
     "weight": "5.24 kg (11.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2724,6 +2737,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "image_url": "images/aruba/aruba-ap-587ex.png",
     "dimensions": "302 (W) x 300 (D) x 174 (H) mm (5.9 x 11.8 x 6.9 in)",
     "weight": "4.51 kg (9.9 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2770,6 +2784,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00136586enw",
+    "image_url": "images/aruba/aruba-ap-605h.png",
     "dimensions": "105 (W) x 40 (D) x 153 (H) mm",
     "weight": "500 g",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2802,6 +2817,7 @@
       "Cellular module interface (4G/5G; AP-605CM12 CAT12 LTE optional or pre-installed)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00133163enw",
+    "image_url": "images/aruba/aruba-ap-605r.png",
     "dimensions": "225 (W) x 150 (D) x 40 (H) mm",
     "weight": "900 g",
     "antenna_connectors": "None (internal antennas)",
@@ -2835,6 +2851,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00114648enw",
+    "image_url": "images/aruba/aruba-ap-634.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "4× RP-SMA female (A0-A1 for 2.4 GHz and 5 GHz, B0-B1 for 6 GHz)",
@@ -2861,6 +2878,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00119145enw",
+    "image_url": "images/aruba/aruba-ap-654.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "8× RP-SMA female (A0-A3 for 2.4 GHz and 5 GHz, B0-B3 for 6 GHz)",
@@ -2887,6 +2905,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
+    "image_url": "images/aruba/aruba-ap-674.png",
     "dimensions": "290 (W) x 288 (D) x 226 (H) mm (11.4 x 11.3 x 12.3 in)",
     "weight": "4.2 kg (9.3 lb)",
     "antenna_connectors": "6× N-type female (2× dual-band 2.4/5 GHz, 2× 6 GHz, 1× 2.4 GHz IoT, 1× GPS/GNSS)",
@@ -2929,6 +2948,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-721h.png",
     "dimensions": "90 (W) x 32 (D) x 170 (H) mm",
     "weight": "280 g (0.62 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2959,6 +2979,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-723h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2989,6 +3010,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-725h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "471 g (1.04 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -4606,6 +4628,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741989.html",
+    "image_url": "images/cisco/cisco-c9117axi.png",
     "dimensions": "22 x 22 x 4.93 cm (8.70 x 8.70 x 1.94 in) without mounting bracket and mounting features; 22 x 22 x 5.56 cm (8.70 x 8.70 x 2.19 in) without mounting bracket",
     "weight": "1.4 kg (3.02 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4633,6 +4656,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+    "image_url": "images/cisco/cisco-c9120axp.png",
     "dimensions": "21.6 x 21.6 x 5.1 cm (8.5 x 8.05 x 2.0 in), without mounting brackets",
     "weight": "1.36 kg (3 lb)",
     "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
@@ -4666,6 +4690,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axi.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4704,6 +4729,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axd.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -4734,6 +4760,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axe.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "3.1 kg (7 lb)",
     "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
@@ -4769,6 +4796,7 @@
       "Environmental sensors (TVOC air quality, temperature, humidity)"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9136-access-point-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9136i.png",
     "dimensions": "25.1 x 25.1 x 5.6 cm (9.9 x 9.9 x 2.2 in), without mounting brackets",
     "weight": "1.65 kg (3.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4798,6 +4826,7 @@
       "BLE 5.1"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/cat-9162-series-access-points-ds.html",
+    "image_url": "images/cisco/cisco-cw9162i.png",
     "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in), without mounting brackets",
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4824,6 +4853,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "image_url": "images/cisco/cisco-iw9165e.png",
     "dimensions": "15.2 x 12.4 x 4.3 cm (6.0 x 4.9 x 1.7 in)",
     "weight": "0.75 kg (1.7 lb)",
     "antenna_connectors": "4× RP-SMA + 1× SMA (GNSS)",
@@ -4874,6 +4904,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "image_url": "images/cisco/cisco-iw9165d.png",
     "dimensions": "18.3 x 9.1 x 18.0 cm (7.2 x 3.6 x 7.1 in)",
     "weight": "2.0 kg (4.4 lb)",
     "antenna_connectors": "Internal directional antenna (15 dBi, 4900-5925 MHz) or 2× N-type external + 1× TNC (GNSS)",
@@ -4917,6 +4948,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "image_url": "images/cisco/cisco-iw9167i.png",
     "dimensions": "29.2 x 26.7 x 7.6 cm (11.5 x 10.5 x 3.0 in)",
     "weight": "3.6 kg (8 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4945,6 +4977,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "image_url": "images/cisco/cisco-iw9167e-hz.png",
     "dimensions": "29.2 x 26.7 x 7.1 cm (11.5 x 10.5 x 2.8 in)",
     "weight": "4.3 kg (9.4 lb)",
     "antenna_connectors": "8× N-type + 1× TNC (GNSS)",
@@ -13253,6 +13286,7 @@
       "Scanning radio (dedicated dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150848enw",
+    "image_url": "images/juniper/juniper-ap12.png",
     "dimensions": "150 x 100 x 40 mm (5.9 x 3.9 x 1 in)",
     "weight": "0.6 kg (1.3 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13282,6 +13316,7 @@
       "Scanning radio (dedicated dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150801enw",
+    "image_url": "images/juniper/juniper-ap33.png",
     "dimensions": "202 x 202 x 44 mm (7.95 x 7.95 x 1.73 in)",
     "weight": "0.98 kg (2.16 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13320,6 +13355,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/juniper/juniper-ap-723h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -13351,6 +13387,7 @@
       "IoT port (digital I/O and analog input)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "image_url": "images/juniper/juniper-ap43.png",
     "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13386,6 +13423,7 @@
       "IoT port (digital I/O and analog input)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "image_url": "images/juniper/juniper-ap43e.png",
     "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "6× RP-SMA male (four dual-band for client radios; two dual-band for third radio)",
@@ -13424,6 +13462,7 @@
       "Scanning radio (dedicated 2x2 dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "image_url": "images/juniper/juniper-ap63.png",
     "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
     "weight": "3.4 kg (7.5 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13464,6 +13503,7 @@
       "Scanning radio (dedicated 2x2 dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "image_url": "images/juniper/juniper-ap63e.png",
     "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
     "weight": "3.9 kg (8.6 lb) excluding mount and accessories",
     "antenna_connectors": "6× N-type female (four dual-band for client radios; two dual-band for the third radio)",
