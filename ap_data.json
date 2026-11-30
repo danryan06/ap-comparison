@@ -6221,6 +6221,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9164_Datasheet",
+    "image_url": "images/meraki/meraki-cw9164i.png",
     "dimensions": "241.3 x 241.3 x 56.9 mm (9.5 x 9.5 x 2.2 in)",
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -6266,6 +6267,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9166_Datasheet",
+    "image_url": "images/meraki/meraki-cw9166i.png",
     "dimensions": "241.3 x 241.3 x 56.9 mm (9.5 x 9.5 x 2.2 in)",
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -6354,6 +6356,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR28_Datasheet",
+    "image_url": "images/meraki/meraki-mr28.png",
     "dimensions": "202 x 124 x 25.8 mm (7.95 x 4.88 x 1.02 in), not including deskmount feet or mount plate",
     "weight": "272 g (9.6 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -6378,6 +6381,7 @@
       "BLE"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR86_Datasheet",
+    "image_url": "images/meraki/meraki-mr86.png",
     "dimensions": "30.0 x 15.3 x 5.5 cm (11.81 x 6.02 x 2.16 in), not including cable gland, mounts or antennas",
     "weight": "1.5 kg",
     "antenna_connectors": "External antenna connectors (count and type not stated); compatible antennas: MA-ANT-20/25/27 and AIR-ANT2513P4M-N=; antennas not included",
@@ -13282,6 +13286,7 @@
       "Zigbee"
     ],
     "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/r730/ds-ruckus-r730.html",
+    "image_url": "images/ruckus/ruckus-r730.png",
     "dimensions": "22.19 x 24.96 x 6 cm (8.74 x 9.83 x 2.36 in)",
     "weight": "1.53 kg (3.37 lb)",
     "antenna_connectors": "None (internal BeamFlex+ adaptive and omni antennas)",
