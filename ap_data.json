@@ -711,6 +711,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460D-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-460d.png",
     "dimensions": "240 x 240 x 42.5 mm (9.45 x 9.45 x 1.67 in)",
     "weight": "2 kg (4.4 lb)",
     "antenna_connectors": "None (internal directional antennas, switchable beamwidth)",
@@ -740,6 +741,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-260-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-260.png",
     "dimensions": "230 x 230 x 45 mm (9.1 x 9.1 x 1.77 in)",
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -769,6 +771,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-230.png",
     "dimensions": "205 x 205 x 45.8 mm (8.1 x 8.1 x 1.8 in)",
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -794,6 +797,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-230e.png",
     "dimensions": "219 x 205 x 45.8 mm (8.6 x 8.1 x 1.8 in)",
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "6× RP-SMA female",
@@ -824,6 +828,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235-Datasheet.pdf",
+    "image_url": "images/arista/arista-o-235.png",
     "dimensions": "211.1 x 209.4 x 52.2 mm (8.3 x 8.2 x 2.1 in)",
     "weight": "1.2 kg (2.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -850,6 +855,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235E-Datasheet.pdf",
+    "image_url": "images/arista/arista-o-235e.png",
     "dimensions": "211.1 x 223.4 x 52.2 mm (8.3 x 8.8 x 2.1 in)",
     "weight": "1.4 kg (3.1 lb)",
     "antenna_connectors": "6× N-type",
@@ -876,6 +882,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-200-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-200.png",
     "dimensions": "167 x 167 x 44 mm (5.5 x 5.5 x 1.5 in)",
     "weight": "0.5 kg (1.1 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -3387,6 +3394,7 @@
       "BLE 4.1"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6-6E_XE5-8_AP-1.pdf",
+    "image_url": "images/cambium/cambium-xe5-8.png",
     "dimensions": "300 x 300 x 58 mm (11.81 x 11.81 x 2.28 in) without bracket",
     "weight": "1.8 kg (3.97 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -3423,6 +3431,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV3-8_AP.pdf",
+    "image_url": "images/cambium/cambium-xv3-8.png",
     "dimensions": "235 x 235 x 42 mm (9.25 x 9.25 x 1.65 in)",
     "weight": "1,250 g (2.76 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -3466,6 +3475,7 @@
       "BLE 4.1"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV2-2T1_AP-1.pdf",
+    "image_url": "images/cambium/cambium-xv2-2t1.png",
     "dimensions": "582 x 200 x 80 mm (22.91 x 7.87 x 3.15 in)",
     "weight": "2,700 g (5.95 lb)",
     "antenna_connectors": "None (internal 120º sector antennas)",
@@ -7831,6 +7841,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-221k-quick-start-guide",
+    "image_url": "images/fortinet/fortinet-fap-221k.png",
     "dimensions": "153 x 153 x 50 mm (6.02 x 6.02 x 1.97 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas; antenna type not stated in the guide)",
@@ -7877,6 +7888,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-23jf-qsg",
+    "image_url": "images/fortinet/fortinet-fap-23jf.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal dipole antennas, IPEX)",
@@ -7909,6 +7921,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-831f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-831f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA and dipole antennas, IPEX)",
@@ -7950,6 +7963,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
+    "image_url": "images/fortinet/fortinet-fap-432fr.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "6× N-type (5× 2.4GHz/5.0GHz, 1× 2.4GHz BLE/Zigbee)",
@@ -8057,6 +8071,7 @@
       "BLE/Zigbee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+    "image_url": "images/fortinet/fortinet-fap-233g.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "2× SMA (detachable 2.4/5GHz dipoles) + 2× non-detachable 2.4/5/6GHz dipole antennas",
@@ -8106,6 +8121,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-432f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "N-type (six N-type omni antennas ship: 5× 2.4/5.0GHz, 1× 2.4GHz)",
@@ -8163,6 +8179,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-234f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal patch and dipole antennas, IPEX)",
@@ -8210,6 +8227,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-431f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8234,6 +8252,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-433f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "SMA (external dipole antennas)",
@@ -8259,6 +8278,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-231f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, i-pex (MHF))",
@@ -8282,6 +8302,7 @@
       "BLE/ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortap-u231f-quick-start-guide",
+    "image_url": "images/fortinet/fortinet-fap-u231f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8325,6 +8346,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u431f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8364,6 +8386,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u433f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "RP-SMA (ships with 6× 2.4/5.0 GHz and 4× 5.0 GHz dipole antennas)",
@@ -8414,6 +8437,7 @@
       "ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u432f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "N-type (supports 11 external 5dBi 2.4/5GHz dual band omni antennas)",
@@ -8481,6 +8505,7 @@
       "ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u234f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal patch antennas, IPex)",
@@ -8543,6 +8568,7 @@
       "GPS (with external antenna, for 6 GHz AFC standard power)"
     ],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-444kw.png",
     "dimensions": "31 x 31 x 7.6 cm (12 x 12 x 3 in)",
     "weight": "3.6 kg (7.9 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 360° scan range)",
@@ -8575,6 +8601,7 @@
       "GPS (with external antenna, for 6 GHz AFC standard power)"
     ],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-444kn.png",
     "dimensions": "44 x 34 x 8 cm (18 x 14 x 3 in)",
     "weight": "4.0 kg (8.8 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 70° scan range)",
@@ -8604,6 +8631,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-224kr.png",
     "dimensions": "44 x 34 x 8 cm (18 x 14 x 3 in)",
     "weight": "4.0 kg (8.8 lb)",
     "antenna_connectors": "None (internal ultra narrow fixed right beam antenna; 0° / 15° +/- 7.5° scan range)",
@@ -11959,6 +11987,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1541.png",
     "dimensions": "260 x 260 x 57.4 mm (10.24 x 10.24 x 2.26 in)",
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -11984,6 +12013,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1542.png",
     "dimensions": "260 x 260 x 57.4 mm (10.24 x 10.24 x 2.26 in)",
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "8× RP-SMA female (4× 2.4/5 GHz, 4× 5/6 GHz)",
@@ -12011,6 +12041,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1501-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1501.png",
     "dimensions": "190 x 190 x 38 mm (7.48 x 7.48 x 1.50 in)",
     "weight": "760 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12037,6 +12068,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/alcatel-lucent-omniaccess-stellar-ap1501s-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1501s.png",
     "dimensions": "205 x 205 x 41 mm (8.07 x 8.07 x 1.61 in)",
     "weight": "560 g (1.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12073,6 +12105,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1431-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1431.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "1020 g (2.25 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12102,6 +12135,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1411-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1411.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "1012 g (2.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12135,6 +12169,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1451-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1451.png",
     "dimensions": "260 x 260 x 60 mm (10.23 x 10.23 x 2.36 in)",
     "weight": "2370 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12161,6 +12196,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-ap1301-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1301.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "574 g (1.26 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12189,6 +12225,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1301h-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1301h.png",
     "dimensions": "86 (W) x 29 (D) x 162.5 (H) mm (3.38 x 1.14 x 6.4 in)",
     "weight": "320 g (0.71 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12225,6 +12262,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1311-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1311.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "582 g (1.28 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12258,6 +12296,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1321.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12287,6 +12326,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1322.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "4× RP-SMA female (ANT0-ANT1 dual-band, ANT2-ANT3 5 GHz)",
@@ -12319,6 +12359,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1331-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1331.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "985 g (2.17 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12349,6 +12390,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1351-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1351.png",
     "dimensions": "260 x 260 x 60 mm (10.23 x 10.23 x 2.36 in)",
     "weight": "2372 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12378,6 +12420,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1361.png",
     "dimensions": "243 x 243 x 85 mm (9.56 x 9.56 x 3.34 in)",
     "weight": "2500 g (5.51 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14096,6 +14139,7 @@
       "GPS (L1 and L5)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/15191d1c55ba4592b326d7622082e190?v=855c7eff",
+    "image_url": "images/extreme/extreme-ap3060.png",
     "dimensions": "20.5 x 20.5 x 8.1 cm (8.07 x 8.07 x 3.19 in)",
     "weight": "1.45 kg (3.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14132,6 +14176,7 @@
       "BLE"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d",
+    "image_url": "images/extreme/extreme-ap305cx.png",
     "dimensions": "147 x 147 x 39 mm (5.8 x 5.8 x 1.5 in)",
     "weight": "0.4 kg (0.9 lb)",
     "antenna_connectors": "4× RP-SMA (external omnidirectional 2.4/5 GHz dual band antennas)",
@@ -14176,6 +14221,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
+    "image_url": "images/extreme/extreme-ap310i.png",
     "dimensions": "165 x 165 x 45 mm (6.4 x 6.4 x 1.7 in)",
     "weight": "0.7 kg (1.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14213,6 +14259,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
+    "image_url": "images/extreme/extreme-ap310e.png",
     "dimensions": "165 x 165 x 45 mm (6.4 x 6.4 x 1.7 in)",
     "weight": "0.7 kg (1.5 lb)",
     "antenna_connectors": "4× RP-SMA + 1× RP-SMA for BLE",
@@ -14265,6 +14312,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810",
+    "image_url": "images/extreme/extreme-ap360i.png",
     "dimensions": "190 x 145 x 50 mm (7.4 x 5.7 x 1.9 in)",
     "weight": "estimate 1.0 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14353,6 +14401,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7460a7c327ea455d8cc806fcbc9d07b7?v=b03685b7",
+    "image_url": "images/extreme/extreme-ap410c.png",
     "dimensions": "205 x 205 x 37 mm (8 x 8 x 1.8 in)",
     "weight": "0.9 kg (2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14387,6 +14436,7 @@
       "Scanning radio (sensor, 2x2)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
+    "image_url": "images/extreme/extreme-ap460i.png",
     "dimensions": "260 x 192 x 65 mm (10 x 7.5 x 2.5 in)",
     "weight": "1.7 kg (3.7 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14427,6 +14477,7 @@
       "Scanning radio (sensor, 2x2)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
+    "image_url": "images/extreme/extreme-ap460e.png",
     "dimensions": "260 x 192 x 65 mm (10 x 7.5 x 2.5 in)",
     "weight": "1.8 kg (3.9 lb)",
     "antenna_connectors": "8× N-type + 1× N-type for BLE",
@@ -14623,6 +14674,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
+    "image_url": "images/extreme/extreme-ap510i.png",
     "dimensions": "229 x 229 x 48.15 mm (9 x 9 x 1.89 in)",
     "weight": "1.45 kg (3.4 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14653,6 +14705,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
+    "image_url": "images/extreme/extreme-ap510e.png",
     "dimensions": "229 x 229 x 48.15 mm (9 x 9 x 1.89 in)",
     "weight": "1.56 kg (3.45 lb)",
     "antenna_connectors": "8× RP-SMA + 1× RP-SMA for BLE",
@@ -14678,6 +14731,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
+    "image_url": "images/extreme/extreme-ap510c.png",
     "dimensions": "225 x 225 x 37.5 mm",
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14715,6 +14769,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
+    "image_url": "images/extreme/extreme-ap510cx.png",
     "dimensions": "225 x 225 x 37.5 mm",
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "4× RP-SMA (2.4 GHz/5 GHz) + 4× RP-SMA (5 GHz)",
