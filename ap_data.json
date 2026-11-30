@@ -3333,7 +3333,7 @@
       "GPS/GNSS",
       "Scanning radio"
     ],
-    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
     "image_url": "images/cisco/cisco-9163e.png",
     "dimensions": "245 x 245 x 63.5 mm (9.64 x 9.64 x 2.5 in)",
     "weight": "1.5 kg (3.3 lb)",
@@ -3570,7 +3570,7 @@
       "AI/ML-driven scan radio",
       "Dedicated IoT radio"
     ],
-    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-wireless-9178-access-point/datasheet.html",
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/wireless-9178-series-access-point-ds.html",
     "image_url": "images/cisco/cisco-cw9178i.png",
     "dimensions": "25.1 x 25.1 x 5.1 cm (9.9 x 9.9 x 2.0 in)",
     "weight": "1.87 kg (4.1 lb)",
@@ -3607,6 +3607,9 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9105ax/quick/guide/ap9105axi-getstart.html"
   },
@@ -3637,6 +3640,9 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Torx security screw and mylar label to cover the screw",
@@ -3672,6 +3678,9 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9115ax/quick/guide/ap9115ax-getstart.html"
   },
@@ -3698,6 +3707,9 @@
     "antenna_connectors": "4× RP-TNC (4× 2.4/5 GHz)",
     "operating_temp_range": "-20°C to 50°C (-4°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9115ax/quick/guide/ap9115ax-getstart.html"
   },
@@ -3728,6 +3740,8 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_date": "July 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9120ax/quick/guide/ap9120ax-getstart.html"
   },
@@ -3754,6 +3768,8 @@
     "antenna_connectors": "4× RP-TNC (4× 2.4/5 GHz) + 1× 4-port Smart Antenna (DART) connector",
     "operating_temp_range": "-20°C to 50°C (-4°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_date": "July 10, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9120ax/quick/guide/ap9120ax-getstart.html"
   },
@@ -3784,6 +3800,9 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9130ax/quick/guide/ap9130ax-getstart.html"
   },
@@ -3810,6 +3829,9 @@
     "antenna_connectors": "1× 8-port Smart Antenna (DART-8) connector",
     "operating_temp_range": "-20°C to 50°C (-4°F to 122°F) operating; -30°C to 70°C (-22°F to 158°F) storage",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [],
     "in_box_source": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9130ax/quick/guide/ap9130ax-getstart.html"
   },
@@ -3835,9 +3857,13 @@
     "weight": "492 g (17.35 oz)",
     "operating_temp_range": "0°C to 40°C operating",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR36_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR36_Datasheet",
     "image_url": "images/meraki/meraki-MR36.jpg",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Mount cradle including built-in level tool",
@@ -3879,6 +3905,10 @@
     "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR36H_Datasheet",
     "image_url": "images/meraki/meraki-MR36H.png",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Mount cradle",
@@ -3936,6 +3966,10 @@
     "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR44_Datasheet",
     "image_url": "images/meraki/meraki-MR44.png",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Mount cradle including built-in level tool",
@@ -3977,6 +4011,10 @@
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46_Datasheet",
     "image_url": "images/meraki/meraki-MR46.png",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Mount cradle including built-in level tool",
@@ -4018,6 +4056,10 @@
     "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
     "image_url": "images/meraki/meraki-MR46E.jpg",
     "msrp": "unknown",
+    "end_of_sale_announcement_date": "March 30, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/meraki-wi-fi-6-indoor-access-points-eol.html",
     "in_box": [
       {
         "item": "Mount cradle including built-in level tool",
@@ -4105,7 +4147,7 @@
     "weight": "1.7 kg (3.75 lb)",
     "operating_temp_range": "0°C to 40°C operating",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR57_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR57_Datasheet",
     "image_url": "images/meraki/meraki-MR57.png",
     "msrp": "unknown",
     "in_box": [
@@ -4147,7 +4189,7 @@
     "weight": "1.34 kg",
     "operating_temp_range": "-40°C to 55°C operating and storage",
     "ingress_protection": "IP67",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR76_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR76_Datasheet",
     "image_url": "images/meraki/meraki-MR76.png",
     "msrp": "unknown",
     "in_box": [
@@ -4234,7 +4276,7 @@
       "GPS/GNSS",
       "Scanning radio"
     ],
-    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
+    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
     "image_url": "images/cisco/cisco-9163e.png",
     "dimensions": "245 x 245 x 63.5 mm (9.64 x 9.64 x 2.5 in)",
     "weight": "1.5 kg (3.3 lb)",
@@ -4459,7 +4501,7 @@
       "Dedicated tri-band scanning radio",
       "Accelerometer"
     ],
-    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9174I_Datasheet",
+    "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
     "image_url": "images/cisco/cisco-cw9174i.png",
     "dimensions": "22.6 x 22.6 x 4.9 cm (8.9 x 8.9 x 1.95 in)",
     "weight": "1.52 kg (3.36 lb)",
@@ -4564,7 +4606,7 @@
       "Ultra-Wideband (UWB)",
       "Accelerometer"
     ],
-    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9176D1_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9176I_%2F%2F_CW9176D1_Datasheet",
     "image_url": "images/cisco/cisco-cw9176d1.png",
     "dimensions": "24 x 25 x 5.1 cm (9.5 x 9.5 x 2.0 in)",
     "weight": "1.56 kg (3.4 lb)",
@@ -4605,7 +4647,7 @@
       "Ultra-Wideband (UWB)",
       "Accelerometer"
     ],
-    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9176I_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9176I_%2F%2F_CW9176D1_Datasheet",
     "image_url": "images/cisco/cisco-cw9176i.png",
     "dimensions": "24 x 24 x 5.1 cm (9.5 x 9.5 x 2.0 in)",
     "weight": "1.56 kg (3.4 lb)",
@@ -5630,7 +5672,7 @@
     "end_of_sale_announcement_date": "July 31, 2025",
     "end_of_sale_date": "November 15, 2025",
     "end_of_support_date": "November 15, 2030",
-    "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/d1444fba23cd4a03a7a3b0d868b6972a?v=9233401b",
+    "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/801b46c79c454dc98e1e81606a3f2a1a?v=58a62f88",
     "manufacturer_suggested_replacement": "AP3000",
     "in_box": [
       {
@@ -5853,6 +5895,8 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to +40°C operating; -20°C to +70°C storage",
     "msrp": "unknown",
+    "end_of_sale_date": "4/15/2027",
+    "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/a6c24e7e63be4d90b0e9fbc11e31f6fc?v=96bc60fe",
     "in_box": [
       {
         "item": "mounting bracket for 15/16 in. T-bar ceiling installation",
@@ -11419,6 +11463,8 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F)",
     "msrp": "unknown",
+    "end_of_sale_date": "December 30, 2026",
+    "end_of_sale_url": "https://support.ruckuswireless.com/documents/6159-end-of-sale-announcement-r350-r560-r760",
     "in_box": [
       {
         "item": "adjustable acoustic drop ceiling bracket",
@@ -11575,7 +11621,7 @@
       "BLE",
       "802.15.4 IoT radio (Zigbee/Thread/Matter)"
     ],
-    "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/r770/ds-ruckus-r770.pdf",
+    "datasheet_url": "https://webresources.vistancenetworks.com/download/assets/RUCKUS+R770+Data+Sheet/63e01ff2d7a311f0b362e25980888793",
     "image_url": "images/ruckus/ruckus-r770.png",
     "dimensions": "23.3 cm (L) x 23.3 cm (W) x 5.9 cm (H)",
     "weight": "1.36 kg (3 lb)",
@@ -11646,6 +11692,8 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-10°C to 50°C (14°F to 122°F)",
     "msrp": "unknown",
+    "end_of_sale_date": "December 30, 2026",
+    "end_of_sale_url": "https://support.ruckuswireless.com/documents/6159-end-of-sale-announcement-r350-r560-r760",
     "in_box": [
       {
         "item": "adjustable acoustic drop ceiling bracket",
@@ -12071,6 +12119,8 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
+    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
         "item": "AP410i/e Quick Reference",
@@ -12118,6 +12168,8 @@
     "antenna_connectors": "7× RP-SMA (6× Wi-Fi, 1× BLE)",
     "operating_temp_range": "-20°C to 55°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
+    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
         "item": "AP410i/e Quick Reference",
@@ -12394,7 +12446,7 @@
       "Dedicated tri-frequency sensor",
       "GPS (L1 1575.42 MHz)"
     ],
-    "datasheet_url": "https://www.extremenetworks.com/products/wi-fi-access-points/universal-aps-outdoor/ap5050d",
+    "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7a8cb89e2bc24bc88df63840a50fca74?v=6055d624",
     "image_url": "images/extreme/extreme-ap5050d.png",
     "dimensions": "288 x 478 x 75 mm (11.3 x 18.8 x 2.9 in)",
     "weight": "10.2 lb",

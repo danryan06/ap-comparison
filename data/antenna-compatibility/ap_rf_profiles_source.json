@@ -1994,7 +1994,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-meraki-cw9163e-datasheet",
-          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
           "title": "Cisco Meraki CW9163E datasheet",
           "document_revision": null,
           "locator": null
@@ -2007,7 +2007,7 @@
           "External"
         ],
         "antenna_connectors": "4× N-Type, 1× SMA (GNSS)",
-        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html"
+        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html"
       },
       "notes": null,
       "completeness": {
@@ -2453,7 +2453,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-meraki-mr76-datasheet",
-          "url": "https://documentation.meraki.com/MR/MR_Datasheets/MR76_Datasheet",
+          "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR76_Datasheet",
           "title": "Cisco Meraki MR76 datasheet",
           "document_revision": null,
           "locator": null
@@ -2466,7 +2466,7 @@
           "External"
         ],
         "antenna_connectors": "4× N-type",
-        "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR76_Datasheet"
+        "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR76_Datasheet"
       },
       "notes": "Install guide: four external N-type female dual-band antenna connectors.",
       "completeness": {
@@ -2927,7 +2927,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-cw9163e-datasheet",
-          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
           "title": "Cisco CW9163E datasheet",
           "document_revision": null,
           "locator": null
@@ -2940,7 +2940,7 @@
           "External"
         ],
         "antenna_connectors": "4× N-Type, 1× SMA (GNSS)",
-        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html"
+        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html"
       },
       "notes": "Path groups from CW9163E installation guide port markings (ANT C/D 2.4&5, ANT A/B 6 GHz).",
       "completeness": {
