@@ -5125,7 +5125,7 @@
     "weight": "492 g (17.35 oz)",
     "operating_temp_range": "0°C to 40°C operating",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR36H_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR36H_Datasheet",
     "image_url": "images/meraki/meraki-MR36H.png",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 30, 2026",
@@ -5186,7 +5186,7 @@
     "weight": "739 g (26.07 oz)",
     "operating_temp_range": "0°C to 40°C operating",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR44_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR44_Datasheet",
     "image_url": "images/meraki/meraki-MR44.png",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 30, 2026",
@@ -5276,7 +5276,7 @@
     "antenna_connectors": "6× RP-TNC",
     "operating_temp_range": "0°C to 50°C operating",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
     "image_url": "images/meraki/meraki-MR46E.jpg",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 30, 2026",
@@ -5460,7 +5460,7 @@
     "weight": "0.45 kg",
     "operating_temp_range": "-20°C to 55°C operating",
     "ingress_protection": "IP67",
-    "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR78_Datasheet",
+    "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR78_Datasheet",
     "image_url": "images/meraki/meraki-MR78.png",
     "msrp": "unknown",
     "antenna_gain_dbi": {
@@ -13105,7 +13105,9 @@
     "weight": "368 g (13 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 40°C (32°F to 104°F)",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "end_of_sale_date": "December 30, 2026",
+    "end_of_sale_url": "https://support.ruckuswireless.com/documents/6159-end-of-sale-announcement-r350-r560-r760"
   },
   {
     "vendor": "Ruckus",

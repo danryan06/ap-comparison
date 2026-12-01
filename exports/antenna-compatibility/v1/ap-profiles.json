@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T03:34:35Z",
-  "source_revision": "65eca426e8faa2ee1b4f8f1c57e6756c6eab412c",
+  "generated_at": "2026-12-01T15:17:45Z",
+  "source_revision": "128affe8e5a1e2e4d493f8030afcb02b10d74cfe",
   "profile_count": 84,
   "profiles": [
     {
@@ -2557,7 +2557,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-meraki-mr46e-datasheet",
-          "url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+          "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
           "title": "Cisco Meraki MR46E datasheet",
           "document_revision": null,
           "locator": null
@@ -2570,7 +2570,7 @@
           "antenna_configurations.default.external_interfaces.wifi-rptnc.path_groups"
         ]
       },
-      "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+      "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
       "notes": null
     },
     {

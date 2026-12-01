@@ -2781,7 +2781,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-meraki-mr46e-datasheet",
-          "url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+          "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
           "title": "Cisco Meraki MR46E datasheet",
           "document_revision": null,
           "locator": null
@@ -2794,7 +2794,7 @@
           "External"
         ],
         "antenna_connectors": "6× RP-TNC",
-        "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet"
+        "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet"
       },
       "notes": null,
       "completeness": {
