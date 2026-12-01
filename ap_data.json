@@ -204,9 +204,9 @@
     "model": "TQ3403",
     "wifi_gen_radios": "Generation not stated (2.4/5/6)",
     "spatial_streams": "not stated",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. The AP can also run from an external AC/DC adapter (12 VDC); with both connected, the adapter is primary and PoE is redundant.",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. The AP can also run from an external AC/DC adapter (12 VDC); with both connected, the adapter is primary and PoE is redundant.",
     "ethernet_ports_speed": "1× RJ45 (PORT1, PoE in), speed not stated",
     "antenna_type": [
       "Internal"
@@ -239,9 +239,9 @@
     "model": "TQ7403",
     "wifi_gen_radios": "Generation not stated (2.4/5/6)",
     "spatial_streams": "not stated",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. PoE+ can be supplied on PORT1 and/or PORT2; the AP can also run from an external AC/DC adapter (12 VDC), which is primary when both are connected.",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated) PoE+",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. PoE+ can be supplied on PORT1 and/or PORT2; the AP can also run from an external AC/DC adapter (12 VDC), which is primary when both are connected.",
     "ethernet_ports_speed": "2× RJ45 (PORT1 and PORT2, PoE+ in; PORT2 for static LAG or Cascade mode, disabled by default), speed not stated",
     "antenna_type": [
       "External"
@@ -724,9 +724,9 @@
     "model": "C-260",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 8x8",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE++ (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE+ (standard and class not stated), USB is off and max EIRP is 28.5 dBm at 5 GHz and 25.5 dBm at 2.4 GHz. On PoE++ power or 12V DC, the AP has full function with hitless PoE failover between the two Ethernet ports. Power consumption is 35.2 W (max) / 15.8 W (min) / 30.0 W (avg).",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt PoE++ for full function",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, USB is off and max EIRP is 28.5 dBm at 5 GHz and 25.5 dBm at 2.4 GHz. On PoE++ power or 12V DC, the AP has full function with hitless PoE failover between the two Ethernet ports. Power consumption is 35.2 W (max) / 15.8 W (min) / 30.0 W (avg).",
     "ethernet_ports_speed": "2× 100M/1/2.5/5 GbE (RJ45, PoE++)",
     "antenna_type": [
       "Internal"
@@ -754,9 +754,9 @@
     "model": "C-230",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE (standard and class not stated), USB is off, max EIRP is 31.5 dBm at 5 GHz and 28 dBm at 2.4 GHz, and 5 GHz is limited to 2x2 operation. On PoE+ power or 12V DC, the AP has full function. Power consumption is 26 W (max) / 11.8 W (min) / 22.8 W (avg).",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full function",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, USB is off, max EIRP is 31.5 dBm at 5 GHz and 28 dBm at 2.4 GHz, and 5 GHz is limited to 2x2 operation. On PoE+ power or 12V DC, the AP has full function. Power consumption is 26 W (max) / 11.8 W (min) / 22.8 W (avg).",
     "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, PoE+, LAN1) + 1× 100M/1 GbE (RJ45, LAN2)",
     "antenna_type": [
       "Internal"
@@ -784,9 +784,9 @@
     "model": "C-230E",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE (standard and class not stated), USB is off, both 5 GHz and 2.4 GHz are limited to 2x2 operation, and Tx power is reduced by 6 dB for both radios. On PoE+ or 12V DC, the AP has full function. Power consumption is 25.5 W (max) / 11.8 W (min) / 22.8 W (avg).",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full function",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, USB is off, both 5 GHz and 2.4 GHz are limited to 2x2 operation, and Tx power is reduced by 6 dB for both radios. On PoE+ or 12V DC, the AP has full function. Power consumption is 25.5 W (max) / 11.8 W (min) / 22.8 W (avg).",
     "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, PoE+, LAN1) + 1× 100M/1 GbE (RJ45, LAN2)",
     "antenna_type": [
       "External"
@@ -811,9 +811,9 @@
     "model": "O-235",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE (standard and class not stated), USB is off and 5 GHz is limited to 2x2 operation. On PoE+ power, the AP has full function. Power consumption is 27 W (max) / 12 W (min) / 23.4 W (avg).",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full function",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, USB is off and 5 GHz is limited to 2x2 operation. On PoE+ power, the AP has full function. Power consumption is 27 W (max) / 12 W (min) / 23.4 W (avg).",
     "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (IP67 weatherproof RJ45, PoE+, LAN1) + 1× 100M/1 GbE (IP67 weatherproof RJ45, LAN2)",
     "antenna_type": [
       "Internal"
@@ -842,9 +842,9 @@
     "model": "O-235E",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
+    "min_poe_class": "802.3af (Class 3)",
     "recommended_poe": "802.3at (class not stated) PoE+ for full function",
-    "behavior_min_power": "On PoE (standard and class not stated), USB is off, both 5 GHz and 2.4 GHz are limited to 2x2 operation, and Tx power is reduced by 6 dB for both radios. On PoE+ (the datasheet lists 802.3at PoE support), the AP has full function. Power consumption is 25.5 W (max) / 12 W (min) / 23.4 W (avg).",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, USB is off, both 5 GHz and 2.4 GHz are limited to 2x2 operation, and Tx power is reduced by 6 dB for both radios. On PoE+ (the datasheet lists 802.3at PoE support), the AP has full function. Power consumption is 25.5 W (max) / 12 W (min) / 23.4 W (avg).",
     "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (IP67 weatherproof RJ45, PoE+, LAN1) + 1× 100M/1 GbE (IP67 weatherproof RJ45, LAN2)",
     "antenna_type": [
       "External"
@@ -869,9 +869,9 @@
     "model": "C-200",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE (standard and class not stated), the AP has full function. Power consumption is 12.4 W (max) / 4.3 W (min) / 11 W (avg). Also accepts 12V DC.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for full function",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, the AP has full function. Power consumption is 12.4 W (max) / 4.3 W (min) / 11 W (avg). Also accepts 12V DC.",
     "ethernet_ports_speed": "1× 100M/1 GbE (RJ45, PoE)",
     "antenna_type": [
       "Internal"
@@ -898,9 +898,9 @@
     "model": "C-250",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 8x8",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE++ (standard and class not stated) for full function",
-    "behavior_min_power": "On PoE+ (standard and class not stated), USB is off and max EIRP is 28.5 dBm at 5GHz and 25.5 dBm at 2.4GHz. On PoE++ power, the AP has full function. A 12V DC 3.3 A input is an alternative. Power consumption is 34.4 W (max) / 14.0 W (min) / 28.6 W (avg).",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3bt PoE++ for full function",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, USB is off and max EIRP is 28.5 dBm at 5GHz and 25.5 dBm at 2.4GHz. On PoE++ power, the AP has full function. A 12V DC 3.3 A input is an alternative. Power consumption is 34.4 W (max) / 14.0 W (min) / 28.6 W (avg).",
     "ethernet_ports_speed": "2× 100M/1/2.5 GbE (RJ45, PoE++)",
     "antenna_type": [
       "Internal"
@@ -7879,9 +7879,9 @@
     "model": "FAP-23JF",
     "wifi_gen_radios": "Generation not stated (2.4/5)",
     "spatial_streams": "not stated",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), the guide states no reduced-power behavior. LAN 3 provides PSE (PoE out). A 54V DC 0.8A power input is an alternative (adapter not included).",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3af (class not stated) PoE",
+    "behavior_min_power": "On 802.3af (class not stated) PoE, the guide states no reduced-power behavior. LAN 3 provides PSE (PoE out). A 54V DC 0.8A power input is an alternative (adapter not included).",
     "ethernet_ports_speed": "1× GE (RJ45, WAN/PoE in) + 3× GE (RJ45, LAN 1-3; LAN 3 PSE) + PT IN/PT OUT pass-through",
     "antenna_type": [
       "Internal"
@@ -9672,9 +9672,9 @@
     "model": "U7 Pro XG Wall",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 22W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 22W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 10 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9700,9 +9700,9 @@
     "model": "U7 Pro Outdoor",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 21W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 21W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1/2.5 GbE (RJ45)",
     "antenna_type": [
       "Directional",
@@ -9755,9 +9755,9 @@
     "model": "U7 Pro Max",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 4x4 / 2x2",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 25W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 25W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1/2.5 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9792,9 +9792,9 @@
     "model": "U7 Long-Range",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
     "spatial_streams": "2x2 / 3x3",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 14W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 14W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 2.5 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9826,9 +9826,9 @@
     "model": "U7 Outdoor",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 19W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 19W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1/2.5 GbE (RJ45)",
     "antenna_type": [
       "Directional",
@@ -9879,9 +9879,9 @@
     "model": "U7 Mesh",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 2.5 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9922,9 +9922,9 @@
     "model": "U6 Enterprise",
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "2x2 / 4x4 / 4x4",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 22W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 22W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1/2.5 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9957,9 +9957,9 @@
     "model": "U6 Pro",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -9992,9 +9992,9 @@
     "model": "U6 Long-Range",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 4x4",
-    "min_poe_class": "PoE+ (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated)",
-    "behavior_min_power": "On PoE+ (standard and class not stated), max power consumption is 18.5W. Ubiquiti lists no reduced-power mode. Ubiquiti notes the AP also supports passive 48V.",
+    "min_poe_class": "802.3at (Class 4)",
+    "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
+    "behavior_min_power": "On 802.3at (Class 4) PoE+, max power consumption is 18.5W. Ubiquiti lists no reduced-power mode. Ubiquiti notes the AP also supports passive 48V.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -10027,9 +10027,9 @@
     "model": "U6+",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 9W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 9W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -10061,9 +10061,9 @@
     "model": "U6 Lite",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 12W. Ubiquiti lists no reduced-power mode. Ubiquiti notes the AP also supports passive 48V.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 12W. Ubiquiti lists no reduced-power mode. Ubiquiti notes the AP also supports passive 48V.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -10095,9 +10095,9 @@
     "model": "U6 In-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE+ (standard and class not stated), required for PoE output",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 13W (excluding PoE output). Ubiquiti lists no reduced-power mode. PoE+ is required for PoE output.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3at (Class 4) PoE+, required for PoE output",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 13W (excluding PoE output). Ubiquiti lists no reduced-power mode. PoE+ is required for PoE output.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45, data-in) + 4× 1 GbE (RJ45, data-out; 1 with PoE output)",
     "antenna_type": [
       "Internal"
@@ -10129,9 +10129,9 @@
     "model": "U6 Mesh",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 4x4",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 13W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "1× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
@@ -10164,9 +10164,9 @@
     "model": "U6 Mesh Pro",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "PoE (standard and class not stated)",
-    "recommended_poe": "PoE (standard and class not stated)",
-    "behavior_min_power": "On PoE (standard and class not stated), max power consumption is 9W. Ubiquiti lists no reduced-power mode.",
+    "min_poe_class": "802.3af (Class 3)",
+    "recommended_poe": "802.3af (Class 3) PoE for normal operation",
+    "behavior_min_power": "On 802.3af (Class 3) PoE, max power consumption is 9W. Ubiquiti lists no reduced-power mode.",
     "ethernet_ports_speed": "2× 1 GbE (RJ45)",
     "antenna_type": [
       "Internal"
