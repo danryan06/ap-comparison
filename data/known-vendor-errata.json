@@ -134,72 +134,64 @@
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a00129290enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 503 Series datasheet (a00129290enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-503r",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a00133164enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 500R Series datasheet (a00133164enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-605h",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a00136586enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 600H Series datasheet (a00136586enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-605r",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a00133163enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 600R Series datasheet (a00133163enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-721h",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a50014767enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 720H Series datasheet (a50014767enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-723h",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a50014767enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 720H Series datasheet (a50014767enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "aruba-ap-725h",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a50014767enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 720H Series datasheet (a50014767enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "juniper-ap-723h",
       "field": "operating_temp_range",
       "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
       "url": "https://www.hpe.com/psnow/doc/a50014767enw",
-      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
-      "confirmed": false,
-      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F); the 720H Series datasheet (a50014767enw) prints \"–25°C to +55°C / +13°F to +131°F\".",
+      "confirmed": true
     },
     {
       "ap": "ruckus-t750",
