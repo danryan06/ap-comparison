@@ -1,8 +1,13 @@
 # AP Data Template Guide
 
-Use this template when submitting new AP entries. The canonical JSON template is `ap_template.json`. Copy it and replace the sample values. Every factual value must come from vendor documentation.
+Use this template when submitting new AP entries. Every factual value must come from vendor documentation.
 
-## Template JSON
+There are two template files:
+
+- `ap_template.json` is the core entry: the required fields plus `image_url`. Copy it and replace the sample values.
+- `templates/ap_optional_fields_template.json` is a labeled example of every optional field. Add an optional field only when it applies to the AP and a vendor document states it. Do not copy the whole file into an entry.
+
+## Core template (`ap_template.json`)
 
 ```json
 {
@@ -15,19 +20,36 @@ Use this template when submitting new AP entries. The canonical JSON template is
   "behavior_min_power": "On 802.3at (Class 4), USB and the second Ethernet port are disabled, the 5 GHz and 6 GHz radios are limited to 2x2, and maximum transmit power is reduced by 3 dB on all radios. On 802.3af (Class 3), the AP boots for staging only with all radios disabled.",
   "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, PoE in) + 1× 1 GbE (RJ45, PoE out)",
   "antenna_type": ["Internal"],
+  "form_factor": "Indoor",
+  "radios_iot_features": ["BLE"],
+  "datasheet_url": "https://vendor.example.com/datasheet.pdf",
+  "image_url": "images/vendor/vendor-model.png",
+  "dimensions": "200 x 200 x 45 mm (7.9 x 7.9 x 1.8 in)",
+  "weight": "1.0 kg (2.2 lb)",
+  "antenna_connectors": "None (internal antennas)",
+  "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating",
+  "msrp": "unknown"
+}
+```
+
+## Optional fields example (`templates/ap_optional_fields_template.json`)
+
+```json
+{
+  "hardened": true,
   "antenna_gain_dbi": {
     "2.4": 4.5,
     "5": 5.0,
     "6": 5.5
   },
   "beamwidth": {
-    "2.4": "70° x 70° (optional)",
-    "5": "70° x 70° (optional)",
-    "6": "60° x 60° (optional)"
+    "2.4": "70° x 70°",
+    "5": "70° x 70°",
+    "6": "60° x 60°"
   },
   "antenna_modes": [
     {
-      "mode": "Dual 5 GHz (optional)",
+      "mode": "Dual 5 GHz",
       "antenna_gain_dbi": {
         "2.4": 4.5,
         "5-lower": 5.0,
@@ -38,30 +60,22 @@ Use this template when submitting new AP entries. The canonical JSON template is
       }
     }
   ],
-  "form_factor": "Indoor",
-  "radios_iot_features": [
-    "BLE",
-    "802.15.4 IoT radio",
-    "GPS/GNSS",
-    "Scanning radio"
-  ],
-  "datasheet_url": "https://example.com/datasheet.pdf",
-  "image_url": "images/vendor/vendor-model.png",
-  "dimensions": "200 x 200 x 45 mm (7.9 x 7.9 x 1.8 in)",
-  "weight": "1.0 kg (2.2 lb)",
-  "antenna_connectors": "None (internal antennas)",
-  "operating_temp_range": "0°C to 50°C operating",
-  "operating_humidity": "5% to 95% RH non-condensing (optional)",
-  "ingress_protection": "IP67 (optional)",
-  "hazloc_certification": "Class I, Division 2, Groups A, B, C, D (optional)",
+  "operating_humidity": "5% to 95% RH non-condensing",
+  "ingress_protection": "IP67",
+  "hazloc_certification": "Class I, Division 2, Groups A, B, C, D",
   "environmental_certifications": ["EN 50155", "IEC 61373"],
   "environmental_certifications_source": "https://vendor.example.com/datasheet.pdf",
-  "msrp": "unknown",
-  "end_of_sale_announcement_date": "February 7, 2025 (optional)",
-  "end_of_sale_date": "August 7, 2025 (optional)",
-  "end_of_support_date": "August 7, 2030 (optional)",
-  "end_of_sale_url": "https://vendor.com/eol-notice (optional)",
-  "manufacturer_suggested_replacement": "AP-655, AP-675 (optional)",
+  "supplemental_sources": [
+    {
+      "field": "spatial_streams",
+      "url": "https://vendor.example.com/ordering-guide.pdf"
+    }
+  ],
+  "end_of_sale_announcement_date": "February 7, 2025",
+  "end_of_sale_date": "August 7, 2025",
+  "end_of_support_date": "2030-08-07",
+  "end_of_sale_url": "https://vendor.example.com/eol-notice",
+  "manufacturer_suggested_replacement": "AP-655, AP-675",
   "in_box": [
     {
       "item": "Mounting bracket",
@@ -69,14 +83,23 @@ Use this template when submitting new AP entries. The canonical JSON template is
       "qty": 1
     }
   ],
-  "in_box_source": "https://vendor.com/quick-start-guide",
-  "in_box_condition": "Ready to Go option (optional)"
+  "in_box_source": "https://vendor.example.com/quick-start-guide.pdf",
+  "in_box_condition": "Ready to Go option"
 }
 ```
 
+## Required fields
+
+`validate-data.js` fails an entry that lacks any of these or gives one the wrong type:
+
+- Non-empty strings: `vendor`, `model`, `wifi_gen_radios`, `spatial_streams`, `min_poe_class`, `recommended_poe`, `behavior_min_power`, `ethernet_ports_speed`, `form_factor`, `datasheet_url` (https), `dimensions`, `weight`, `antenna_connectors`, `operating_temp_range`, `msrp`
+- Arrays: `antenna_type` (non-empty), `radios_iot_features` (may be `[]`)
+
+Every other field is optional. `image_url` is optional because some APs have no vendor image; give it whenever one exists.
+
 ## Field Descriptions
 
-### Required Fields
+### Identity
 
 - **vendor**: Manufacturer name (e.g., "Cisco", "Aruba", "Juniper")
 - **model**: Model number/name (e.g., "AP-615", "9178I", "AP45")

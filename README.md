@@ -124,11 +124,12 @@ After a maintainer reviews the issue and adds the `ap-submission` label, GitHub 
 ├── site-header.js     # Shared site header and navigation
 ├── ap_data.json       # Main data file
 ├── mounts.json        # Orderable mounting parts
-├── ap_template.json   # AP entry template
+├── ap_template.json   # AP entry template (required fields)
 ├── AP_TEMPLATE_GUIDE.md # Field rules for new entries
 ├── data/antenna-compatibility/  # RF profile authoring source + taxonomy
 ├── exports/antenna-compatibility/v1/  # Public AP RF profile export + schema
-├── templates/         # in_box and mount templates
+├── templates/         # optional-field, in_box and mount templates
+│   ├── ap_optional_fields_template.json
 │   ├── in_box_template.json
 │   └── mount_template.json
 ├── images/            # AP product images
@@ -142,7 +143,7 @@ After a maintainer reviews the issue and adds the `ap-submission` label, GitHub 
 
 ### Data Format
 
-The `ap_data.json` file contains an array of AP objects. The entry template is `ap_template.json`. Field rules are in `AP_TEMPLATE_GUIDE.md`. Orderable mounting parts are in `mounts.json`. What ships with an AP is `in_box` on that AP.
+The `ap_data.json` file contains an array of AP objects. The entry template is `ap_template.json` (required fields); optional fields are shown in `templates/ap_optional_fields_template.json`. Field rules are in `AP_TEMPLATE_GUIDE.md`. Orderable mounting parts are in `mounts.json`. What ships with an AP is `in_box` on that AP.
 
 ### Antenna compatibility export (v1)
 
