@@ -7992,9 +7992,9 @@
     "model": "FAP-831F",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 8x8 (mode 1) or 4x4+4x4 (mode 2, dual 5 GHz)",
-    "min_poe_class": "802.3at (class not stated)",
+    "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
-    "behavior_min_power": "On 802.3at (class not stated), the guide states no reduced-power behavior. Both LAN ports accept 802.3at PoE. An optional 12V DC 3A adapter (not included) is an alternative.",
+    "behavior_min_power": "On 802.3af (class not stated), the AP runs in Low Mode: the radios drop to 2x2 ([2x2|2x2] with a single 5 GHz radio, [2x2|2x2|2x2] in dual 5 GHz mode), transmit power is 10 dBm, and USB is disabled. On a single 802.3at (class not stated) input, or two 802.3af inputs, the AP runs in High Mode: the radios run (8x8|4x4) with a single 5 GHz radio or [4x4|4x4|4x4] in dual 5 GHz mode, and USB is disabled. Two 802.3at inputs or DC power (optional 12V DC 3A adapter, not included) give Full Mode with USB enabled.",
     "ethernet_ports_speed": "1× 5 GbE (RJ45, LAN1, 802.3at PoE in) + 1× 1 GbE (RJ45, LAN2, 802.3at PoE in)",
     "antenna_type": [
       "Internal"
@@ -8042,6 +8042,14 @@
       },
       {
         "field": "weight",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "min_poe_class",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "behavior_min_power",
         "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
       }
     ]
