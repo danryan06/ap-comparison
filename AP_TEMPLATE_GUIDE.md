@@ -115,6 +115,7 @@ Every other field is optional. `image_url` is optional because some APs have no 
   - `"Wi-Fi 7 (5/6 Low/6 High)"`: separate 6 GHz low and high radios, as the vendor names them
   - `"Wi-Fi 7 (2.4/5 or 2.4/6)"`, `"Wi-Fi 7 (2.4/5 or 5/6)"`: two radios where one switches bands; list the band pairs the vendor documents, joined by "or"
   - `"Wi-Fi 6 (2.4/5 or 5/5)"`, `"Wi-Fi 6 (2.4/5 or 2.4/5/5)"`, `"Wi-Fi 6E (5/5 or 5/6)"`, `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6)"`, `"Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)"`: the same rule with three documented band sets
+  - `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6 or 2.4/6)"`: the same rule with four documented band sets (Extreme AP3020)
   - `"Wi-Fi 7 (5/5/5/6 or 5/5/6/6)"`, `"Wi-Fi 7 (5/5)"`, `"Wi-Fi 6E (2.4/5/5/6)"`: one entry per radio when the AP has more than one radio in a band
   - Do not combine generations (no `"Wi-Fi 6/7"`). Older standards use the IEEE name, e.g. `"802.11g"`.
   - The Finder reads the generation and whether a 6 GHz radio is present from this field. A new format makes `test-wifi-filter.js` fail until a test case is added for it.

@@ -1717,6 +1717,47 @@ function buildProfiles(aps) {
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
   ], 'Spec page lists external omnidirectional antenna gains (2 per band) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
 
+  simpleExternal('TP-Link Omada', 'EAP775-Outdoor', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'Datasheet: 2x external omnidirectional antennas per band on 2.4 and 5 GHz (2 antennas ship); 6 GHz uses internal antennas only. Connector family not stated; consumers must return review_required.');
+  simpleExternal('Ubiquiti', 'U7 Industrial', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Tech specs list external omni antenna gains (2.4 and 5 GHz) and an omni antenna set but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  {
+    const ap = findAp(aps, 'Extreme', 'AP3020X');
+    const portsGuide = {
+      source_id: 'extreme-ap3020x-antenna-ports',
+      url: 'https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/ap3020x_antenna_ports.shtml',
+      title: 'AP3020 and AP3020X Installation Guide: AP3020X Antenna Ports',
+      document_revision: '9041103-00 Rev AA',
+      locator: null
+    };
+    profiles.push(baseProfile(ap, {
+      antenna_architecture: 'simultaneous',
+      extra_sources: [portsGuide],
+      antenna_configurations: [
+        config({
+          active_bands: ['2.4', '5', '6'],
+          integrated_antenna_groups: [
+            { group_id: 'integral-5low-6', count: 2, bands: ['5', '6'], removable: false }
+          ],
+          external_interfaces: [
+            iface({
+              interface_id: 'wifi-rpsma',
+              family: 'rp-sma',
+              connector_count: 2,
+              rf_path_count: 2,
+              path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
+              source_ids: [...defaultSourceIds(ap), portsGuide.source_id]
+            })
+          ]
+        })
+      ],
+      notes: 'Installation guide: ports 2 and 4 are RP-SMA connectors for 2.4 GHz-Full and 5 GHz-Full (2x ML-2452-APA2-02 ship); ports 1 and 3 are external integral-type antennas for 5 GHz-Low and 6 GHz-Full. Which ports each radio mode uses differs between the guide pages (Antenna Connectors lists ports 1 and 3 for 5 GHz in mode 2), so the per-mode port map needs review.'
+    }));
+  }
+
   // --- Additions from vendor-supplied PDFs (Aruba, Juniper, Cisco) ---
   simpleExternal('Aruba', 'AP-534', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,

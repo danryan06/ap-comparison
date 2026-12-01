@@ -1,9 +1,9 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T03:34:35Z",
-  "source_revision": "65eca426e8faa2ee1b4f8f1c57e6756c6eab412c",
-  "profile_count": 84,
+  "generated_at": "2026-12-01T15:17:58Z",
+  "source_revision": "bc14b9e441585eebf9a88850904b34b97ce20c46",
+  "profile_count": 87,
   "profiles": [
     {
       "ap_id": "alcatel-lucent:ap1322",
@@ -2557,7 +2557,7 @@
       "rf_sources": [
         {
           "source_id": "cisco-meraki-mr46e-datasheet",
-          "url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+          "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
           "title": "Cisco Meraki MR46E datasheet",
           "document_revision": null,
           "locator": null
@@ -2570,7 +2570,7 @@
           "antenna_configurations.default.external_interfaces.wifi-rptnc.path_groups"
         ]
       },
-      "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
+      "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
       "notes": null
     },
     {
@@ -4016,6 +4016,101 @@
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/683d99cb0cda4cb0b1c7f35275426fb6?v=f22e6320",
       "notes": null
+    },
+    {
+      "ap_id": "extreme:ap3020x",
+      "hardware_profile_id": "extreme:ap3020x",
+      "vendor": "Extreme",
+      "model": "AP3020X",
+      "display_name": "Extreme AP3020X",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "simultaneous",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [
+            {
+              "group_id": "integral-5low-6",
+              "count": 2,
+              "bands": [
+                "5",
+                "6"
+              ],
+              "removable": false
+            }
+          ],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rpsma",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-sma",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "extreme-ap3020x-datasheet",
+                "extreme-ap3020x-antenna-ports"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "extreme-ap3020x-datasheet",
+          "url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/ap3020-series-access-points?v=0901f476",
+          "title": "Extreme AP3020X datasheet",
+          "document_revision": null,
+          "locator": null
+        },
+        {
+          "source_id": "extreme-ap3020x-antenna-ports",
+          "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/ap3020x_antenna_ports.shtml",
+          "title": "AP3020 and AP3020X Installation Guide: AP3020X Antenna Ports",
+          "document_revision": "9041103-00 Rev AA",
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+        ]
+      },
+      "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/ap3020-series-access-points?v=0901f476",
+      "notes": "Installation guide: ports 2 and 4 are RP-SMA connectors for 2.4 GHz-Full and 5 GHz-Full (2x ML-2452-APA2-02 ship); ports 1 and 3 are external integral-type antennas for 5 GHz-Low and 6 GHz-Full. Which ports each radio mode uses differs between the guide pages (Antenna Connectors lists ports 1 and 3 for 5 GHz in mode 2), so the per-mode port map needs review."
     },
     {
       "ap_id": "extreme:ap305cx",
@@ -7557,6 +7652,148 @@
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
       "notes": "Spec page lists external omnidirectional antenna gains but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required."
+    },
+    {
+      "ap_id": "tp-link-omada:eap775-outdoor",
+      "hardware_profile_id": "tp-link-omada:eap775-outdoor",
+      "vendor": "TP-Link Omada",
+      "model": "EAP775-Outdoor",
+      "display_name": "TP-Link Omada EAP775-Outdoor",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 2,
+              "rf_path_count": 2,
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "tp-link-omada-eap775-outdoor-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "tp-link-omada-eap775-outdoor-datasheet",
+          "url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260522/Datasheet_EAP775-Outdoor%20v1.pdf",
+          "title": "TP-Link Omada EAP775-Outdoor datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family"
+        ]
+      },
+      "datasheet_url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260522/Datasheet_EAP775-Outdoor%20v1.pdf",
+      "notes": "Datasheet: 2x external omnidirectional antennas per band on 2.4 and 5 GHz (2 antennas ship); 6 GHz uses internal antennas only. Connector family not stated; consumers must return review_required."
+    },
+    {
+      "ap_id": "ubiquiti:u7-industrial",
+      "hardware_profile_id": "ubiquiti:u7-industrial",
+      "vendor": "Ubiquiti",
+      "model": "U7 Industrial",
+      "display_name": "Ubiquiti U7 Industrial",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "ubiquiti-u7-industrial-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "ubiquiti-u7-industrial-datasheet",
+          "url": "https://techspecs.ui.com/unifi/wifi/u7-industrial",
+          "title": "Ubiquiti U7 Industrial datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      },
+      "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-industrial",
+      "notes": "Tech specs list external omni antenna gains (2.4 and 5 GHz) and an omni antenna set but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required."
     },
     {
       "ap_id": "ubiquiti:u7-outdoor",
