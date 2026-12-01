@@ -4657,7 +4657,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9117AXI",
+    "model": "9117AXI",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 8x8",
     "min_poe_class": "802.3af (class not stated)",
@@ -4674,7 +4674,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741989.html",
-    "image_url": "images/cisco/cisco-c9117axi.png",
+    "image_url": "images/cisco/cisco-9117axi.png",
     "dimensions": "22 x 22 x 4.93 cm (8.70 x 8.70 x 1.94 in) without mounting bracket and mounting features; 22 x 22 x 5.56 cm (8.70 x 8.70 x 2.19 in) without mounting bracket",
     "weight": "1.4 kg (3.02 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4689,7 +4689,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9120AXP",
+    "model": "9120AXP",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3af (class not stated)",
@@ -4702,7 +4702,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
-    "image_url": "images/cisco/cisco-c9120axp.png",
+    "image_url": "images/cisco/cisco-9120axp.png",
     "dimensions": "21.6 x 21.6 x 5.1 cm (8.5 x 8.05 x 2.0 in), without mounting brackets",
     "weight": "1.36 kg (3 lb)",
     "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
@@ -4716,7 +4716,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9124AXI",
+    "model": "9124AXI",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
@@ -4736,7 +4736,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
-    "image_url": "images/cisco/cisco-c9124axi.png",
+    "image_url": "images/cisco/cisco-9124axi.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4751,7 +4751,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9124AXD",
+    "model": "9124AXD",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
@@ -4775,7 +4775,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
-    "image_url": "images/cisco/cisco-c9124axd.png",
+    "image_url": "images/cisco/cisco-9124axd.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -4790,7 +4790,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9124AXE",
+    "model": "9124AXE",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5 or 2.4/5/5)",
     "spatial_streams": "4x4 / 4x4, or 4x4 / 2x2+2x2 (two 5 GHz radios)",
     "min_poe_class": "802.3at (class not stated)",
@@ -4806,7 +4806,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
-    "image_url": "images/cisco/cisco-c9124axe.png",
+    "image_url": "images/cisco/cisco-9124axe.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "3.1 kg (7 lb)",
     "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
@@ -4821,7 +4821,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "C9136I",
+    "model": "Catalyst 9136I",
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "4x4 / 8x8 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
@@ -4842,7 +4842,7 @@
       "Environmental sensors (TVOC air quality, temperature, humidity)"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9136-access-point-ds-cte-en.html",
-    "image_url": "images/cisco/cisco-c9136i.png",
+    "image_url": "images/cisco/cisco-9136i.png",
     "dimensions": "25.1 x 25.1 x 5.6 cm (9.9 x 9.9 x 2.2 in), without mounting brackets",
     "weight": "1.65 kg (3.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4852,7 +4852,7 @@
   },
   {
     "vendor": "Cisco",
-    "model": "CW9162I",
+    "model": "Catalyst 9162I",
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
@@ -4872,7 +4872,7 @@
       "BLE 5.1"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/cat-9162-series-access-points-ds.html",
-    "image_url": "images/cisco/cisco-cw9162i.png",
+    "image_url": "images/cisco/cisco-9162i.png",
     "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in), without mounting brackets",
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",

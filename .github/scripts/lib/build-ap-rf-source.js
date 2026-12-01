@@ -1760,7 +1760,7 @@ function buildProfiles(aps) {
     { interface_id: 'gnss-sma', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'sma',
       connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
   ], 'Datasheet: 4x RP-SMA antenna ports and 1x SMA GNSS port; certified for antenna gains up to 15 dBi (5 GHz). Radios are 5 GHz 2x2 and 5/6 GHz 2x2; the per-port band map is not published.');
-  simpleExternal('Cisco', 'C9124AXE', ['2.4', '5'], [
+  simpleExternal('Cisco', '9124AXE', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
   ], 'Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
   {
@@ -1792,7 +1792,7 @@ function buildProfiles(aps) {
     }));
   }
   {
-    const ap = findAp(aps, 'Cisco', 'C9120AXP');
+    const ap = findAp(aps, 'Cisco', '9120AXP');
     profiles.push(baseProfile(ap, {
       antenna_architecture: 'external_only',
       antenna_configurations: [
