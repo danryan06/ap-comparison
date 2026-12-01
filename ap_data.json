@@ -711,6 +711,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460D-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-460d.png",
     "dimensions": "240 x 240 x 42.5 mm (9.45 x 9.45 x 1.67 in)",
     "weight": "2 kg (4.4 lb)",
     "antenna_connectors": "None (internal directional antennas, switchable beamwidth)",
@@ -740,6 +741,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-260-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-260.png",
     "dimensions": "230 x 230 x 45 mm (9.1 x 9.1 x 1.77 in)",
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -769,6 +771,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-230.png",
     "dimensions": "205 x 205 x 45.8 mm (8.1 x 8.1 x 1.8 in)",
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -794,6 +797,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-230e.png",
     "dimensions": "219 x 205 x 45.8 mm (8.6 x 8.1 x 1.8 in)",
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "6× RP-SMA female",
@@ -824,6 +828,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235-Datasheet.pdf",
+    "image_url": "images/arista/arista-o-235.png",
     "dimensions": "211.1 x 209.4 x 52.2 mm (8.3 x 8.2 x 2.1 in)",
     "weight": "1.2 kg (2.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -850,6 +855,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235E-Datasheet.pdf",
+    "image_url": "images/arista/arista-o-235e.png",
     "dimensions": "211.1 x 223.4 x 52.2 mm (8.3 x 8.8 x 2.1 in)",
     "weight": "1.4 kg (3.1 lb)",
     "antenna_connectors": "6× N-type",
@@ -876,6 +882,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-200-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-200.png",
     "dimensions": "167 x 167 x 44 mm (5.5 x 5.5 x 1.5 in)",
     "weight": "0.5 kg (1.1 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -908,6 +915,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-250-Datasheet.pdf",
+    "image_url": "images/arista/arista-c-250.png",
     "dimensions": "230 x 230 x 49 mm (9.1 x 9.1 x 1.9 in)",
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2295,6 +2303,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "image_url": "images/aruba/aruba-ap-503h.png",
     "dimensions": "86 (W) x 40 (D) x 150 (H) mm",
     "weight": "290 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
@@ -2324,6 +2333,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00096366enw",
+    "image_url": "images/aruba/aruba-ap-505h.png",
     "dimensions": "86 (W) x 47 (D) x 150 (H) mm",
     "weight": "360 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
@@ -2350,6 +2360,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00129290enw",
+    "image_url": "images/aruba/aruba-ap-503.png",
     "dimensions": "145 (W) x 145 (D) x 35 (H) mm without mount bracket; 145 x 145 x 51 mm with mount bracket",
     "weight": "255 g without mount bracket; 270 g with mount bracket",
     "antenna_connectors": "None (internal antennas)",
@@ -2383,6 +2394,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00133164enw",
+    "image_url": "images/aruba/aruba-ap-503r.png",
     "dimensions": "150 (W) x 150 (D) x 39 (H) mm",
     "weight": "320 g",
     "antenna_connectors": "None (internal antennas)",
@@ -2415,6 +2427,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "image_url": "images/aruba/aruba-ap-534.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "4× RP-SMA female (A0-A3, dual band 2.4/5 GHz)",
@@ -2444,6 +2457,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
+    "image_url": "images/aruba/aruba-ap-535.png",
     "dimensions": "240 (W) x 240 (D) x 57 (H) mm (9.4 x 9.4 x 2.2 in), excluding mount bracket",
     "weight": "1270 g (44.8 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -2483,6 +2497,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00064820enw",
+    "image_url": "images/aruba/aruba-ap-555.png",
     "dimensions": "260 (W) x 260 (D) x 61 (H) mm (10.2 x 10.2 x 2.3 in), excluding mount bracket",
     "weight": "1570 g (55.4 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -2497,7 +2512,7 @@
     "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
-    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts unrestricted and applies programmable feature restrictions in the configured priority order to stay within the 802.3af budget; the datasheet does not list which reductions those are. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
     "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
     "antenna_type": [
       "Internal"
@@ -2513,6 +2528,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "image_url": "images/aruba/aruba-ap-565ex.png",
     "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
     "weight": "1.03 kg (2.27 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2535,7 +2551,7 @@
     "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+ for no restrictions",
-    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts up unrestricted and may apply programmable restrictions depending on the PoE budget and actual power. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
+    "behavior_min_power": "On 802.3af (class not stated) with IPM disabled, the 2.4 GHz radio is lowered to 1x1:1. With IPM enabled on 802.3af, the AP starts unrestricted and applies programmable feature restrictions in the configured priority order to stay within the 802.3af budget; the datasheet does not list which reductions those are. On 802.3at, there are no restrictions. Maximum power consumption is 15.6W (4.2W idle).",
     "ethernet_ports_speed": "1× 10M/100M/1 GbE (RJ45, E0, PoE in)",
     "antenna_type": [
       "Directional"
@@ -2555,6 +2571,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00108910enw",
+    "image_url": "images/aruba/aruba-ap-567ex.png",
     "dimensions": "16.5 (W) x 16.5 (D) x 13 (H) cm (6.5 x 6.5 x 5.1 in), excluding mount",
     "weight": "1.09 kg (2.4 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2593,6 +2610,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "image_url": "images/aruba/aruba-ap-575ex.png",
     "dimensions": "24 (W) x 24 (D) x 27 (H) cm (9.4 x 9.4 x 10.6 in), excluding mount",
     "weight": "2.5 kg (5.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2635,6 +2653,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00099375enw",
+    "image_url": "images/aruba/aruba-ap-577ex.png",
     "dimensions": "23 (W) x 22 (D) x 14 (H) cm (9.0 x 8.7 x 5.6 in), excluding mount",
     "weight": "2.1 kg (4.6 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2674,6 +2693,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "image_url": "images/aruba/aruba-ap-585ex.png",
     "dimensions": "324 (W) x 313 (D) x 320 (H) mm (12.6 x 12.3 x 9.6 in)",
     "weight": "5.24 kg (11.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -2724,6 +2744,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00121673enw",
+    "image_url": "images/aruba/aruba-ap-587ex.png",
     "dimensions": "302 (W) x 300 (D) x 174 (H) mm (5.9 x 11.8 x 6.9 in)",
     "weight": "4.51 kg (9.9 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -2770,6 +2791,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00136586enw",
+    "image_url": "images/aruba/aruba-ap-605h.png",
     "dimensions": "105 (W) x 40 (D) x 153 (H) mm",
     "weight": "500 g",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2802,6 +2824,7 @@
       "Cellular module interface (4G/5G; AP-605CM12 CAT12 LTE optional or pre-installed)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00133163enw",
+    "image_url": "images/aruba/aruba-ap-605r.png",
     "dimensions": "225 (W) x 150 (D) x 40 (H) mm",
     "weight": "900 g",
     "antenna_connectors": "None (internal antennas)",
@@ -2835,6 +2858,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00114648enw",
+    "image_url": "images/aruba/aruba-ap-634.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "4× RP-SMA female (A0-A1 for 2.4 GHz and 5 GHz, B0-B1 for 6 GHz)",
@@ -2861,6 +2885,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00119145enw",
+    "image_url": "images/aruba/aruba-ap-654.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "8× RP-SMA female (A0-A3 for 2.4 GHz and 5 GHz, B0-B3 for 6 GHz)",
@@ -2887,6 +2912,7 @@
       "GPS/GNSS (L1)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
+    "image_url": "images/aruba/aruba-ap-674.png",
     "dimensions": "290 (W) x 288 (D) x 226 (H) mm (11.4 x 11.3 x 12.3 in)",
     "weight": "4.2 kg (9.3 lb)",
     "antenna_connectors": "6× N-type female (2× dual-band 2.4/5 GHz, 2× 6 GHz, 1× 2.4 GHz IoT, 1× GPS/GNSS)",
@@ -2929,6 +2955,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-721h.png",
     "dimensions": "90 (W) x 32 (D) x 170 (H) mm",
     "weight": "280 g (0.62 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2959,6 +2986,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-723h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -2989,6 +3017,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/aruba/aruba-ap-725h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "471 g (1.04 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -3365,6 +3394,7 @@
       "BLE 4.1"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6-6E_XE5-8_AP-1.pdf",
+    "image_url": "images/cambium/cambium-xe5-8.png",
     "dimensions": "300 x 300 x 58 mm (11.81 x 11.81 x 2.28 in) without bracket",
     "weight": "1.8 kg (3.97 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -3401,6 +3431,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV3-8_AP.pdf",
+    "image_url": "images/cambium/cambium-xv3-8.png",
     "dimensions": "235 x 235 x 42 mm (9.25 x 9.25 x 1.65 in)",
     "weight": "1,250 g (2.76 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -3413,8 +3444,8 @@
     ],
     "environmental_certifications_source": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV3-8_AP.pdf",
     "msrp": "unknown",
-    "end_of_sale_date": "8/12/2026",
-    "end_of_support_date": "8/12/2031",
+    "end_of_sale_date": "August 12, 2026",
+    "end_of_support_date": "August 12, 2031",
     "end_of_sale_url": "https://www.cambiumnetworks.com/support/product-lifecycle/",
     "manufacturer_suggested_replacement": "X7-55X"
   },
@@ -3444,6 +3475,7 @@
       "BLE 4.1"
     ],
     "datasheet_url": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_data_sheet_WiFi-6_XV2-2T1_AP-1.pdf",
+    "image_url": "images/cambium/cambium-xv2-2t1.png",
     "dimensions": "582 x 200 x 80 mm (22.91 x 7.87 x 3.15 in)",
     "weight": "2,700 g (5.95 lb)",
     "antenna_connectors": "None (internal 120º sector antennas)",
@@ -4606,6 +4638,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741989.html",
+    "image_url": "images/cisco/cisco-c9117axi.png",
     "dimensions": "22 x 22 x 4.93 cm (8.70 x 8.70 x 1.94 in) without mounting bracket and mounting features; 22 x 22 x 5.56 cm (8.70 x 8.70 x 2.19 in) without mounting bracket",
     "weight": "1.4 kg (3.02 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4633,6 +4666,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+    "image_url": "images/cisco/cisco-c9120axp.png",
     "dimensions": "21.6 x 21.6 x 5.1 cm (8.5 x 8.05 x 2.0 in), without mounting brackets",
     "weight": "1.36 kg (3 lb)",
     "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
@@ -4666,6 +4700,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axi.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4704,6 +4739,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axd.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -4734,6 +4770,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9124axe.png",
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "3.1 kg (7 lb)",
     "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
@@ -4769,6 +4806,7 @@
       "Environmental sensors (TVOC air quality, temperature, humidity)"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9136-access-point-ds-cte-en.html",
+    "image_url": "images/cisco/cisco-c9136i.png",
     "dimensions": "25.1 x 25.1 x 5.6 cm (9.9 x 9.9 x 2.2 in), without mounting brackets",
     "weight": "1.65 kg (3.6 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4798,6 +4836,7 @@
       "BLE 5.1"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/cat-9162-series-access-points-ds.html",
+    "image_url": "images/cisco/cisco-cw9162i.png",
     "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in), without mounting brackets",
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4824,6 +4863,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "image_url": "images/cisco/cisco-iw9165e.png",
     "dimensions": "15.2 x 12.4 x 4.3 cm (6.0 x 4.9 x 1.7 in)",
     "weight": "0.75 kg (1.7 lb)",
     "antenna_connectors": "4× RP-SMA + 1× SMA (GNSS)",
@@ -4874,6 +4914,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
+    "image_url": "images/cisco/cisco-iw9165d.png",
     "dimensions": "18.3 x 9.1 x 18.0 cm (7.2 x 3.6 x 7.1 in)",
     "weight": "2.0 kg (4.4 lb)",
     "antenna_connectors": "Internal directional antenna (15 dBi, 4900-5925 MHz) or 2× N-type external + 1× TNC (GNSS)",
@@ -4917,6 +4958,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "image_url": "images/cisco/cisco-iw9167i.png",
     "dimensions": "29.2 x 26.7 x 7.6 cm (11.5 x 10.5 x 3.0 in)",
     "weight": "3.6 kg (8 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4945,6 +4987,7 @@
       "GPS/GNSS"
     ],
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
+    "image_url": "images/cisco/cisco-iw9167e-hz.png",
     "dimensions": "29.2 x 26.7 x 7.1 cm (11.5 x 10.5 x 2.8 in)",
     "weight": "4.3 kg (9.4 lb)",
     "antenna_connectors": "8× N-type + 1× TNC (GNSS)",
@@ -6178,6 +6221,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9164_Datasheet",
+    "image_url": "images/meraki/meraki-cw9164i.png",
     "dimensions": "241.3 x 241.3 x 56.9 mm (9.5 x 9.5 x 2.2 in)",
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -6223,6 +6267,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9166_Datasheet",
+    "image_url": "images/meraki/meraki-cw9166i.png",
     "dimensions": "241.3 x 241.3 x 56.9 mm (9.5 x 9.5 x 2.2 in)",
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -6311,6 +6356,7 @@
       "BLE 5"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR28_Datasheet",
+    "image_url": "images/meraki/meraki-mr28.png",
     "dimensions": "202 x 124 x 25.8 mm (7.95 x 4.88 x 1.02 in), not including deskmount feet or mount plate",
     "weight": "272 g (9.6 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -6335,6 +6381,7 @@
       "BLE"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR86_Datasheet",
+    "image_url": "images/meraki/meraki-mr86.png",
     "dimensions": "30.0 x 15.3 x 5.5 cm (11.81 x 6.02 x 2.16 in), not including cable gland, mounts or antennas",
     "weight": "1.5 kg",
     "antenna_connectors": "External antenna connectors (count and type not stated); compatible antennas: MA-ANT-20/25/27 and AIR-ANT2513P4M-N=; antennas not included",
@@ -6405,9 +6452,9 @@
     "operating_temp_range": "0°C - 40°C (32°F - 104°F) operating",
     "operating_humidity": "5% to 95%",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "January 27th, 2021",
-    "end_of_sale_date": "July 21st, 2021",
-    "end_of_support_date": "July 21st, 2026",
+    "end_of_sale_announcement_date": "January 27, 2021",
+    "end_of_sale_date": "July 21, 2021",
+    "end_of_support_date": "July 21, 2026",
     "end_of_sale_url": "https://documentation.meraki.com/@api/deki/files/15395/MR_Multi_EOS_Notice_May_7_2021.pdf?revision=1",
     "manufacturer_suggested_replacement": "MR46"
   },
@@ -7034,7 +7081,7 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to +40°C operating; -20°C to +70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "4/15/2027",
+    "end_of_sale_date": "April 15, 2027",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/a6c24e7e63be4d90b0e9fbc11e31f6fc?v=96bc60fe",
     "in_box": [
       {
@@ -7798,6 +7845,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-221k-quick-start-guide",
+    "image_url": "images/fortinet/fortinet-fap-221k.png",
     "dimensions": "153 x 153 x 50 mm (6.02 x 6.02 x 1.97 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas; antenna type not stated in the guide)",
@@ -7844,6 +7892,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-23jf-qsg",
+    "image_url": "images/fortinet/fortinet-fap-23jf.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal dipole antennas, IPEX)",
@@ -7876,6 +7925,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-831f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-831f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA and dipole antennas, IPEX)",
@@ -7917,6 +7967,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
+    "image_url": "images/fortinet/fortinet-fap-432fr.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "6× N-type (5× 2.4GHz/5.0GHz, 1× 2.4GHz BLE/Zigbee)",
@@ -8024,6 +8075,7 @@
       "BLE/Zigbee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+    "image_url": "images/fortinet/fortinet-fap-233g.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "2× SMA (detachable 2.4/5GHz dipoles) + 2× non-detachable 2.4/5/6GHz dipole antennas",
@@ -8073,6 +8125,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-432f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "N-type (six N-type omni antennas ship: 5× 2.4/5.0GHz, 1× 2.4GHz)",
@@ -8130,6 +8183,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-234f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal patch and dipole antennas, IPEX)",
@@ -8177,6 +8231,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-431f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8226,6 +8281,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-231f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, i-pex (MHF))",
@@ -8249,6 +8305,7 @@
       "BLE/ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortap-u231f-quick-start-guide",
+    "image_url": "images/fortinet/fortinet-fap-u231f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8292,6 +8349,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u431f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -8331,6 +8389,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u433f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "RP-SMA (ships with 6× 2.4/5.0 GHz and 4× 5.0 GHz dipole antennas)",
@@ -8381,6 +8440,7 @@
       "ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u432f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "N-type (supports 11 external 5dBi 2.4/5GHz dual band omni antennas)",
@@ -8448,6 +8508,7 @@
       "ZigBee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
+    "image_url": "images/fortinet/fortinet-fap-u234f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal patch antennas, IPex)",
@@ -8510,6 +8571,7 @@
       "GPS (with external antenna, for 6 GHz AFC standard power)"
     ],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-444kw.png",
     "dimensions": "31 x 31 x 7.6 cm (12 x 12 x 3 in)",
     "weight": "3.6 kg (7.9 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 360° scan range)",
@@ -8542,6 +8604,7 @@
       "GPS (with external antenna, for 6 GHz AFC standard power)"
     ],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-444kn.png",
     "dimensions": "44 x 34 x 8 cm (18 x 14 x 3 in)",
     "weight": "4.0 kg (8.8 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 70° scan range)",
@@ -8571,6 +8634,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.fortinet.com/resources/data-sheets/fortiap-hd",
+    "image_url": "images/fortinet/fortinet-fap-hd-224kr.png",
     "dimensions": "44 x 34 x 8 cm (18 x 14 x 3 in)",
     "weight": "4.0 kg (8.8 lb)",
     "antenna_connectors": "None (internal ultra narrow fixed right beam antenna; 0° / 15° +/- 7.5° scan range)",
@@ -9623,6 +9687,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-xg-wall",
+    "image_url": "images/ubiquiti/ubiquiti-u7-pro-xg-wall.png",
     "dimensions": "155 x 108 x 33.5 mm (6.1 x 4.3 x 1.3 in)",
     "weight": "505 g (1.1 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -9669,6 +9734,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us",
+    "image_url": "images/ubiquiti/ubiquiti-u7-pro-outdoor.png",
     "dimensions": "170 x 208 x 66.5 mm (6.7 x 8.2 x 2.6 in) without mount; 170 x 208 x 121.8 mm (6.7 x 8.2 x 4.8 in) with mount",
     "weight": "1.2 kg (2.6 lb); 1.33 kg (2.9 lb) with mount",
     "antenna_connectors": "Directional internal antenna; external omni antenna option (connector type and count not stated)",
@@ -9706,6 +9772,7 @@
       "Scanning radio (real-time spectral analysis)"
     ],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-max",
+    "image_url": "images/ubiquiti/ubiquiti-u7-pro-max.png",
     "dimensions": "⌀206 x 46 mm (⌀8.1 x 1.8 in)",
     "weight": "680 g (1.5 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -9739,6 +9806,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-lr",
+    "image_url": "images/ubiquiti/ubiquiti-u7-long-range.png",
     "dimensions": "⌀175.7 x 43 mm (⌀6.9 x 1.7 in)",
     "weight": "448 g (15.8 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -9790,6 +9858,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
+    "image_url": "images/ubiquiti/ubiquiti-u7-outdoor.png",
     "dimensions": "170 x 208 x 54.5 mm (6.7 x 8.2 x 2.1 in)",
     "weight": "1.2 kg (2.6 lb)",
     "antenna_connectors": "2× RP-SMA (two external omni antennas); one directional internal antenna",
@@ -9832,6 +9901,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-mesh",
+    "image_url": "images/ubiquiti/ubiquiti-u7-mesh.png",
     "dimensions": "⌀48.5 x 159.5 mm (⌀1.9 x 6.3 in)",
     "weight": "313 g (11 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -9867,6 +9937,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-enterprise",
+    "image_url": "images/ubiquiti/ubiquiti-u6-enterprise.png",
     "dimensions": "⌀220 x 48 mm (⌀8.7 x 1.9 in)",
     "weight": "960 g (2.1 lb); 1.1 kg (2.4 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
@@ -9900,6 +9971,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-pro",
+    "image_url": "images/ubiquiti/ubiquiti-u6-pro.png",
     "dimensions": "⌀197 x 35 mm (⌀7.8 x 1.4 in)",
     "weight": "580 g (1.3 lb); 720 g (1.6 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
@@ -9934,6 +10006,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-lr",
+    "image_url": "images/ubiquiti/ubiquiti-u6-long-range.png",
     "dimensions": "⌀220 x 48 mm (⌀8.7 x 1.9 in)",
     "weight": "800 g (1.8 lb); 930 g (2.1 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
@@ -9968,6 +10041,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-plus",
+    "image_url": "images/ubiquiti/ubiquiti-u6-plus.png",
     "dimensions": "⌀160 x 33 mm (⌀6.3 x 1.3 in)",
     "weight": "338 g (11.9 oz); 413 g (14.6 oz) with mount",
     "antenna_connectors": "None (internal antennas)",
@@ -10001,6 +10075,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-lite",
+    "image_url": "images/ubiquiti/ubiquiti-u6-lite.png",
     "dimensions": "⌀160 x 33 mm (⌀6.3 x 1.3 in)",
     "weight": "300 g (10.6 oz); 315 g (11.1 oz) with mount",
     "antenna_connectors": "None (internal antennas)",
@@ -10034,6 +10109,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-iw",
+    "image_url": "images/ubiquiti/ubiquiti-u6-in-wall.png",
     "dimensions": "139.7 x 96 x 31.2 mm (5.5 x 3.8 x 1.3 in)",
     "weight": "460 g (1 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -10067,6 +10143,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-mesh",
+    "image_url": "images/ubiquiti/ubiquiti-u6-mesh.png",
     "dimensions": "⌀48.5 x 159.5 mm (⌀1.9 x 6.3 in)",
     "weight": "400 g (14.1 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -10101,6 +10178,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u6-mesh-pro",
+    "image_url": "images/ubiquiti/ubiquiti-u6-mesh-pro.png",
     "dimensions": "343.2 x 181.2 x 60.2 mm (13.5 x 7.1 x 2.4 in)",
     "weight": "819 g (1.8 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -10174,6 +10252,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap727/#specifications",
+    "image_url": "images/tp-link/tp-link-eap727.png",
     "dimensions": "160 x 160 x 36.7 mm (6.3 x 6.3 x 1.4 in)",
     "weight": "0.47 kg (1.04 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -10227,6 +10306,7 @@
       "BLE 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap725-outdoor.png",
     "dimensions": "208 x 160 x 55 mm (8.19 x 6.3 x 2.17 in)",
     "weight": "1.33 kg (main unit)",
     "antenna_connectors": "External omnidirectional antennas (connector type not stated) and internal directional antennas",
@@ -10268,6 +10348,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap775-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap775-wall.png",
     "dimensions": "172.9 x 91.2 x 41.3 mm (6.8 x 3.6 x 1.6 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10309,6 +10390,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap650gp-desktop/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650gp-desktop.png",
     "dimensions": "175 x 140 x 33 mm (6.9 x 5.5 x 1.3 in)",
     "weight": "511 g",
     "antenna_connectors": "None (internal antennas)",
@@ -10346,6 +10428,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap603gp-desktop/#specifications",
+    "image_url": "images/tp-link/tp-link-eap603gp-desktop.png",
     "dimensions": "175 x 140 x 33 mm (6.9 x 5.5 x 1.3 in)",
     "weight": "437 g",
     "antenna_connectors": "None (internal antennas)",
@@ -10390,6 +10473,7 @@
       "Bluetooth (firmware update may be required)"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap787/#specifications",
+    "image_url": "images/tp-link/tp-link-eap787.png",
     "dimensions": "220 x 220 x 38.8 mm (8.7 x 8.7 x 1.5 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10430,6 +10514,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap783/#specifications",
+    "image_url": "images/tp-link/tp-link-eap783.png",
     "dimensions": "280 x 280 x 46.5 mm (11.0 x 11.0 x 1.8 in)",
     "weight": "1384.6 g (net)",
     "antenna_connectors": "None (internal antennas)",
@@ -10470,6 +10555,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap773/#specifications",
+    "image_url": "images/tp-link/tp-link-eap773.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "0.73 kg (1.61 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -10510,6 +10596,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap772/#specifications",
+    "image_url": "images/tp-link/tp-link-eap772.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10547,6 +10634,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap723/#specifications",
+    "image_url": "images/tp-link/tp-link-eap723.png",
     "dimensions": "160 x 160 x 36.7 mm (6.3 x 6.3 x 1.4 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10586,6 +10674,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap725-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap725-wall.png",
     "dimensions": "167.8 x 86 x 28 mm (6.6 x 3.4 x 1.1 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10627,6 +10716,7 @@
       "GPS/GNSS (L1: GPS, Galileo, GLONASS, BeiDou)"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap772-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap772-outdoor.png",
     "dimensions": "230 x 207.5 x 69.7 mm (9.1 x 8.2 x 2.8 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10671,6 +10761,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap683-ur/#specifications",
+    "image_url": "images/tp-link/tp-link-eap683-ur.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10712,6 +10803,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap680/#specifications",
+    "image_url": "images/tp-link/tp-link-eap680.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10755,6 +10847,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap673/#specifications",
+    "image_url": "images/tp-link/tp-link-eap673.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "0.68 kg (1.5 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
@@ -10794,6 +10887,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap670/#specifications",
+    "image_url": "images/tp-link/tp-link-eap670.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "0.68 kg (1.5 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
@@ -10837,6 +10931,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap660-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap660-hd.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10880,6 +10975,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap653-ur/#specifications",
+    "image_url": "images/tp-link/tp-link-eap653-ur.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10919,6 +11015,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap653/#specifications",
+    "image_url": "images/tp-link/tp-link-eap653.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -10958,6 +11055,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap650/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
     "weight": "0.38 kg (0.838 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
@@ -10999,6 +11097,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap620-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap620-hd.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11040,6 +11139,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap613/#specifications",
+    "image_url": "images/tp-link/tp-link-eap613.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11077,6 +11177,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap655-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap655-wall.png",
     "dimensions": "143 x 86 x 42.6 mm (5.6 x 3.4 x 1.7 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11110,6 +11211,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap650-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650-wall.png",
     "dimensions": "86 x 86 x 42.2 mm (3.4 x 3.4 x 1.7 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11147,6 +11249,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap615-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap615-wall.png",
     "dimensions": "143 x 86 x 19.7 mm (5.6 x 3.4 x 0.8 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11186,6 +11289,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap668-outdoor-hd.png",
     "dimensions": "240 x 80 x 312 mm (9.5 x 3.2 x 12.3 in), excluding antennas, waterproofing kit, and mounting kit",
     "weight": "not stated",
     "antenna_connectors": "4× external dual-band omni antennas (connector type not stated)",
@@ -11232,6 +11336,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650-outdoor.png",
     "dimensions": "106.5 x 57 x 281 mm (4.2 x 2.2 x 11.1 in), without antenna & mounting kit",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11288,6 +11393,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d120-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650-d120-outdoor.png",
     "dimensions": "207.5 x 58 x 230 mm (8.2 x 2.3 x 9.1 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal directional antennas)",
@@ -11336,6 +11442,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650-d30-outdoor.png",
     "dimensions": "207.5 x 58 x 230 mm (8.2 x 2.3 x 9.1 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal directional antennas)",
@@ -11380,6 +11487,7 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap625-outdoor-hd.png",
     "dimensions": "182.2 x 57 x 281 mm (7.2 x 2.2 x 11.1 in)",
     "weight": "not stated",
     "antenna_connectors": "2× external dual-band omni antennas, detachable (connector type not stated)",
@@ -11426,6 +11534,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap623-outdoor-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap623-outdoor-hd.png",
     "dimensions": "106.5 x 57 x 281 mm (4.2 x 2.2 x 11.1 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11468,6 +11577,7 @@
     "form_factor": "Outdoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap610-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap610-outdoor.png",
     "dimensions": "106.5 x 57 x 281 mm (4.2 x 2.2 x 11.1 in), without antenna & mounting kit",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
@@ -11518,6 +11628,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-desktop/eap650-desktop/#specifications",
+    "image_url": "images/tp-link/tp-link-eap650-desktop.png",
     "dimensions": "175 x 140 x 33 mm (6.9 x 5.5 x 1.3 in)",
     "weight": "0.5 kg (excluding mounting base)",
     "antenna_connectors": "None (internal antennas)",
@@ -11559,6 +11670,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap610gp-desktop/#specifications",
+    "image_url": "images/tp-link/tp-link-eap610gp-desktop.png",
     "dimensions": "175 x 140 x 33 mm (6.9 x 5.5 x 1.3 in)",
     "weight": "492 g",
     "antenna_connectors": "None (internal antennas)",
@@ -11600,6 +11712,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap625gp-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap625gp-wall.png",
     "dimensions": "143 x 86 x 44.6 mm (5.6 x 3.4 x 1.8 in)",
     "weight": "350 g",
     "antenna_connectors": "None (internal antennas)",
@@ -11637,6 +11750,7 @@
     "form_factor": "Wallplate",
     "radios_iot_features": [],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap615gp-wall/#specifications",
+    "image_url": "images/tp-link/tp-link-eap615gp-wall.png",
     "dimensions": "143 x 86 x 37.6 mm (5.6 x 3.4 x 1.5 in)",
     "weight": "320 g",
     "antenna_connectors": "None (internal antennas)",
@@ -11676,6 +11790,7 @@
       "Bluetooth"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
+    "image_url": "images/tp-link/tp-link-eap603-outdoor.png",
     "dimensions": "174.8 x 100.4 x 38.7 mm (6.9 x 4.0 x 1.5 in)",
     "weight": "not stated",
     "antenna_connectors": "External omnidirectional antennas (connector type not stated)",
@@ -11726,14 +11841,15 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap690e-hd/#specifications",
+    "image_url": "images/tp-link/tp-link-eap690e-hd.png",
     "dimensions": "280 x 280 x 59.1 mm (11 x 11 x 2.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "3/6/2024 (DD/MM/YYYY)",
-    "end_of_sale_date": "3/12/2024 (DD/MM/YYYY; V1.0 EU/US and V1.60 US)",
+    "end_of_sale_announcement_date": "June 3, 2024",
+    "end_of_sale_date": "December 3, 2024",
     "end_of_sale_url": "https://static.tp-link.com/upload/manual/2026/202611/20261119/EOS%20List_Business-V8.pdf"
   },
   {
@@ -11757,14 +11873,15 @@
       "Bluetooth 5.2"
     ],
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap683-lr/#specifications",
+    "image_url": "images/tp-link/tp-link-eap683-lr.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "5/7/2024 (DD/MM/YYYY; V1.0 EU/US)",
-    "end_of_sale_date": "5/1/2025 (DD/MM/YYYY; V1.0 EU/US); 17/8/2025 for V1.60 US",
+    "end_of_sale_announcement_date": "July 5, 2024",
+    "end_of_sale_date": "January 5, 2025",
     "end_of_sale_url": "https://static.tp-link.com/upload/manual/2026/202611/20261119/EOS%20List_Business-V8.pdf",
     "in_box": [
       {
@@ -11926,6 +12043,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1541.png",
     "dimensions": "260 x 260 x 57.4 mm (10.24 x 10.24 x 2.26 in)",
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -11951,6 +12069,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1542.png",
     "dimensions": "260 x 260 x 57.4 mm (10.24 x 10.24 x 2.26 in)",
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "8× RP-SMA female (4× 2.4/5 GHz, 4× 5/6 GHz)",
@@ -11978,6 +12097,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1501-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1501.png",
     "dimensions": "190 x 190 x 38 mm (7.48 x 7.48 x 1.50 in)",
     "weight": "760 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12004,6 +12124,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/alcatel-lucent-omniaccess-stellar-ap1501s-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1501s.png",
     "dimensions": "205 x 205 x 41 mm (8.07 x 8.07 x 1.61 in)",
     "weight": "560 g (1.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12040,6 +12161,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1431-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1431.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "1020 g (2.25 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12069,6 +12191,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1411-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1411.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "1012 g (2.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12102,6 +12225,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1451-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1451.png",
     "dimensions": "260 x 260 x 60 mm (10.23 x 10.23 x 2.36 in)",
     "weight": "2370 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12128,6 +12252,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-ap1301-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1301.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "574 g (1.26 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12156,6 +12281,7 @@
       "Bluetooth 5 / Zigbee"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1301h-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1301h.png",
     "dimensions": "86 (W) x 29 (D) x 162.5 (H) mm (3.38 x 1.14 x 6.4 in)",
     "weight": "320 g (0.71 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12192,6 +12318,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1311-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1311.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "582 g (1.28 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12225,6 +12352,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1321.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12254,6 +12382,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1322.png",
     "dimensions": "180 x 180 x 36 mm (7.08 x 7.08 x 1.41 in)",
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "4× RP-SMA female (ANT0-ANT1 dual-band, ANT2-ANT3 5 GHz)",
@@ -12286,6 +12415,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1331-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1331.png",
     "dimensions": "210 x 210 x 40 mm (8.27 x 8.27 x 1.57 in)",
     "weight": "985 g (2.17 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12316,6 +12446,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1351-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1351.png",
     "dimensions": "260 x 260 x 60 mm (10.23 x 10.23 x 2.36 in)",
     "weight": "2372 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -12345,6 +12476,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1361.png",
     "dimensions": "243 x 243 x 85 mm (9.56 x 9.56 x 3.34 in)",
     "weight": "2500 g (5.51 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -13153,6 +13285,7 @@
       "Zigbee"
     ],
     "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/r730/ds-ruckus-r730.html",
+    "image_url": "images/ruckus/ruckus-r730.png",
     "dimensions": "22.19 x 24.96 x 6 cm (8.74 x 9.83 x 2.36 in)",
     "weight": "1.53 kg (3.37 lb)",
     "antenna_connectors": "None (internal BeamFlex+ adaptive and omni antennas)",
@@ -13165,7 +13298,6 @@
     ],
     "environmental_certifications_source": "https://webresources.ruckuswireless.com/datasheets/r730/ds-ruckus-r730.html",
     "msrp": "unknown",
-    "end_of_sale_date": "not stated (the notice PDF requires a RUCKUS support login)",
     "end_of_sale_url": "https://support.ruckuswireless.com/documents/3914-ruckus-r730-end-of-sale-pre-announcement"
   },
   {
@@ -13253,6 +13385,7 @@
       "Scanning radio (dedicated dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150848enw",
+    "image_url": "images/juniper/juniper-ap12.png",
     "dimensions": "150 x 100 x 40 mm (5.9 x 3.9 x 1 in)",
     "weight": "0.6 kg (1.3 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13282,6 +13415,7 @@
       "Scanning radio (dedicated dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150801enw",
+    "image_url": "images/juniper/juniper-ap33.png",
     "dimensions": "202 x 202 x 44 mm (7.95 x 7.95 x 1.73 in)",
     "weight": "0.98 kg (2.16 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13320,6 +13454,7 @@
       "Zigbee (802.15.4)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a50014767enw",
+    "image_url": "images/juniper/juniper-ap-723h.png",
     "dimensions": "130 (W) x 32 (D) x 180 (H) mm",
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
@@ -13351,6 +13486,7 @@
       "IoT port (digital I/O and analog input)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "image_url": "images/juniper/juniper-ap43.png",
     "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13386,6 +13522,7 @@
       "IoT port (digital I/O and analog input)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "image_url": "images/juniper/juniper-ap43e.png",
     "dimensions": "222 x 222 x 53 mm (8.74 x 8.74 x 2.09 in)",
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "6× RP-SMA male (four dual-band for client radios; two dual-band for third radio)",
@@ -13424,6 +13561,7 @@
       "Scanning radio (dedicated 2x2 dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "image_url": "images/juniper/juniper-ap63.png",
     "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
     "weight": "3.4 kg (7.5 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
@@ -13464,6 +13602,7 @@
       "Scanning radio (dedicated 2x2 dual-band third radio)"
     ],
     "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "image_url": "images/juniper/juniper-ap63e.png",
     "dimensions": "285 x 285 x 86 mm (11.2 x 11.2 x 3.4 in)",
     "weight": "3.9 kg (8.6 lb) excluding mount and accessories",
     "antenna_connectors": "6× N-type female (four dual-band for client radios; two dual-band for the third radio)",
@@ -13512,7 +13651,7 @@
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_date": "February 15, 2026",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
@@ -13561,7 +13700,7 @@
     "antenna_connectors": "7× RP-SMA (6× Wi-Fi, 1× BLE)",
     "operating_temp_range": "-20°C to 55°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
+    "end_of_sale_date": "February 15, 2026",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "in_box": [
       {
@@ -14057,6 +14196,7 @@
       "GPS (L1 and L5)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/15191d1c55ba4592b326d7622082e190?v=855c7eff",
+    "image_url": "images/extreme/extreme-ap3060.png",
     "dimensions": "20.5 x 20.5 x 8.1 cm (8.07 x 8.07 x 3.19 in)",
     "weight": "1.45 kg (3.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14093,6 +14233,7 @@
       "BLE"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d",
+    "image_url": "images/extreme/extreme-ap305cx.png",
     "dimensions": "147 x 147 x 39 mm (5.8 x 5.8 x 1.5 in)",
     "weight": "0.4 kg (0.9 lb)",
     "antenna_connectors": "4× RP-SMA (external omnidirectional 2.4/5 GHz dual band antennas)",
@@ -14101,7 +14242,7 @@
     "msrp": "unknown",
     "end_of_sale_announcement_date": "April 28, 2025",
     "end_of_sale_date": "October 28, 2025",
-    "end_of_support_date": "10/28/2030 (End-of-Service-Life)",
+    "end_of_support_date": "October 28, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/d1444fba23cd4a03a7a3b0d868b6972a?v=9233401b",
     "manufacturer_suggested_replacement": "AP3000X"
   },
@@ -14137,14 +14278,15 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
+    "image_url": "images/extreme/extreme-ap310i.png",
     "dimensions": "165 x 165 x 45 mm (6.4 x 6.4 x 1.7 in)",
     "weight": "0.7 kg (1.5 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C to 50°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Nov 25, 2025",
+    "end_of_sale_announcement_date": "November 25, 2025",
     "end_of_sale_date": "May 25, 2026",
-    "end_of_support_date": "5/25/2031 (End-of-Service-Life)",
+    "end_of_support_date": "May 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fd8e44972c774e18956a1cc6f28ea4d5?v=8a1c103b",
     "manufacturer_suggested_replacement": "AP3000 (AP3000X for AP310i-1-WR)",
     "in_box": [
@@ -14174,14 +14316,15 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
+    "image_url": "images/extreme/extreme-ap310e.png",
     "dimensions": "165 x 165 x 45 mm (6.4 x 6.4 x 1.7 in)",
     "weight": "0.7 kg (1.5 lb)",
     "antenna_connectors": "4× RP-SMA + 1× RP-SMA for BLE",
     "operating_temp_range": "-20°C to 55°C operating; -40°C to 70°C storage",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Nov 25, 2025",
+    "end_of_sale_announcement_date": "November 25, 2025",
     "end_of_sale_date": "May 25, 2026",
-    "end_of_support_date": "5/25/2031 (End-of-Service-Life)",
+    "end_of_support_date": "May 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fd8e44972c774e18956a1cc6f28ea4d5?v=8a1c103b",
     "manufacturer_suggested_replacement": "AP3000X",
     "in_box": [
@@ -14226,6 +14369,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810",
+    "image_url": "images/extreme/extreme-ap360i.png",
     "dimensions": "190 x 145 x 50 mm (7.4 x 5.7 x 1.9 in)",
     "weight": "estimate 1.0 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14314,14 +14458,15 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7460a7c327ea455d8cc806fcbc9d07b7?v=b03685b7",
+    "image_url": "images/extreme/extreme-ap410c.png",
     "dimensions": "205 x 205 x 37 mm (8 x 8 x 1.8 in)",
     "weight": "0.9 kg (2 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0 to 40°C operating; -40 to 70°C storage",
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
-    "end_of_sale_date": "2/15/2026",
-    "end_of_support_date": "2/15/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "February 15, 2026",
+    "end_of_support_date": "February 15, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/647ce5c9a7494581bf2323a1db70ce17?v=5176a30d",
     "manufacturer_suggested_replacement": "AP4020"
   },
@@ -14348,6 +14493,7 @@
       "Scanning radio (sensor, 2x2)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
+    "image_url": "images/extreme/extreme-ap460i.png",
     "dimensions": "260 x 192 x 65 mm (10 x 7.5 x 2.5 in)",
     "weight": "1.7 kg (3.7 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14364,8 +14510,8 @@
     "environmental_certifications_source": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 25, 2025",
-    "end_of_sale_date": "3/25/2025",
-    "end_of_support_date": "9/24/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "March 25, 2025",
+    "end_of_support_date": "September 24, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/5b0de2988736499f881c541824eb9442?v=154d1bd8",
     "manufacturer_suggested_replacement": "AP4060"
   },
@@ -14388,6 +14534,7 @@
       "Scanning radio (sensor, 2x2)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
+    "image_url": "images/extreme/extreme-ap460e.png",
     "dimensions": "260 x 192 x 65 mm (10 x 7.5 x 2.5 in)",
     "weight": "1.8 kg (3.9 lb)",
     "antenna_connectors": "8× N-type + 1× N-type for BLE",
@@ -14405,7 +14552,7 @@
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 25, 2025",
     "end_of_sale_date": "September 24, 2025",
-    "end_of_support_date": "9/24/2030 (End-of-Service-Life)",
+    "end_of_support_date": "September 24, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/5b0de2988736499f881c541824eb9442?v=154d1bd8",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14452,8 +14599,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060 (AP4060X-EG for AP460C-EG)"
   },
@@ -14500,8 +14647,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14548,8 +14695,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
-    "end_of_sale_date": "11/25/2026",
-    "end_of_support_date": "11/25/2031 (End-of-Service-Life)",
+    "end_of_sale_date": "November 25, 2026",
+    "end_of_support_date": "November 25, 2031",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cba5ac6ea7e3493f9c69aac5b022364b?v=b3717cbe",
     "manufacturer_suggested_replacement": "AP4060X"
   },
@@ -14584,6 +14731,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
+    "image_url": "images/extreme/extreme-ap510i.png",
     "dimensions": "229 x 229 x 48.15 mm (9 x 9 x 1.89 in)",
     "weight": "1.45 kg (3.4 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -14591,8 +14739,8 @@
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
-    "end_of_sale_date": "1/15/2025",
-    "end_of_support_date": "1/15/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "January 15, 2025",
+    "end_of_support_date": "January 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/bb4acd7b9bff49af86d90255b25a336e?v=3c1fee92",
     "manufacturer_suggested_replacement": "AP5010, AP5020"
   },
@@ -14614,6 +14762,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
+    "image_url": "images/extreme/extreme-ap510e.png",
     "dimensions": "229 x 229 x 48.15 mm (9 x 9 x 1.89 in)",
     "weight": "1.56 kg (3.45 lb)",
     "antenna_connectors": "8× RP-SMA + 1× RP-SMA for BLE",
@@ -14639,15 +14788,16 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
+    "image_url": "images/extreme/extreme-ap510c.png",
     "dimensions": "225 x 225 x 37.5 mm",
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-0°C to 40°C operating; -40°C to 70°C storage",
     "operating_humidity": "10% to 95%",
     "msrp": "unknown",
-    "end_of_sale_announcement_date": "Oct 17, 2025 (update)",
-    "end_of_sale_date": "12/15/2025",
-    "end_of_support_date": "12/15/2030 (End-of-Service-Life)",
+    "end_of_sale_announcement_date": "October 17, 2025",
+    "end_of_sale_date": "December 15, 2025",
+    "end_of_support_date": "December 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/501b0f739a6249e1b2ad17e960deffca?v=ebae6c5a",
     "manufacturer_suggested_replacement": "AP5020",
     "in_box": [
@@ -14676,6 +14826,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
+    "image_url": "images/extreme/extreme-ap510cx.png",
     "dimensions": "225 x 225 x 37.5 mm",
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "4× RP-SMA (2.4 GHz/5 GHz) + 4× RP-SMA (5 GHz)",
@@ -14718,8 +14869,8 @@
     "operating_humidity": "0% to 95% non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
-    "end_of_sale_date": "1/15/2025",
-    "end_of_support_date": "1/15/2030 (End-of-Service-Life)",
+    "end_of_sale_date": "January 15, 2025",
+    "end_of_support_date": "January 15, 2030",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/bb4acd7b9bff49af86d90255b25a336e?v=3c1fee92",
     "manufacturer_suggested_replacement": "AP5010, AP5020",
     "in_box": [
@@ -14777,8 +14928,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
-    "end_of_sale_date": "8/15/2024",
-    "end_of_support_date": "8/15/2029 (End-of-Service-Life)",
+    "end_of_sale_date": "August 15, 2024",
+    "end_of_support_date": "August 15, 2029",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/21bb61b60238478b8edc88715fdf5dca?v=ef9f63c1",
     "manufacturer_suggested_replacement": "AP5050U"
   },
@@ -14808,8 +14959,8 @@
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
-    "end_of_sale_date": "8/15/2024",
-    "end_of_support_date": "8/15/2029 (End-of-Service-Life)",
+    "end_of_sale_date": "August 15, 2024",
+    "end_of_support_date": "August 15, 2029",
     "end_of_sale_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/21bb61b60238478b8edc88715fdf5dca?v=ef9f63c1",
     "manufacturer_suggested_replacement": "AP5050D",
     "in_box": [
