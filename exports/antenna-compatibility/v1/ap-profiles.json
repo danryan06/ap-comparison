@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T21:30:22Z",
-  "source_revision": "d2c57839c415ecba85db720c73d2f959f0c8d828",
+  "generated_at": "2026-12-01T03:34:05Z",
+  "source_revision": "81d851f07a5bcec4ad9a61ce8a88649bcb949ca7",
   "profile_count": 84,
   "profiles": [
     {
@@ -5457,7 +5457,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5523,7 +5524,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5777,7 +5779,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [

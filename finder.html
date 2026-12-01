@@ -525,6 +525,7 @@
         if (key === 'beamwidth') return formatBandObject(value, 'beam');
         if (key === 'antenna_modes') return formatModeRows(value).map(row => `${row.label}: ${row.value}`).join('; ');
         if (value == null) return '';
+        if (key === 'supplemental_sources' && Array.isArray(value)) return value.map(src => `${src.field}: ${src.url}`).join('; ');
         if (Array.isArray(value)) return value.join('; ');
         if (typeof value === 'object') return JSON.stringify(value);
         return String(value);

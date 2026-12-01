@@ -666,7 +666,7 @@
       const keys = Object.keys(entry);
         const ordered = [
         ...primaryKeys.filter(k => keys.includes(k)),
-        ...keys.filter(k => !primaryKeys.includes(k) && k !== 'msrp').sort()
+        ...keys.filter(k => !primaryKeys.includes(k) && k !== 'msrp' && k !== 'supplemental_sources').sort()
       ];
       ordered.forEach(k => renderKV(k, entry[k]));
       overlay.style.display = 'flex';

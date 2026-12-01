@@ -202,12 +202,12 @@
   {
     "vendor": "Allied Telesis",
     "model": "TQ3403",
-    "wifi_gen_radios": "Generation not stated (2.4/5/6)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+",
     "behavior_min_power": "On 802.3at (class not stated) PoE+, maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. The AP can also run from an external AC/DC adapter (12 VDC); with both connected, the adapter is primary and PoE is redundant.",
-    "ethernet_ports_speed": "1× RJ45 (PORT1, PoE in), speed not stated",
+    "ethernet_ports_speed": "1× 100M/1/2.5 GbE (RJ45, PORT1, PoE in)",
     "antenna_type": [
       "Internal"
     ],
@@ -216,7 +216,7 @@
     "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2025-08/ati-tq3403-qig-en.pdf",
     "dimensions": "200 x 210 x 45 mm (7.9 x 8.3 x 1.8 in)",
     "weight": "1.1 kg (2.43 lb)",
-    "antenna_connectors": "None (internal antennas; antenna type not stated in the guide)",
+    "antenna_connectors": "None (internal omni-directional antennas)",
     "operating_temp_range": "0°C to 45°C (32°F to 113°F) operating; -25°C to 70°C (-13°F to 158°F) storage",
     "operating_humidity": "5% to 90% non-condensing",
     "msrp": "unknown",
@@ -232,17 +232,39 @@
         "qty": 2
       }
     ],
-    "in_box_source": "https://www.alliedtelesis.com/sites/default/files/file/2025-08/ati-tq3403-qig-en.pdf"
+    "in_box_source": "https://www.alliedtelesis.com/sites/default/files/file/2025-08/ati-tq3403-qig-en.pdf",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/07/ati-tq3403-ds.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/07/ati-tq3403-ds.pdf"
+      },
+      {
+        "field": "ethernet_ports_speed",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/07/ati-tq3403-ds.pdf"
+      },
+      {
+        "field": "antenna_type",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/07/ati-tq3403-ds.pdf"
+      },
+      {
+        "field": "antenna_connectors",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/07/ati-tq3403-ds.pdf"
+      }
+    ]
   },
   {
     "vendor": "Allied Telesis",
     "model": "TQ7403",
-    "wifi_gen_radios": "Generation not stated (2.4/5/6)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+",
     "behavior_min_power": "On 802.3at (class not stated) PoE+, maximum power consumption is 24.1 watts (rated DC 48 V, 0.67 A). The guide lists no reduced-power mode. PoE+ can be supplied on PORT1 and/or PORT2; the AP can also run from an external AC/DC adapter (12 VDC), which is primary when both are connected.",
-    "ethernet_ports_speed": "2× RJ45 (PORT1 and PORT2, PoE+ in; PORT2 for static LAG or Cascade mode, disabled by default), speed not stated",
+    "ethernet_ports_speed": "2× 100M/1/2.5 GbE (RJ45, PORT1 and PORT2, PoE+ in; PORT2 for static LAG or Cascade mode, disabled by default)",
     "antenna_type": [
       "External"
     ],
@@ -275,7 +297,21 @@
         "qty": 2
       }
     ],
-    "in_box_source": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf"
+    "in_box_source": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/05/ati-tq7403-ds.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/05/ati-tq7403-ds.pdf"
+      },
+      {
+        "field": "ethernet_ports_speed",
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/05/ati-tq7403-ds.pdf"
+      }
+    ]
   },
   {
     "vendor": "Allied Telesis",
@@ -7833,8 +7869,8 @@
   {
     "vendor": "Fortinet",
     "model": "FAP-221K",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), the guide states no reduced-power behavior. An optional 12V DC 1.5A adapter (not included) is an alternative.",
@@ -7847,8 +7883,8 @@
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-221k-quick-start-guide",
     "image_url": "images/fortinet/fortinet-fap-221k.png",
     "dimensions": "153 x 153 x 50 mm (6.02 x 6.02 x 1.97 in)",
-    "weight": "not stated",
-    "antenna_connectors": "None (internal antennas; antenna type not stated in the guide)",
+    "weight": "0.385 kg (0.85 lb)",
+    "antenna_connectors": "None (internal PIFA antennas)",
     "operating_temp_range": "0°C to 50°C ambient operating",
     "msrp": "unknown",
     "in_box": [
@@ -7872,17 +7908,39 @@
         "qty": 1
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-221k-quick-start-guide"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-221k-quick-start-guide",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "antenna_type",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "antenna_connectors",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-23JF",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3af (class not stated) PoE",
     "behavior_min_power": "On 802.3af (class not stated) PoE, the guide states no reduced-power behavior. LAN 3 provides PSE (PoE out). A 54V DC 0.8A power input is an alternative (adapter not included).",
-    "ethernet_ports_speed": "1× GE (RJ45, WAN/PoE in) + 3× GE (RJ45, LAN 1-3; LAN 3 PSE) + PT IN/PT OUT pass-through",
+    "ethernet_ports_speed": "1× 1 GbE (RJ45, WAN/PoE in) + 3× 1 GbE (RJ45, LAN 1-3; LAN 3 PSE) + PT IN/PT OUT pass-through",
     "antenna_type": [
       "Internal"
     ],
@@ -7893,8 +7951,8 @@
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-23jf-qsg",
     "image_url": "images/fortinet/fortinet-fap-23jf.png",
-    "dimensions": "not stated",
-    "weight": "not stated",
+    "dimensions": "168 x 117 x 28 mm (6.6 x 4.6 x 1.1 in)",
+    "weight": "0.45 kg (0.99 lb)",
     "antenna_connectors": "None (internal dipole antennas, IPEX)",
     "operating_temp_range": "0°C to 50°C ambient operating",
     "msrp": "unknown",
@@ -7904,13 +7962,31 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-23jf-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-23jf-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "dimensions",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-831F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 8x8 (mode 1) or 4x4+4x4 (mode 2, dual 5 GHz)",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), the guide states no reduced-power behavior. Both LAN ports accept 802.3at PoE. An optional 12V DC 3A adapter (not included) is an alternative.",
@@ -7926,8 +8002,8 @@
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-831f-quickstart-guide",
     "image_url": "images/fortinet/fortinet-fap-831f.png",
-    "dimensions": "not stated",
-    "weight": "not stated",
+    "dimensions": "230 x 230 x 55 mm (9.05 x 89.05 x 2.15 in)",
+    "weight": "1.02 kg (2.25 lb)",
     "antenna_connectors": "None (internal PIFA and dipole antennas, IPEX)",
     "operating_temp_range": "-30°C to 60°C ambient operating",
     "msrp": "unknown",
@@ -7945,13 +8021,31 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-831f-quickstart-guide"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-831f-quickstart-guide",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "dimensions",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-432FR",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
-    "spatial_streams": "not stated",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
+    "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), the guide states no reduced-power behavior. LAN 2 provides PSE out. A PoE injector (54V DC output) ships in the box.",
@@ -7968,8 +8062,8 @@
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
     "image_url": "images/fortinet/fortinet-fap-432fr.png",
-    "dimensions": "not stated",
-    "weight": "not stated",
+    "dimensions": "209 x 209 x 60.5 mm (8.23 x 8.23 x 2.38 in)",
+    "weight": "2.325 kg (5.12 lb)",
     "antenna_connectors": "6× N-type (5× 2.4GHz/5.0GHz, 1× 2.4GHz BLE/Zigbee)",
     "operating_temp_range": "-30°C to 60°C ambient operating",
     "hazloc_certification": "Class I, Division 2, Groups A, B, C, and D",
@@ -8014,12 +8108,30 @@
         "qty": 6
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "spatial_streams",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "dimensions",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-231G",
-    "wifi_gen_radios": "Generation not stated (2.4/5/6)",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8056,12 +8168,18 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortiap/7.4.0/wifi-6-7-design-and-planning-guide/236119/current-wi-fi-6-fortiaps"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-233G",
-    "wifi_gen_radios": "Generation not stated (2.4/5/6)",
+    "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8104,12 +8222,18 @@
         "qty": 4
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortiap/7.4.0/wifi-6-7-design-and-planning-guide/236119/current-wi-fi-6-fortiaps"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-432F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8162,12 +8286,18 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortilan-cloud/24.2.0/fortilan-cloud-wi-fi-concept-guide/538598/fortiap-wi-fi-6-standard-and-utp-access-points"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-234F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8211,12 +8341,18 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg"
+    "in_box_source": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortilan-cloud/24.2.0/fortilan-cloud-wi-fi-concept-guide/538598/fortiap-wi-fi-6-standard-and-utp-access-points"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-431F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8236,12 +8372,18 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
     "operating_temp_range": "0°C to 45°C ambient operating",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortilan-cloud/24.2.0/fortilan-cloud-wi-fi-concept-guide/538598/fortiap-wi-fi-6-standard-and-utp-access-points"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-433F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8260,12 +8402,18 @@
     "weight": "not stated",
     "antenna_connectors": "SMA (external dipole antennas)",
     "operating_temp_range": "0°C to 45°C ambient operating",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortilan-cloud/24.2.0/fortilan-cloud-wi-fi-concept-guide/538598/fortiap-wi-fi-6-standard-and-utp-access-points"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
     "model": "FAP-231F",
-    "wifi_gen_radios": "Generation not stated (2.4/5)",
+    "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "not stated",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
@@ -8286,7 +8434,13 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, i-pex (MHF))",
     "operating_temp_range": "0°C to 45°C ambient operating",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "supplemental_sources": [
+      {
+        "field": "wifi_gen_radios",
+        "url": "https://docs.fortinet.com/document/fortilan-cloud/24.2.0/fortilan-cloud-wi-fi-concept-guide/538598/fortiap-wi-fi-6-standard-and-utp-access-points"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -10235,7 +10389,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP727",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
-    "spatial_streams": "not stated per band (5-Stream)",
+    "spatial_streams": "2x2 / 3x3",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 17.5 W (PoE); 15.8 W on 12V/1.5A DC (adapter not included). TP-Link lists no reduced-power mode.",
@@ -10269,13 +10423,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap727/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap727/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202601/20260109/Datasheet_EAP727%201.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP725-Outdoor",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
-    "spatial_streams": "not stated per band (4-Stream)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 17.2W (for PoE+). TP-Link lists no reduced-power mode.",
@@ -10324,13 +10484,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260311/Datasheet_EAP725-Outdoor%20v1.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP775-Wall",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated per band (6-Stream)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3bt (class not stated) for PoE Out",
     "behavior_min_power": "On 802.3at (class not stated), the datasheet lists no reduced-power mode; the PoE Out feature requires 802.3bt input. Max power consumption is 43.35W (with 25W PoE Out).",
@@ -10350,7 +10516,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap775-wall/#specifications",
     "image_url": "images/tp-link/tp-link-eap775-wall.png",
     "dimensions": "172.9 x 91.2 x 41.3 mm (6.8 x 3.6 x 1.6 in)",
-    "weight": "not stated",
+    "weight": "0.48 kg (1.06 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -10369,13 +10535,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap775-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap775-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260604/Datasheet_EAP775-Wall%201.0.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260604/Datasheet_EAP775-Wall%201.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP650GP-Desktop",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "N/A",
     "recommended_poe": "N/A",
     "behavior_min_power": "Not applicable: powered by 53.5V/0.81A DC; max power consumption is 20W (PoE out power not included). Two Ethernet ports support 802.3af PoE out, up to 22.4 W total.",
@@ -10407,7 +10583,13 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap650gp-desktop/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap650gp-desktop/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2025/202510/20251020/Datasheet_EAP650GP-Desktop%20v1.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -10455,7 +10637,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP787",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated per band (8-Stream)",
+    "spatial_streams": "2x2 / 4x4 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), the datasheet lists 802.3bt/at PoE and no reduced-power mode. Max power consumption is 29 W (PoE); 24.5W on 12V/2.5A DC (adapter not included).",
@@ -10475,7 +10657,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap787/#specifications",
     "image_url": "images/tp-link/tp-link-eap787.png",
     "dimensions": "220 x 220 x 38.8 mm (8.7 x 8.7 x 1.5 in)",
-    "weight": "not stated",
+    "weight": "0.9 kg (1.984 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30°C–45°C (-22°F–113°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–95% non-condensing",
@@ -10490,13 +10672,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap787/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap787/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202610/20261008/Datasheet_EAP787%20V2.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202610/20261008/Datasheet_EAP787%20V2.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP783",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated per band",
+    "spatial_streams": "4x4 / 4x4 / 4x4",
     "min_poe_class": "802.3bt (class not stated)",
     "recommended_poe": "802.3bt (class not stated)",
     "behavior_min_power": "On 802.3bt (class not stated), max power consumption is 39W. TP-Link lists no reduced-power mode. 12V DC is an alternative (adapter not included).",
@@ -10531,13 +10723,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap783/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap783/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202609/20260924/Datasheet_EAP783%20V1.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP773",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated per band (6-Stream)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 25.4 W (PoE); 22.4 W on 12V/2.5A DC (adapter not included). TP-Link lists no reduced-power mode.",
@@ -10572,13 +10770,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap773/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap773/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260508/Datasheet_EAP773%202.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP772",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated per band (6-Stream)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 23.39 W (PoE); 21.05 W on 12V/2A DC (adapter not included). TP-Link lists no reduced-power mode.",
@@ -10598,7 +10802,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap772/#specifications",
     "image_url": "images/tp-link/tp-link-eap772.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "0.72 kg (1.59 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30°C–45°C (-22°F–113°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–95% non-condensing",
@@ -10613,13 +10817,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap772/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap772/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202611/20261113/Datasheet_EAP772%203.0.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202611/20261113/Datasheet_EAP772%203.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP723",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
-    "spatial_streams": "not stated per band (4-Stream)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 17.83 W (PoE); 13.99 W on 12V/1.5A DC (adapter not included). TP-Link lists no reduced-power mode.",
@@ -10636,7 +10850,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap723/#specifications",
     "image_url": "images/tp-link/tp-link-eap723.png",
     "dimensions": "160 x 160 x 36.7 mm (6.3 x 6.3 x 1.4 in)",
-    "weight": "not stated",
+    "weight": "0.41 kg (0.9 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
@@ -10651,13 +10865,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap723/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap723/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260508/Datasheet_EAP723%20v2.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260508/Datasheet_EAP723%20v2.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP725-Wall",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3bt (class not stated) for 30W PoE Out",
     "behavior_min_power": "On 802.3at (class not stated), PoE Out supports dual PoE output with a 7W total budget (one port shuts down if either exceeds 3.5W). On 802.3bt input, PoE Out supports dual PoE or single PoE+ with a 30W budget. Max power consumption is 46.8W with 30W PoE Out.",
@@ -10676,7 +10900,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap725-wall/#specifications",
     "image_url": "images/tp-link/tp-link-eap725-wall.png",
     "dimensions": "167.8 x 86 x 28 mm (6.6 x 3.4 x 1.1 in)",
-    "weight": "not stated",
+    "weight": "0.34 kg (0.75 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -30°C–70°C (-22°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -10691,13 +10915,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap725-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap725-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260611/Datasheet_EAP725-Wall%202.0.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260611/Datasheet_EAP725-Wall%202.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP772-Outdoor",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 21.5W (for PoE). TP-Link lists no reduced-power mode.",
@@ -10718,7 +10952,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap772-outdoor/#specifications",
     "image_url": "images/tp-link/tp-link-eap772-outdoor.png",
     "dimensions": "230 x 207.5 x 69.7 mm (9.1 x 8.2 x 2.8 in)",
-    "weight": "not stated",
+    "weight": "1.41 kg (3.11 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -10738,7 +10972,17 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap772-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap772-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202608/20260818/Datasheet_EAP772-Outdoor%20v1.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202608/20260818/Datasheet_EAP772-Outdoor%20v1.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -10805,7 +11049,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap680/#specifications",
     "image_url": "images/tp-link/tp-link-eap680.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "694.6 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -10824,7 +11068,13 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap680/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap680/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2023/202308/20230816/EAP680_Datasheet.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -10914,7 +11164,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP660 HD",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated per band (8-Stream)",
+    "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 21.9 W (EU) / 22.8 W (US). 12 V/2 A DC is an alternative. TP-Link lists no reduced-power mode.",
@@ -10933,7 +11183,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap660-hd/#specifications",
     "image_url": "images/tp-link/tp-link-eap660-hd.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "738 g (V2); 880 g (V1)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -10952,7 +11202,17 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap660-hd/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap660-hd/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2023/202309/20230913/Datasheet_EAP660%20HD.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2023/202309/20230913/Datasheet_EAP660%20HD.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -10998,7 +11258,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP653",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 13.7 W (EU) / 15.5 W (US). 12V DC (adapter not included) and 48V passive PoE are alternatives. TP-Link lists no reduced-power mode.",
@@ -11017,7 +11277,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap653/#specifications",
     "image_url": "images/tp-link/tp-link-eap653.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "0.38 kg (0.838 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11032,13 +11292,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap653/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap653/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260327/Datasheet_EAP653%203.0.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260327/Datasheet_EAP653%203.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP650",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 13.7 W (EU) / 15.5 W (US). 12V DC (adapter included) and 48V passive PoE are alternatives. TP-Link lists no reduced-power mode.",
@@ -11076,13 +11346,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap650/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap650/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260327/Datasheet_EAP650%203.0.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP620 HD",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated per band (4-Stream)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 14.4 W (EU) / 14.9 W (US) on PoE. 12 V/1.5 A DC and 48 V passive PoE are alternatives. TP-Link lists no reduced-power mode.",
@@ -11099,7 +11375,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap620-hd/#specifications",
     "image_url": "images/tp-link/tp-link-eap620-hd.png",
     "dimensions": "160 x 160 x 33.6 mm (6.3 x 6.3 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "0.38 kg (0.838 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11118,7 +11394,17 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap620-hd/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap620-hd/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202602/20260226/Datasheet_EAP620%20HD%203.30.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202602/20260226/Datasheet_EAP620%20HD%203.30.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -11162,7 +11448,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP655-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) PoE+ for PoE out",
     "behavior_min_power": "On 802.3af (class not stated), the datasheet lists 802.3af/at PoE and no reduced-power mode; the PoE out feature requires 802.3at PoE+ input (max PoE pass-through output 10.5 W EU / 10 W US). Max power consumption is 12W (EU) / 12.6W (US) on 802.3at with PoE Out off.",
@@ -11179,7 +11465,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap655-wall/#specifications",
     "image_url": "images/tp-link/tp-link-eap655-wall.png",
     "dimensions": "143 x 86 x 42.6 mm (5.6 x 3.4 x 1.7 in)",
-    "weight": "not stated",
+    "weight": "0.29 kg (0.63 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11190,13 +11476,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap655-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap655-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202607/20260701/Datasheet_EAP655-Wall%201.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202607/20260701/Datasheet_EAP655-Wall%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP650-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3af (class not stated)",
     "behavior_min_power": "On 802.3af (class not stated), max power consumption is 10.5 W (EU). TP-Link lists no reduced-power mode.",
@@ -11213,7 +11509,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap650-wall/#specifications",
     "image_url": "images/tp-link/tp-link-eap650-wall.png",
     "dimensions": "86 x 86 x 42.2 mm (3.4 x 3.4 x 1.7 in)",
-    "weight": "not stated",
+    "weight": "185.9 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11228,13 +11524,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap650-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap650-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202609/20260923/Datasheet_EAP650-Wall%202.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202609/20260923/Datasheet_EAP650-Wall%202.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP615-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3at (class not stated) for PoE pass-through",
     "behavior_min_power": "On 802.3af (class not stated), the datasheet lists 802.3af/at PoE and no reduced-power mode; PoE pass-through requires 802.3at input (max 13 W EU / 12 W US). Max power consumption is 10W (EU) / 11.5W (US) on 802.3at with PoE Out off.",
@@ -11251,7 +11557,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap615-wall/#specifications",
     "image_url": "images/tp-link/tp-link-eap615-wall.png",
     "dimensions": "143 x 86 x 19.7 mm (5.6 x 3.4 x 0.8 in)",
-    "weight": "not stated",
+    "weight": "0.22 kg (0.49 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11266,13 +11572,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap615-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-wall-plate/eap615-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2025/202509/20250925/Datasheet_EAP615-Wall%201.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2025/202509/20250925/Datasheet_EAP615-Wall%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP668-Outdoor HD",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "4x4 / 4x4",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3bt (class not stated) for PoE out",
     "behavior_min_power": "On 802.3at (class not stated), PSE (PoE out) is disabled; max power consumption is 20.2W (EU) / 25.4W (US). On 802.3bt, type 3 gives af PSE out and type 4 gives at PSE out (PoE out power not included in those figures).",
@@ -11291,7 +11607,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
     "image_url": "images/tp-link/tp-link-eap668-outdoor-hd.png",
     "dimensions": "240 x 80 x 312 mm (9.5 x 3.2 x 12.3 in), excluding antennas, waterproofing kit, and mounting kit",
-    "weight": "not stated",
+    "weight": "2.7 kg (5.95 lb)",
     "antenna_connectors": "4× external dual-band omni antennas (connector type not stated)",
     "operating_temp_range": "-40°C–70°C (-40°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
@@ -11315,7 +11631,17 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260630/Datasheet_EAP668-Outdoor%20HD%201.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260630/Datasheet_EAP668-Outdoor%20HD%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -11372,7 +11698,7 @@
     "vendor": "TP-Link Omada",
     "model": "EAP650 D120-Outdoor",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 12.5W (EU) / 14.7W (US) on 802.3at PoE or passive PoE. 48V passive PoE is an alternative. TP-Link lists no reduced-power mode.",
@@ -11395,7 +11721,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d120-outdoor/#specifications",
     "image_url": "images/tp-link/tp-link-eap650-d120-outdoor.png",
     "dimensions": "207.5 x 58 x 230 mm (8.2 x 2.3 x 9.1 in)",
-    "weight": "not stated",
+    "weight": "1.4 kg (3.08 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11415,13 +11741,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d120-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d120-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260612/Datasheet_EAP650%20D120-Outdoor%201.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202606/20260612/Datasheet_EAP650%20D120-Outdoor%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP650 D30-Outdoor",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 12.5W (EU) / 14.7W (US) on 802.3at PoE or passive PoE. 48V passive PoE is an alternative. TP-Link lists no reduced-power mode.",
@@ -11444,7 +11780,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/#specifications",
     "image_url": "images/tp-link/tp-link-eap650-d30-outdoor.png",
     "dimensions": "207.5 x 58 x 230 mm (8.2 x 2.3 x 9.1 in)",
-    "weight": "not stated",
+    "weight": "1.4 kg (3.08 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11464,13 +11800,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202611/20261106/Datasheet_EAP650%20D30-Outdoor%201.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202611/20261106/Datasheet_EAP650%20D30-Outdoor%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP625-Outdoor HD",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated per band (4-Stream)",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 12.5W (EU) / 14.7W (US) on 802.3at PoE or passive PoE. 48V passive PoE is an alternative (adapter not included). TP-Link lists no reduced-power mode.",
@@ -11489,7 +11835,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
     "image_url": "images/tp-link/tp-link-eap625-outdoor-hd.png",
     "dimensions": "182.2 x 57 x 281 mm (7.2 x 2.2 x 11.1 in)",
-    "weight": "not stated",
+    "weight": "0.85 kg (1.87 lb)",
     "antenna_connectors": "2× external dual-band omni antennas, detachable (connector type not stated)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
@@ -11513,7 +11859,17 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202604/20260429/Datasheet_EAP625-Outdoor%20HD%20v1.20.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202604/20260429/Datasheet_EAP625-Outdoor%20HD%20v1.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -11536,7 +11892,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap623-outdoor-hd/#specifications",
     "image_url": "images/tp-link/tp-link-eap623-outdoor-hd.png",
     "dimensions": "106.5 x 57 x 281 mm (4.2 x 2.2 x 11.1 in)",
-    "weight": "not stated",
+    "weight": "789 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
@@ -11556,13 +11912,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap623-outdoor-hd/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap623-outdoor-hd/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2023/202312/20231228/Datasheet_EAP623-Outdoor%20HD.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP610-Outdoor",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "On 802.3at (class not stated), max power consumption is 13.2W (EU) / 14.7W (US) on 802.3at PoE or passive PoE. 48V passive PoE (adapter included) is an alternative. TP-Link lists no reduced-power mode.",
@@ -11579,7 +11941,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap610-outdoor/#specifications",
     "image_url": "images/tp-link/tp-link-eap610-outdoor.png",
     "dimensions": "106.5 x 57 x 281 mm (4.2 x 2.2 x 11.1 in), without antenna & mounting kit",
-    "weight": "not stated",
+    "weight": "0.81 kg (1.79 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11607,13 +11969,23 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap610-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap610-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202604/20260429/Datasheet_EAP610-Outdoor%20v1.30.pdf"
+      },
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202604/20260429/Datasheet_EAP610-Outdoor%20v1.30.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP650-Desktop",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "802.3af (class not stated)",
     "recommended_poe": "802.3bt (class not stated) for 802.3at/af PoE Out",
     "behavior_min_power": "On 802.3af (class not stated), max power consumption is 10 W (EU) / 12 W (US) with PoE Out off; PoE Out requires 802.3at/bt input. On 802.3at/bt with PoE Out off, 18.7 W (EU) / 19.9 W (US). PoE Out gives 802.3af class 2 output at 802.3at input and 802.3at/af output at 802.3bt input. 12 V/1.5 A DC is an alternative (adapter included). TP-Link lists no reduced-power mode.",
@@ -11649,13 +12021,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-desktop/eap650-desktop/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-desktop/eap650-desktop/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2025/202512/20251231/Datasheet_EAP650-Desktop%20v1.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP610GP-Desktop",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "N/A",
     "recommended_poe": "N/A",
     "behavior_min_power": "Not applicable: powered by 53.5V/0.81A DC; max power consumption is 17.3W (PoE Out off). One Ethernet port supports 802.3af PoE out.",
@@ -11691,13 +12069,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap610gp-desktop/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap610gp-desktop/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2025/202512/20251229/EAP610GP-Desktop1.20_Datasheet.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP625GP-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "N/A",
     "recommended_poe": "N/A",
     "behavior_min_power": "Not applicable: powered by 100–240V~ 50/60Hz, 0.5A AC; max power consumption is 30.5W (PoE out full load 15W). One Ethernet port supports 802.3af PoE out.",
@@ -11729,13 +12113,19 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap625gp-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap625gp-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260305/Datasheet_EAP625GP-Wall%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
     "model": "EAP615GP-Wall",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
-    "spatial_streams": "not stated",
+    "spatial_streams": "2x2 / 2x2",
     "min_poe_class": "N/A",
     "recommended_poe": "N/A",
     "behavior_min_power": "Not applicable: powered by 100–240V~ 50/60Hz, 0.5A AC; max power consumption is 12.2W.",
@@ -11767,7 +12157,13 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap615gp-wall/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-gpon/eap615gp-wall/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "spatial_streams",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202603/20260305/Datasheet_EAP615GP-Wall%201.20.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -11792,7 +12188,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
     "image_url": "images/tp-link/tp-link-eap603-outdoor.png",
     "dimensions": "174.8 x 100.4 x 38.7 mm (6.9 x 4.0 x 1.5 in)",
-    "weight": "not stated",
+    "weight": "1.41 kg (3.11 lb)",
     "antenna_connectors": "External omnidirectional antennas (connector type not stated)",
     "operating_temp_range": "-30°C–70°C (-22°F–158°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10%–90% non-condensing",
@@ -11816,7 +12212,13 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2026/202611/20261102/Datasheet_EAP603-Outdoor%20v1.pdf"
+      }
+    ]
   },
   {
     "vendor": "TP-Link Omada",
@@ -11875,7 +12277,7 @@
     "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap683-lr/#specifications",
     "image_url": "images/tp-link/tp-link-eap683-lr.png",
     "dimensions": "220 x 220 x 32.5 mm (8.7 x 8.7 x 1.3 in)",
-    "weight": "not stated",
+    "weight": "694.6 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0°C–40°C (32°F–104°F) operating; -40°C–70°C (-40°F–158°F) storage",
     "operating_humidity": "10–90% RH non-condensing",
@@ -11893,7 +12295,13 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap683-lr/#specifications"
+    "in_box_source": "https://www.omadanetworks.com/en/business-networking/omada-wifi-ceiling-mount/eap683-lr/#specifications",
+    "supplemental_sources": [
+      {
+        "field": "weight",
+        "url": "https://static.tp-link.com/upload/product-overview/2023/202308/20230816/EAP683%20LR_Datasheet.pdf"
+      }
+    ]
   },
   {
     "vendor": "Alcatel-Lucent",

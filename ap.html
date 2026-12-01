@@ -205,6 +205,8 @@
           s = formatAntennaType(v);
         } else if (k === 'antenna_modes') {
           s = formatModeRows(v).map(row => `${row.label}: ${row.value}`).join('; ');
+        } else if (k === 'supplemental_sources' && Array.isArray(v)) {
+          s = v.map(src => `${src.field}: ${src.url}`).join('; ');
         } else if (Array.isArray(v)) {
           s = v.join('; ');
         } else if ((k === 'antenna_gain_dbi' || k === 'beamwidth') && v && typeof v === 'object') {
@@ -865,6 +867,19 @@
           } else {
             valDiv.textContent = normalizeString(v);
           }
+          // A value taken from a vendor document other than the datasheet links to that document.
+          const extraSources = Array.isArray(entry.supplemental_sources)
+            ? entry.supplemental_sources.filter(s => s && s.field === k && safeUrl(s.url))
+            : [];
+          extraSources.forEach(s => {
+            const link = document.createElement('a');
+            link.href = safeUrl(s.url);
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = '(source)';
+            valDiv.appendChild(document.createTextNode(' '));
+            valDiv.appendChild(link);
+          });
           detailsEl.appendChild(keyDiv);
           detailsEl.appendChild(valDiv);
         };
@@ -970,6 +985,7 @@
           k !== 'in_box' &&
           k !== 'in_box_source' &&
           k !== 'environmental_certifications_source' &&
+          k !== 'supplemental_sources' &&
           k !== 'in_box_condition' &&
           entry[k] != null &&
           entry[k] !== ''

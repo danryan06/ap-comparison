@@ -93,7 +93,6 @@ Use this template when submitting new AP entries. The canonical JSON template is
   - `"Wi-Fi 7 (2.4/5 or 2.4/6)"`, `"Wi-Fi 7 (2.4/5 or 5/6)"`: two radios where one switches bands; list the band pairs the vendor documents, joined by "or"
   - `"Wi-Fi 6 (2.4/5 or 5/5)"`, `"Wi-Fi 6 (2.4/5 or 2.4/5/5)"`, `"Wi-Fi 6E (5/5 or 5/6)"`, `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6)"`, `"Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)"`: the same rule with three documented band sets
   - `"Wi-Fi 7 (5/5/5/6 or 5/5/6/6)"`, `"Wi-Fi 7 (5/5)"`, `"Wi-Fi 6E (2.4/5/5/6)"`: one entry per radio when the AP has more than one radio in a band
-  - `"Generation not stated (2.4/5/6)"`: the vendor document lists the bands but not the Wi-Fi generation or IEEE standard. The Finder then matches no generation box.
   - Do not combine generations (no `"Wi-Fi 6/7"`). Older standards use the IEEE name, e.g. `"802.11g"`.
   - The Finder reads the generation and whether a 6 GHz radio is present from this field. A new format makes `test-wifi-filter.js` fail until a test case is added for it.
 
@@ -215,6 +214,12 @@ Use this template when submitting new AP entries. The canonical JSON template is
 
 - **datasheet_url**: Link to the official datasheet or product page
 
+- **supplemental_sources**: Optional array. Values may come from any vendor-hosted English document; when a value is not from datasheet_url, list the field and its source in supplemental_sources.
+  - Shape: `[{ "field": "spatial_streams", "url": "https://vendor.example.com/datasheet.pdf" }]`, one object per field and document, following the `*_source` pattern (`in_box_source`, `environmental_certifications_source`).
+  - `field` is the top-level field name the value fills. `url` is the https URL of the vendor document, with no tracking parameters. List a field also when a second vendor document confirms a value the datasheet_url document leaves unclear (for example `antenna_type`).
+  - If two vendor documents disagree, keep the datasheet_url value.
+  - No third-party, reseller, or staging hosts.
+
 - **image_url**: Path to the product image
   - Format: `"images/vendor/vendor-model.png"`
   - Use a lowercase vendor name and model
@@ -302,7 +307,8 @@ See `templates/mount_template.json`. The example values there are illustrative o
 
 ## Notes
 
-- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.
-- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `antenna_modes`, `in_box`, `in_box_source`, and `in_box_condition` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
+- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`, `environmental_certifications`, `supplemental_sources`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.
+- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `supplemental_sources`, `antenna_modes`, `in_box`, `in_box_source`, and `in_box_condition` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
 - Use `"unknown"` for a missing `msrp`. The site does not display that field.
 - Do not infer a number, temperature, certification class, or antenna type that the vendor documentation does not state.
+- Every factual value comes from a vendor-hosted English document. The datasheet_url document is the default source; anything else is listed in `supplemental_sources`.
