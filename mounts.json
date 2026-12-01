@@ -3826,7 +3826,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -3869,6 +3871,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -3901,7 +3911,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -3944,6 +3956,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -3973,7 +3993,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4016,6 +4038,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -4045,7 +4075,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4088,6 +4120,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -4117,7 +4157,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4160,6 +4202,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ]
@@ -4188,7 +4238,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4231,6 +4283,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -4260,7 +4320,9 @@
       "extreme-ap4020x",
       "extreme-ap4020fx",
       "extreme-ap5020",
-      "extreme-ap3000"
+      "extreme-ap3000",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4305,6 +4367,14 @@
         "doc": "AP3000 Installation Guide",
         "aps": [
           "extreme-ap3000"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -4334,7 +4404,9 @@
       "extreme-ap4020x",
       "extreme-ap4020fx",
       "extreme-ap5020",
-      "extreme-ap3000"
+      "extreme-ap3000",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4380,6 +4452,14 @@
         "aps": [
           "extreme-ap3000"
         ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
+        ]
       }
     ],
     "notes": "AP5022 guide: use with AH-ACC-BKT-AX-TB, for 9/16 in. non-flat or protruded ceiling tiles."
@@ -4407,7 +4487,9 @@
       "extreme-ap3000x",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -4440,6 +4522,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -5137,7 +5227,9 @@
       "extreme-ap5022fx",
       "extreme-ap4020",
       "extreme-ap4020x",
-      "extreme-ap4020fx"
+      "extreme-ap4020fx",
+      "extreme-ap3020",
+      "extreme-ap3020x"
     ],
     "sources": [
       {
@@ -5180,6 +5272,14 @@
         "doc": "AP4020FX Installation Guide: Accessories",
         "aps": [
           "extreme-ap4020fx"
+        ]
+      },
+      {
+        "url": "https://documentation.extremenetworks.com/AP3020%20AP3020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP3020_and_AP3020X/mounting_accessories.shtml",
+        "doc": "Installation guide",
+        "aps": [
+          "extreme-ap3020",
+          "extreme-ap3020x"
         ]
       }
     ],
@@ -7497,7 +7597,8 @@
     "compatible_aps": [
       "allied-telesis-tq6403-gen2",
       "allied-telesis-tqm6602-gen2",
-      "allied-telesis-tqm6702-gen2"
+      "allied-telesis-tqm6702-gen2",
+      "allied-telesis-tq7413-r"
     ],
     "sources": [
       {
@@ -7520,6 +7621,13 @@
         "aps": [
           "allied-telesis-tqm6602-gen2",
           "allied-telesis-tqm6702-gen2"
+        ]
+      },
+      {
+        "url": "https://www.alliedtelesis.com/wp-content/uploads/2026/05/ati-tq7413-r-ds.pdf",
+        "doc": "TQ7413-R datasheet",
+        "aps": [
+          "allied-telesis-tq7413-r"
         ]
       }
     ],
