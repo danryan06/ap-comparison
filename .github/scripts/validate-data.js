@@ -3,10 +3,17 @@ const fs = require('fs');
 const path = require('path');
 const { normalizeForSlug, apSlug } = require('../../ap-format.js');
 
+// fail() is only for problems that stop the run (unreadable files). Everything about an entry
+// goes to err() or warn(), so one run reports every problem.
 function fail(msg) {
   console.error(msg);
   process.exit(1);
 }
+
+const errors = [];
+const warnings = [];
+const err = msg => errors.push(msg);
+const warn = msg => warnings.push(msg);
 
 const ANTENNA_TYPES = new Set(['Internal', 'Directional', 'External']);
 const FORM_FACTORS = new Set(['Indoor', 'Outdoor', 'Wallplate']);
@@ -23,20 +30,20 @@ function isPlainObject(value) {
 }
 
 function checkBandMap(entry, idx, path, obj, valueKind) {
-  if (!isPlainObject(obj)) fail(`${entryName(entry, idx)} ${path} must be an object.`);
+  if (!isPlainObject(obj)) { err(`${entryName(entry, idx)} ${path} must be an object.`); return; }
   const keys = Object.keys(obj);
-  if (!keys.length) fail(`${entryName(entry, idx)} ${path} is empty.`);
+  if (!keys.length) err(`${entryName(entry, idx)} ${path} is empty.`);
   keys.forEach(key => {
     if (!BAND_KEY_SET.has(key)) {
-      fail(`${entryName(entry, idx)} ${path} has band key "${key}". Allowed keys: ${BAND_KEYS.join(', ')}.`);
+      err(`${entryName(entry, idx)} ${path} has band key "${key}". Allowed keys: ${BAND_KEYS.join(', ')}.`);
     }
     const value = obj[key];
     if (valueKind === 'number') {
       if (typeof value !== 'number' || !Number.isFinite(value)) {
-        fail(`${entryName(entry, idx)} ${path}.${key} must be a number.`);
+        err(`${entryName(entry, idx)} ${path}.${key} must be a number.`);
       }
     } else if (typeof value !== 'string' || !value.trim()) {
-      fail(`${entryName(entry, idx)} ${path}.${key} must be a non-empty string.`);
+      err(`${entryName(entry, idx)} ${path}.${key} must be a non-empty string.`);
     }
   });
 }
@@ -44,31 +51,32 @@ function checkBandMap(entry, idx, path, obj, valueKind) {
 function checkAntennaType(entry, idx) {
   const value = entry.antenna_type;
   if (!Array.isArray(value) || value.length === 0) {
-    fail(`${entryName(entry, idx)} antenna_type must be a non-empty array.`);
+    err(`${entryName(entry, idx)} antenna_type must be a non-empty array.`);
+    return;
   }
   const seen = new Set();
   value.forEach(item => {
     if (!ANTENNA_TYPES.has(item)) {
-      fail(`${entryName(entry, idx)} antenna_type contains "${item}". Allowed values: Internal, Directional, External.`);
+      err(`${entryName(entry, idx)} antenna_type contains "${item}". Allowed values: Internal, Directional, External.`);
     }
-    if (seen.has(item)) fail(`${entryName(entry, idx)} antenna_type repeats "${item}".`);
+    if (seen.has(item)) err(`${entryName(entry, idx)} antenna_type repeats "${item}".`);
     seen.add(item);
   });
 }
 
 function checkAntennaModes(entry, idx) {
   if (entry.antenna_modes == null) return;
-  if (!Array.isArray(entry.antenna_modes)) fail(`${entryName(entry, idx)} antenna_modes must be an array.`);
+  if (!Array.isArray(entry.antenna_modes)) { err(`${entryName(entry, idx)} antenna_modes must be an array.`); return; }
   entry.antenna_modes.forEach((mode, modeIndex) => {
     const path = `antenna_modes[${modeIndex}]`;
-    if (!isPlainObject(mode)) fail(`${entryName(entry, idx)} ${path} must be an object.`);
+    if (!isPlainObject(mode)) { err(`${entryName(entry, idx)} ${path} must be an object.`); return; }
     Object.keys(mode).forEach(key => {
       if (!['mode', 'antenna_gain_dbi', 'beamwidth'].includes(key)) {
-        fail(`${entryName(entry, idx)} ${path} has unexpected field "${key}".`);
+        err(`${entryName(entry, idx)} ${path} has unexpected field "${key}".`);
       }
     });
     if (typeof mode.mode !== 'string' || !mode.mode.trim()) {
-      fail(`${entryName(entry, idx)} ${path}.mode is required.`);
+      err(`${entryName(entry, idx)} ${path}.mode is required.`);
     }
     if (mode.antenna_gain_dbi != null) checkBandMap(entry, idx, `${path}.antenna_gain_dbi`, mode.antenna_gain_dbi, 'number');
     if (mode.beamwidth != null) checkBandMap(entry, idx, `${path}.beamwidth`, mode.beamwidth, 'string');
@@ -77,14 +85,14 @@ function checkAntennaModes(entry, idx) {
 
 function checkBeamwidth(entry, idx) {
   if (entry.beamwidth == null) return;
-  if (!isPlainObject(entry.beamwidth)) fail(`${entryName(entry, idx)} beamwidth must be an object.`);
+  if (!isPlainObject(entry.beamwidth)) { err(`${entryName(entry, idx)} beamwidth must be an object.`); return; }
   const values = Object.values(entry.beamwidth);
-  if (!values.length) fail(`${entryName(entry, idx)} beamwidth is empty.`);
+  if (!values.length) { err(`${entryName(entry, idx)} beamwidth is empty.`); return; }
   const nested = values.every(value => isPlainObject(value));
   const flat = values.every(value => typeof value === 'string');
   if (nested) {
     Object.entries(entry.beamwidth).forEach(([mode, bands]) => {
-      if (!String(mode).trim()) fail(`${entryName(entry, idx)} beamwidth has an empty mode name.`);
+      if (!String(mode).trim()) err(`${entryName(entry, idx)} beamwidth has an empty mode name.`);
       checkBandMap(entry, idx, `beamwidth.${mode}`, bands, 'string');
     });
     return;
@@ -93,16 +101,16 @@ function checkBeamwidth(entry, idx) {
     checkBandMap(entry, idx, 'beamwidth', entry.beamwidth, 'string');
     return;
   }
-  fail(`${entryName(entry, idx)} beamwidth must be a flat band map or an object of named modes.`);
+  err(`${entryName(entry, idx)} beamwidth must be a flat band map or an object of named modes.`);
 }
 
 function checkFormFactor(entry, idx) {
   if (!FORM_FACTORS.has(entry.form_factor)) {
-    fail(`${entryName(entry, idx)} form_factor must be Indoor, Outdoor, or Wallplate.`);
+    err(`${entryName(entry, idx)} form_factor must be Indoor, Outdoor, or Wallplate.`);
   }
   if (entry.hardened == null) return;
   if (entry.hardened !== true) {
-    fail(`${entryName(entry, idx)} hardened must be true when present. Omit it otherwise.`);
+    err(`${entryName(entry, idx)} hardened must be true when present. Omit it otherwise.`);
   }
 }
 
@@ -110,7 +118,7 @@ function checkOptionalStrings(entry, idx) {
   OPTIONAL_STRING_FIELDS.forEach(field => {
     if (entry[field] == null) return;
     if (typeof entry[field] !== 'string' || !entry[field].trim()) {
-      fail(`${entryName(entry, idx)} ${field} must be a non-empty string when present.`);
+      err(`${entryName(entry, idx)} ${field} must be a non-empty string when present.`);
     }
   });
 }
@@ -121,16 +129,16 @@ function checkEnvironmentalCertifications(entry, idx) {
   const certs = entry.environmental_certifications;
   const source = entry.environmental_certifications_source;
   if (certs == null) {
-    if (source != null) fail(`${name} has environmental_certifications_source without environmental_certifications.`);
+    if (source != null) err(`${name} has environmental_certifications_source without environmental_certifications.`);
     return;
   }
   if (!Array.isArray(certs) || !certs.length || certs.some(c => typeof c !== 'string' || !c.trim())) {
-    fail(`${name} environmental_certifications must be a non-empty array of non-empty strings.`);
+    err(`${name} environmental_certifications must be a non-empty array of non-empty strings.`);
   } else if (new Set(certs).size !== certs.length) {
-    fail(`${name} environmental_certifications lists a standard twice.`);
+    err(`${name} environmental_certifications lists a standard twice.`);
   }
   if (typeof source !== 'string' || !/^https:\/\//.test(source)) {
-    fail(`${name} environmental_certifications_source must be the https URL of the vendor document.`);
+    err(`${name} environmental_certifications_source must be the https URL of the vendor document.`);
   }
 }
 
@@ -149,30 +157,25 @@ function checkConventions(entry, idx) {
   const level = escapeRegex(minPoe);
   const opener = new RegExp(`^(On (a single )?${level}(?=[\\s,.;:]|$)|${level}( PoE\\+{1,2})? is required\\b)`);
   if (minPoe === 'N/A') {
-    if (!behavior.startsWith('Not applicable:')) fail(`${name} min_poe_class is N/A, so behavior_min_power must start with "Not applicable:".`);
+    if (!behavior.startsWith('Not applicable:')) err(`${name} min_poe_class is N/A, so behavior_min_power must start with "Not applicable:".`);
   } else if (!/802\.3(af|at|bt)\b/.test(minPoe)) {
-    fail(`${name} min_poe_class "${minPoe}" must name 802.3af, 802.3at or 802.3bt so the Finder can read it (or be "N/A" for an AP with no PoE input).`);
+    err(`${name} min_poe_class "${minPoe}" must name 802.3af, 802.3at or 802.3bt so the Finder can read it (or be "N/A" for an AP with no PoE input).`);
   } else if (!opener.test(behavior)) {
-    fail(`${name} behavior_min_power must open with "On ${minPoe}" (see AP_TEMPLATE_GUIDE.md).`);
+    err(`${name} behavior_min_power must open with "On ${minPoe}" (see AP_TEMPLATE_GUIDE.md).`);
   }
   // Each entry stands on its own: no references to other models.
   const text = JSON.stringify(entry);
   if (/\b(same as|identical to|refer to the)\b/i.test(text)) {
-    fail(`${name} refers to another entry ("same as", "identical to"). Write the values out.`);
+    err(`${name} refers to another entry ("same as", "identical to"). Write the values out.`);
   }
   // Internal-only APs: "None (internal ...)" in antenna_connectors.
   const types = Array.isArray(entry.antenna_type) ? entry.antenna_type : [];
   if (types.length === 1 && types[0] === 'Internal' && !/^None \(internal\b/.test(String(entry.antenna_connectors || ''))) {
-    fail(`${name} antenna_connectors must start with "None (internal" for an internal-antenna AP.`);
+    err(`${name} antenna_connectors must start with "None (internal" for an internal-antenna AP.`);
   }
-  if (/\blbs\b/.test(String(entry.weight || ''))) fail(`${name} weight uses "lbs"; write "lb".`);
+  if (/\blbs\b/.test(String(entry.weight || ''))) err(`${name} weight uses "lbs"; write "lb".`);
 }
 
-// ---- Checks that report every problem before failing -------------------------------------
-const errors = [];
-const warnings = [];
-const err = msg => errors.push(msg);
-const warn = msg => warnings.push(msg);
 
 // Required and optional fields from AP_TEMPLATE_GUIDE.md.
 const { REQUIRED_STRINGS, OPTIONAL_STRINGS, REQUIRED_FIELDS, OPTIONAL_FIELDS } = require('./lib/ap-fields.js');
@@ -314,9 +317,10 @@ try {
   if (!Array.isArray(data)) fail('ap_data.json must be an array.');
 
   data.forEach((entry, idx) => {
+    if (!isPlainObject(entry)) { err(`ap_data.json index ${idx} must be an object.`); return; }
     if (typeof entry.datasheet_url === 'string') {
       if (/\r|\n/.test(entry.datasheet_url)) {
-        fail(`Entry index ${idx} (${entry.vendor} ${entry.model}) has a datasheet_url containing a newline; URLs must be single-line strings.`);
+        err(`Entry index ${idx} (${entry.vendor} ${entry.model}) has a datasheet_url containing a newline; URLs must be single-line strings.`);
       }
     }
     checkFormFactor(entry, idx);
@@ -368,13 +372,6 @@ try {
     }
   });
 
-  warnings.forEach(w => console.warn(`Warning: ${w}`));
-  if (errors.length) {
-    errors.forEach(e => console.error(e));
-    console.error(`${errors.length} error(s).`);
-    process.exit(1);
-  }
-
   const slugToIndexes = new Map();
   data.forEach((e, idx) => {
     const slug = `${normalizeForSlug(e.vendor)}|${normalizeForSlug(e.model)}`;
@@ -383,16 +380,20 @@ try {
     slugToIndexes.set(slug, arr);
   });
   const dups = Array.from(slugToIndexes.entries()).filter(([, idxs]) => idxs.length > 1);
-  if (dups.length) {
-    console.error('Duplicate vendor+model slugs detected:');
-    dups.forEach(([slug, idxs]) => console.error(`  ${slug} at indexes ${idxs.join(', ')}`));
-    process.exit(2);
+  dups.forEach(([slug, idxs]) => err(`Duplicate vendor+model slug ${slug} at indexes ${idxs.join(', ')}.`));
+
+
+  warnings.forEach(w => console.warn(`Warning: ${w}`));
+  if (errors.length) {
+    errors.forEach(e => console.error(e));
+    console.error(`${errors.length} error(s).`);
+    process.exit(1);
   }
 
   console.log(`ap_data.json validation passed (${data.length} APs, ${errata.length} known vendor errata, ${warnings.length} warning(s)).`);
   process.exit(0);
-} catch (err) {
-  fail(`Validation failed: ${err.message}`);
+} catch (e) {
+  fail(`Validation failed: ${e.message}`);
 }
 
 

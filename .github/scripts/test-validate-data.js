@@ -68,6 +68,24 @@ cases.forEach(([name, mutate, expect]) => {
     console.error(`FAIL: ${name}: expected exit != 0 and ${expect}\n${out.split('\n').slice(-6).join('\n')}`);
   }
 });
+// One run reports every problem: two broken fields in one entry, plus a third in another entry.
+{
+  const res = run(d => {
+    const e = plain(d);
+    e.form_factor = 'Ceiling';
+    e.antenna_type = ['Omni'];
+    e.antenna_gain_dbi = { '2.4': 'high' };
+    const other = d.find(x => x !== e && Array.isArray(x.antenna_modes));
+    other.antenna_modes[0].extra = true;
+  });
+  const expected = [/form_factor must be Indoor, Outdoor, or Wallplate/, /antenna_type contains "Omni"/, /antenna_gain_dbi\.2\.4 must be a number/, /antenna_modes\[0\] has unexpected field "extra"/];
+  const missing = expected.filter(re => !re.test(res.out));
+  if (res.code === 0 || missing.length) {
+    failed += 1;
+    console.error(`FAIL: one run should report every broken field; missing ${missing.join(', ')}\n${res.out.split('\n').slice(-8).join('\n')}`);
+  }
+}
+
 // Real dates pass without a warning, alone and before a qualifier (2024 is a leap year).
 ['December 31, 2026 or till stocks last', 'February 29, 2024', 'February 29, 2024 or till stocks last', '2024-02-29', '2024-02-29 (EMEA)']
   .forEach(value => {
@@ -83,4 +101,4 @@ if (!/Warning: .*does not name a generation/.test(warnCase.out) || warnCase.code
   console.error('FAIL: "Generation not stated" should be a warning, not an error.');
 }
 if (failed) process.exit(1);
-console.log(`OK: validate-data.js rejects all ${cases.length} broken cases, accepts real dates (with or without a vendor qualifier), and warns on an unstated Wi-Fi generation`);
+console.log(`OK: validate-data.js rejects all ${cases.length} broken cases, reports several problems in one run, accepts real dates (with or without a vendor qualifier), and warns on an unstated Wi-Fi generation`);
