@@ -1,8 +1,13 @@
 # AP Data Template Guide
 
-Use this template when submitting new AP entries. The canonical JSON template is `ap_template.json`. Copy it and replace the sample values. Every factual value must come from vendor documentation.
+Use this template when submitting new AP entries. Every factual value must come from vendor documentation.
 
-## Template JSON
+There are two template files:
+
+- `ap_template.json` is the core entry: the required fields plus `image_url`. Copy it and replace the sample values.
+- `templates/ap_optional_fields_template.json` is a labeled example of every optional field. Add an optional field only when it applies to the AP and a vendor document states it. Do not copy the whole file into an entry.
+
+## Core template (`ap_template.json`)
 
 ```json
 {
@@ -15,19 +20,36 @@ Use this template when submitting new AP entries. The canonical JSON template is
   "behavior_min_power": "On 802.3at (Class 4), USB and the second Ethernet port are disabled, the 5 GHz and 6 GHz radios are limited to 2x2, and maximum transmit power is reduced by 3 dB on all radios. On 802.3af (Class 3), the AP boots for staging only with all radios disabled.",
   "ethernet_ports_speed": "1× 100M/1/2.5/5 GbE (RJ45, PoE in) + 1× 1 GbE (RJ45, PoE out)",
   "antenna_type": ["Internal"],
+  "form_factor": "Indoor",
+  "radios_iot_features": ["BLE"],
+  "datasheet_url": "https://vendor.example.com/datasheet.pdf",
+  "image_url": "images/vendor/vendor-model.png",
+  "dimensions": "200 x 200 x 45 mm (7.9 x 7.9 x 1.8 in)",
+  "weight": "1.0 kg (2.2 lb)",
+  "antenna_connectors": "None (internal antennas)",
+  "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating",
+  "msrp": "unknown"
+}
+```
+
+## Optional fields example (`templates/ap_optional_fields_template.json`)
+
+```json
+{
+  "hardened": true,
   "antenna_gain_dbi": {
     "2.4": 4.5,
     "5": 5.0,
     "6": 5.5
   },
   "beamwidth": {
-    "2.4": "70° x 70° (optional)",
-    "5": "70° x 70° (optional)",
-    "6": "60° x 60° (optional)"
+    "2.4": "70° x 70°",
+    "5": "70° x 70°",
+    "6": "60° x 60°"
   },
   "antenna_modes": [
     {
-      "mode": "Dual 5 GHz (optional)",
+      "mode": "Dual 5 GHz",
       "antenna_gain_dbi": {
         "2.4": 4.5,
         "5-lower": 5.0,
@@ -38,30 +60,22 @@ Use this template when submitting new AP entries. The canonical JSON template is
       }
     }
   ],
-  "form_factor": "Indoor",
-  "radios_iot_features": [
-    "BLE",
-    "802.15.4 IoT radio",
-    "GPS/GNSS",
-    "Scanning radio"
-  ],
-  "datasheet_url": "https://example.com/datasheet.pdf",
-  "image_url": "images/vendor/vendor-model.png",
-  "dimensions": "200 x 200 x 45 mm (7.9 x 7.9 x 1.8 in)",
-  "weight": "1.0 kg (2.2 lb)",
-  "antenna_connectors": "None (internal antennas)",
-  "operating_temp_range": "0°C to 50°C operating",
-  "operating_humidity": "5% to 95% RH non-condensing (optional)",
-  "ingress_protection": "IP67 (optional)",
-  "hazloc_certification": "Class I, Division 2, Groups A, B, C, D (optional)",
+  "operating_humidity": "5% to 95% RH non-condensing",
+  "ingress_protection": "IP67",
+  "hazloc_certification": "Class I, Division 2, Groups A, B, C, D",
   "environmental_certifications": ["EN 50155", "IEC 61373"],
   "environmental_certifications_source": "https://vendor.example.com/datasheet.pdf",
-  "msrp": "unknown",
-  "end_of_sale_announcement_date": "February 7, 2025 (optional)",
-  "end_of_sale_date": "August 7, 2025 (optional)",
-  "end_of_support_date": "August 7, 2030 (optional)",
-  "end_of_sale_url": "https://vendor.com/eol-notice (optional)",
-  "manufacturer_suggested_replacement": "AP-655, AP-675 (optional)",
+  "supplemental_sources": [
+    {
+      "field": "spatial_streams",
+      "url": "https://vendor.example.com/ordering-guide.pdf"
+    }
+  ],
+  "end_of_sale_announcement_date": "February 7, 2025",
+  "end_of_sale_date": "August 7, 2025",
+  "end_of_support_date": "2030-08-07",
+  "end_of_sale_url": "https://vendor.example.com/eol-notice",
+  "manufacturer_suggested_replacement": "AP-655, AP-675",
   "in_box": [
     {
       "item": "Mounting bracket",
@@ -69,14 +83,23 @@ Use this template when submitting new AP entries. The canonical JSON template is
       "qty": 1
     }
   ],
-  "in_box_source": "https://vendor.com/quick-start-guide",
-  "in_box_condition": "Ready to Go option (optional)"
+  "in_box_source": "https://vendor.example.com/quick-start-guide.pdf",
+  "in_box_condition": "Ready to Go option"
 }
 ```
 
+## Required fields
+
+`validate-data.js` fails an entry that lacks any of these or gives one the wrong type:
+
+- Non-empty strings: `vendor`, `model`, `wifi_gen_radios`, `spatial_streams`, `min_poe_class`, `recommended_poe`, `behavior_min_power`, `ethernet_ports_speed`, `form_factor`, `datasheet_url` (https), `dimensions`, `weight`, `antenna_connectors`, `operating_temp_range`, `msrp`
+- Arrays: `antenna_type` (non-empty), `radios_iot_features` (may be `[]`)
+
+Every other field is optional. `image_url` is optional because some APs have no vendor image; give it whenever one exists.
+
 ## Field Descriptions
 
-### Required Fields
+### Identity
 
 - **vendor**: Manufacturer name (e.g., "Cisco", "Aruba", "Juniper")
 - **model**: Model number/name (e.g., "AP-615", "9178I", "AP45")
@@ -93,7 +116,6 @@ Use this template when submitting new AP entries. The canonical JSON template is
   - `"Wi-Fi 7 (2.4/5 or 2.4/6)"`, `"Wi-Fi 7 (2.4/5 or 5/6)"`: two radios where one switches bands; list the band pairs the vendor documents, joined by "or"
   - `"Wi-Fi 6 (2.4/5 or 5/5)"`, `"Wi-Fi 6 (2.4/5 or 2.4/5/5)"`, `"Wi-Fi 6E (5/5 or 5/6)"`, `"Wi-Fi 7 (2.4/5 or 5/5 or 5/6)"`, `"Wi-Fi 6E (2.4/5 or 2.4/6 or 5/6)"`: the same rule with three documented band sets
   - `"Wi-Fi 7 (5/5/5/6 or 5/5/6/6)"`, `"Wi-Fi 7 (5/5)"`, `"Wi-Fi 6E (2.4/5/5/6)"`: one entry per radio when the AP has more than one radio in a band
-  - `"Generation not stated (2.4/5/6)"`: the vendor document lists the bands but not the Wi-Fi generation or IEEE standard. The Finder then matches no generation box.
   - Do not combine generations (no `"Wi-Fi 6/7"`). Older standards use the IEEE name, e.g. `"802.11g"`.
   - The Finder reads the generation and whether a 6 GHz radio is present from this field. A new format makes `test-wifi-filter.js` fail until a test case is added for it.
 
@@ -215,6 +237,12 @@ Use this template when submitting new AP entries. The canonical JSON template is
 
 - **datasheet_url**: Link to the official datasheet or product page
 
+- **supplemental_sources**: Optional array. Values may come from any vendor-hosted English document; when a value is not from datasheet_url, list the field and its source in supplemental_sources.
+  - Shape: `[{ "field": "spatial_streams", "url": "https://vendor.example.com/datasheet.pdf" }]`, one object per field and document, following the `*_source` pattern (`in_box_source`, `environmental_certifications_source`).
+  - `field` is the top-level field name the value fills. `url` is the https URL of the vendor document, with no tracking parameters. List a field also when a second vendor document confirms a value the datasheet_url document leaves unclear (for example `antenna_type`).
+  - If two vendor documents disagree, keep the datasheet_url value.
+  - No third-party, reseller, or staging hosts.
+
 - **image_url**: Path to the product image
   - Format: `"images/vendor/vendor-model.png"`
   - Use a lowercase vendor name and model
@@ -226,6 +254,7 @@ Use this template when submitting new AP entries. The canonical JSON template is
 
 ### End of Sale Information (Optional)
 
+- Each date is written `"August 7, 2025"` or `"2025-08-07"`. When the vendor attaches a qualifier to the date, keep it verbatim after the date and a space, for example `"December 31, 2026 or till stocks last"`. The qualifier starts with a word or a parenthesis, not another number or date. The date must exist on the calendar: `"February 29, 2024"` passes, `"February 29, 2026"` and `"April 31, 2026"` fail.
 - **end_of_sale_announcement_date**: Date the end of sale was announced
   - Format: `"February 7, 2025"` or `"2025-02-07"`
 - **end_of_sale_date**: Date the product reached end of sale
@@ -300,9 +329,25 @@ Color, finish, and price.
 
 See `templates/mount_template.json`. The example values there are illustrative only.
 
+## Validation
+
+`validate-data.js` and `validate-site.js` run on every pull request. Besides field shapes, they enforce:
+
+- **Required fields** (listed above), with the right types. Fields the guide does not document are rejected.
+- **min_poe_class** is exactly one of `"802.3af (Class 0)"` to `"802.3af (Class 3)"`, `"802.3at (Class 4)"`, `"802.3bt (Class 5)"` to `"802.3bt (Class 8)"`, or `"802.3af/at/bt (class not stated)"` (one standard). `"N/A"` is allowed only for an AP with no PoE input, and its `behavior_min_power` then opens `"Not applicable:"`. Anything else fails, including two standards in one value or extra words such as `PoE+`, which belong in `behavior_min_power`.
+- **Lifecycle dates** are written `"August 7, 2025"` or `"2025-08-07"`, optionally followed by the vendor's own qualifier (see End of Sale Information). Anything else fails.
+- **URLs** in any field, including `mounts.json` sources, use https, are on a vendor-owned domain (the list is in `.github/scripts/lib/url-rules.js`), are not on a staging host (`sandboxenv.`, `staging.`, and similar), and carry no tracking parameters (`utm_*`, `trk`, `gclid`, and similar).
+- **in_box_source** is present whenever `in_box` is, including `[]`.
+- **supplemental_sources** has the `{ "field", "url" }` shape, names fields the entry has, and does not repeat `datasheet_url`.
+- **Temperatures**: in `operating_temp_range`, each Celsius value and its Fahrenheit equivalent agree within 2 degrees. When the vendor document itself prints a wrong conversion, keep the vendor's text verbatim and add a record to `data/known-vendor-errata.json` (AP slug, field, `type`, the exact text, the vendor URL, and whether it has been confirmed against that URL). `type` is `"temperature"` (field `operating_temp_range`) or `"dimensions"` (field `dimensions`). The temperature check reads only `"temperature"` records; every record of either type must still appear verbatim in its entry, or the build fails. A listed record is accepted; any new, unlisted mismatch fails. If the mismatch is our transcription error, fix the data instead.
+- **Mounts**: `sources` is required, every slug in `compatible_aps` appears in at least one source's `aps`, `mount_type` values come from the list above, and `part_numbers` may be `[]`.
+- **Warnings** do not fail the build: a `wifi_gen_radios` that does not name a generation, and an errata record not yet confirmed against its vendor URL.
+- `test-validate-data.js` breaks a copy of the data once per rule to check that each rule still fires.
+
 ## Notes
 
-- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.
-- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `antenna_modes`, `in_box`, `in_box_source`, and `in_box_condition` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
+- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`, `environmental_certifications`, `supplemental_sources`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.
+- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `supplemental_sources`, `antenna_modes`, `in_box`, `in_box_source`, and `in_box_condition` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
 - Use `"unknown"` for a missing `msrp`. The site does not display that field.
 - Do not infer a number, temperature, certification class, or antenna type that the vendor documentation does not state.
+- Every factual value comes from a vendor-hosted English document. The datasheet_url document is the default source; anything else is listed in `supplemental_sources`.

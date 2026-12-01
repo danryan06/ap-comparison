@@ -3167,6 +3167,192 @@
       }
     },
     {
+      "ap_id": "cisco:9120axp",
+      "hardware_profile_id": "cisco:9120axp",
+      "vendor": "Cisco",
+      "model": "9120AXP",
+      "display_name": "Cisco 9120AXP",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "rp-tnc",
+          "label": "Conventional RP-TNC ports",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-rptnc",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "rp-tnc",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-9120axp-datasheet"
+              ]
+            }
+          ]
+        },
+        {
+          "configuration_id": "dart",
+          "label": "Smart antenna connector (DART interface)",
+          "is_default": false,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "dart",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "proprietary_multiport",
+              "connector": {
+                "family": "dart",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [
+                "self_identifying"
+              ],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-9120axp-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-9120axp-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
+          "title": "Cisco 9120AXP datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Cisco",
+        "model": "9120AXP",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
+        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html"
+      },
+      "notes": "Datasheet names RP-TNC ports (Self-Identifiable Antenna support on one RP-TNC port) and a smart antenna connector with DART interface, but not the RP-TNC port count. connector_count and rf_path_count 1 are schema placeholders; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.dart.external_interfaces.dart.path_groups",
+          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.gender",
+          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.path_groups"
+        ]
+      }
+    },
+    {
+      "ap_id": "cisco:9124axe",
+      "hardware_profile_id": "cisco:9124axe",
+      "vendor": "Cisco",
+      "model": "9124AXE",
+      "display_name": "Cisco 9124AXE",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-unknown",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "vendor-proprietary",
+                "variant": "unpublished",
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 1,
+              "rf_path_count": 1,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "cisco-9124axe-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "cisco-9124axe-datasheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
+          "title": "Cisco 9124AXE datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Cisco",
+        "model": "9124AXE",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
+        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html"
+      },
+      "notes": "Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
+          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
+        ]
+      }
+    },
+    {
       "ap_id": "cisco:9130axe",
       "hardware_profile_id": "cisco:9130axe",
       "vendor": "Cisco",
@@ -3239,192 +3425,6 @@
         "status": "incomplete",
         "missing": [
           "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
-      }
-    },
-    {
-      "ap_id": "cisco:c9120axp",
-      "hardware_profile_id": "cisco:c9120axp",
-      "vendor": "Cisco",
-      "model": "C9120AXP",
-      "display_name": "Cisco C9120AXP",
-      "status": "active",
-      "supported_bands": [
-        "2.4",
-        "5",
-        "6"
-      ],
-      "antenna_architecture": "external_only",
-      "antenna_configurations": [
-        {
-          "configuration_id": "rp-tnc",
-          "label": "Conventional RP-TNC ports",
-          "is_default": true,
-          "active_bands": [
-            "2.4",
-            "5"
-          ],
-          "integrated_antenna_groups": [],
-          "external_interfaces": [
-            {
-              "interface_id": "wifi-rptnc",
-              "purpose": "client_radio",
-              "requirement": "required",
-              "attachment": "bulkhead",
-              "connector": {
-                "family": "rp-tnc",
-                "variant": null,
-                "gender": null,
-                "orientation": null
-              },
-              "connector_count": 1,
-              "rf_path_count": 1,
-              "path_groups": [],
-              "included_accessory_ids": [],
-              "capabilities": [],
-              "restrictions": [],
-              "source_ids": [
-                "cisco-c9120axp-datasheet"
-              ]
-            }
-          ]
-        },
-        {
-          "configuration_id": "dart",
-          "label": "Smart antenna connector (DART interface)",
-          "is_default": false,
-          "active_bands": [
-            "2.4",
-            "5"
-          ],
-          "integrated_antenna_groups": [],
-          "external_interfaces": [
-            {
-              "interface_id": "dart",
-              "purpose": "client_radio",
-              "requirement": "required",
-              "attachment": "proprietary_multiport",
-              "connector": {
-                "family": "dart",
-                "variant": "unpublished",
-                "gender": null,
-                "orientation": null
-              },
-              "connector_count": 1,
-              "rf_path_count": 1,
-              "path_groups": [],
-              "included_accessory_ids": [],
-              "capabilities": [
-                "self_identifying"
-              ],
-              "restrictions": [],
-              "source_ids": [
-                "cisco-c9120axp-datasheet"
-              ]
-            }
-          ]
-        }
-      ],
-      "rf_sources": [
-        {
-          "source_id": "cisco-c9120axp-datasheet",
-          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
-          "title": "Cisco C9120AXP datasheet",
-          "document_revision": null,
-          "locator": null
-        }
-      ],
-      "catalog_refs": {
-        "vendor": "Cisco",
-        "model": "C9120AXP",
-        "antenna_type": [
-          "External"
-        ],
-        "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
-        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html"
-      },
-      "notes": "Datasheet names RP-TNC ports (Self-Identifiable Antenna support on one RP-TNC port) and a smart antenna connector with DART interface, but not the RP-TNC port count. connector_count and rf_path_count 1 are schema placeholders; consumers must return review_required.",
-      "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.dart.external_interfaces.dart.path_groups",
-          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.gender",
-          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.path_groups"
-        ]
-      }
-    },
-    {
-      "ap_id": "cisco:c9124axe",
-      "hardware_profile_id": "cisco:c9124axe",
-      "vendor": "Cisco",
-      "model": "C9124AXE",
-      "display_name": "Cisco C9124AXE",
-      "status": "active",
-      "supported_bands": [
-        "2.4",
-        "5",
-        "6"
-      ],
-      "antenna_architecture": "external_only",
-      "antenna_configurations": [
-        {
-          "configuration_id": "default",
-          "label": "Default operation",
-          "is_default": true,
-          "active_bands": [
-            "2.4",
-            "5"
-          ],
-          "integrated_antenna_groups": [],
-          "external_interfaces": [
-            {
-              "interface_id": "wifi-unknown",
-              "purpose": "client_radio",
-              "requirement": "required",
-              "attachment": "bulkhead",
-              "connector": {
-                "family": "vendor-proprietary",
-                "variant": "unpublished",
-                "gender": null,
-                "orientation": null
-              },
-              "connector_count": 1,
-              "rf_path_count": 1,
-              "path_groups": [],
-              "included_accessory_ids": [],
-              "capabilities": [],
-              "restrictions": [],
-              "source_ids": [
-                "cisco-c9124axe-datasheet"
-              ]
-            }
-          ]
-        }
-      ],
-      "rf_sources": [
-        {
-          "source_id": "cisco-c9124axe-datasheet",
-          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
-          "title": "Cisco C9124AXE datasheet",
-          "document_revision": null,
-          "locator": null
-        }
-      ],
-      "catalog_refs": {
-        "vendor": "Cisco",
-        "model": "C9124AXE",
-        "antenna_type": [
-          "External"
-        ],
-        "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
-        "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html"
-      },
-      "notes": "Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.",
-      "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-unknown.connector.family",
-          "antenna_configurations.default.external_interfaces.wifi-unknown.path_groups"
         ]
       }
     },
@@ -5931,7 +5931,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6005,7 +6006,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6275,7 +6277,8 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5"
+        "5",
+        "6"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [

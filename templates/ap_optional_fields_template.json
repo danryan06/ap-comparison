@@ -1,0 +1,51 @@
+{
+  "hardened": true,
+  "antenna_gain_dbi": {
+    "2.4": 4.5,
+    "5": 5.0,
+    "6": 5.5
+  },
+  "beamwidth": {
+    "2.4": "70° x 70°",
+    "5": "70° x 70°",
+    "6": "60° x 60°"
+  },
+  "antenna_modes": [
+    {
+      "mode": "Dual 5 GHz",
+      "antenna_gain_dbi": {
+        "2.4": 4.5,
+        "5-lower": 5.0,
+        "5-upper": 5.2
+      },
+      "beamwidth": {
+        "5-upper": "70° x 70°"
+      }
+    }
+  ],
+  "operating_humidity": "5% to 95% RH non-condensing",
+  "ingress_protection": "IP67",
+  "hazloc_certification": "Class I, Division 2, Groups A, B, C, D",
+  "environmental_certifications": ["EN 50155", "IEC 61373"],
+  "environmental_certifications_source": "https://vendor.example.com/datasheet.pdf",
+  "supplemental_sources": [
+    {
+      "field": "spatial_streams",
+      "url": "https://vendor.example.com/ordering-guide.pdf"
+    }
+  ],
+  "end_of_sale_announcement_date": "February 7, 2025",
+  "end_of_sale_date": "August 7, 2025",
+  "end_of_support_date": "2030-08-07",
+  "end_of_sale_url": "https://vendor.example.com/eol-notice",
+  "manufacturer_suggested_replacement": "AP-655, AP-675",
+  "in_box": [
+    {
+      "item": "Mounting bracket",
+      "part_number": "AIR-AP-BRACKET-1",
+      "qty": 1
+    }
+  ],
+  "in_box_source": "https://vendor.example.com/quick-start-guide.pdf",
+  "in_box_condition": "Ready to Go option"
+}

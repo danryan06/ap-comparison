@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=14" />
+  <link rel="stylesheet" href="style.css?v=16" />
 </head>
 <body>
   <header class="site-header" data-page="finder"></header>
@@ -525,6 +525,7 @@
         if (key === 'beamwidth') return formatBandObject(value, 'beam');
         if (key === 'antenna_modes') return formatModeRows(value).map(row => `${row.label}: ${row.value}`).join('; ');
         if (value == null) return '';
+        if (key === 'supplemental_sources' && Array.isArray(value)) return value.map(src => `${src.field}: ${src.url}`).join('; ');
         if (Array.isArray(value)) return value.join('; ');
         if (typeof value === 'object') return JSON.stringify(value);
         return String(value);
