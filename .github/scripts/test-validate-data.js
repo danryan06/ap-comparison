@@ -63,6 +63,10 @@ const cases = [
   ['certifications without source', d => { const e = plain(d); e.environmental_certifications = ['EN 50155']; delete e.environmental_certifications_source; }, /environmental_certifications_source must be/],
   ['new temperature mismatch', d => { plain(d).operating_temp_range = '0°C to 50°C (32°F to 100°F) operating'; }, /50°C is 122°F, not 100°F/],
   ['stale errata record', (d, x) => { x.errata[0].vendor_text = 'text that is not there'; }, /no longer contains/],
+  ['stale dimensions errata record', (d, x) => { x.errata.find(r => r.type === 'dimensions').vendor_text = 'not there'; }, /no longer contains/],
+  ['errata record without type', (d, x) => { delete x.errata[0].type; }, /\.type is required/],
+  ['errata record with unknown type', (d, x) => { x.errata[0].type = 'weight'; }, /must be one of: temperature, dimensions/],
+  ['temperature mismatch listed only as dimensions', (d, x) => { x.errata.find(r => r.type === 'temperature').type = 'dimensions'; }, /type "dimensions", which applies to dimensions/],
 ];
 
 let failed = 0;

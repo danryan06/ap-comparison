@@ -342,7 +342,8 @@ try {
     checkUrls(entryName(entry, idx), entry);
   });
 
-  // Temperature pairs against the known-errata list.
+  // Known vendor errata: every record must match its entry; the temperature check reads only type "temperature".
+  const ERRATA_TYPES = { temperature: 'operating_temp_range', dimensions: 'dimensions' };
   const errataFile = path.join(process.cwd(), 'data', 'known-vendor-errata.json');
   const errata = JSON.parse(fs.readFileSync(errataFile, 'utf8')).errata;
   if (!Array.isArray(errata)) fail('data/known-vendor-errata.json must have an "errata" array.');
@@ -350,9 +351,14 @@ try {
   const used = new Set();
   errata.forEach((rec, i) => {
     const label = `data/known-vendor-errata.json errata[${i}]`;
-    ['ap', 'field', 'vendor_text', 'url', 'note'].forEach(k => {
+    ['ap', 'field', 'type', 'vendor_text', 'url', 'note'].forEach(k => {
       if (typeof rec[k] !== 'string' || !rec[k].trim()) err(`${label}.${k} is required.`);
     });
+    if (typeof rec.type === 'string' && !ERRATA_TYPES[rec.type]) {
+      err(`${label}.type "${rec.type}" must be one of: ${Object.keys(ERRATA_TYPES).join(', ')}.`);
+    } else if (ERRATA_TYPES[rec.type] && ERRATA_TYPES[rec.type] !== rec.field) {
+      err(`${label} has type "${rec.type}", which applies to ${ERRATA_TYPES[rec.type]}, not ${rec.field}.`);
+    }
     if (typeof rec.confirmed !== 'boolean') err(`${label}.confirmed must be true or false.`);
     const entry = bySlug.get(rec.ap);
     if (!entry) { err(`${label} names unknown AP ${rec.ap}.`); return; }
@@ -365,13 +371,13 @@ try {
   data.forEach((entry, idx) => {
     const slug = apSlug(entry);
     tempMismatches(entry.operating_temp_range).forEach(({ clause, detail }) => {
-      const rec = errata.find(r => r.ap === slug && r.field === 'operating_temp_range' && clause.includes(r.vendor_text));
+      const rec = errata.find(r => r.type === 'temperature' && r.ap === slug && r.field === 'operating_temp_range' && clause.includes(r.vendor_text));
       if (rec) { used.add(rec); return; }
       err(`${entryName(entry, idx)} operating_temp_range "${clause}": ${detail}. If the vendor document prints it this way, add it to data/known-vendor-errata.json; otherwise fix the transcription.`);
     });
   });
   errata.forEach((rec, i) => {
-    if (rec.field === 'operating_temp_range' && !used.has(rec)) {
+    if (rec.type === 'temperature' && !used.has(rec)) {
       err(`data/known-vendor-errata.json errata[${i}] (${rec.ap}) no longer matches a Celsius/Fahrenheit mismatch. Remove it.`);
     }
   });
