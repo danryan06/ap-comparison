@@ -254,7 +254,7 @@ Every other field is optional. `image_url` is optional because some APs have no 
 
 ### End of Sale Information (Optional)
 
-- Each date is written `"August 7, 2025"` or `"2025-08-07"`. When the vendor attaches a qualifier to the date, keep it verbatim after the date and a space, for example `"December 31, 2026 or till stocks last"`. The qualifier starts with a word or a parenthesis, not another number or date.
+- Each date is written `"August 7, 2025"` or `"2025-08-07"`. When the vendor attaches a qualifier to the date, keep it verbatim after the date and a space, for example `"December 31, 2026 or till stocks last"`. The qualifier starts with a word or a parenthesis, not another number or date. The date must exist on the calendar: `"February 29, 2024"` passes, `"February 29, 2026"` and `"April 31, 2026"` fail.
 - **end_of_sale_announcement_date**: Date the end of sale was announced
   - Format: `"February 7, 2025"` or `"2025-02-07"`
 - **end_of_sale_date**: Date the product reached end of sale

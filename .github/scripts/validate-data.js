@@ -205,16 +205,26 @@ function checkWifiGeneration(entry, idx) {
 
 // Lifecycle dates: "August 7, 2025" or "2025-08-07", optionally followed by the vendor's own
 // qualifier after a space, e.g. "December 31, 2026 or till stocks last". The qualifier starts with
-// a letter or "(" so a second number or date cannot slip through.
-const MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December';
-const DATE_CORE = `((${MONTHS}) ([1-9]|[12]\\d|3[01]), \\d{4}|\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))`;
-const DATE_FORMAT = new RegExp(`^${DATE_CORE}( [A-Za-z(].*\\S)?$`);
+// a letter or "(" so a second number or date cannot slip through. The date must exist on the
+// calendar (leap years included).
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const DATE_PATTERN = new RegExp(`^(?:(${MONTHS.join('|')}) (\\d{1,2}), (\\d{4})|(\\d{4})-(\\d{2})-(\\d{2}))( [A-Za-z(].*\\S)?$`);
+function isCalendarDate(year, month, day) {
+  if (month < 1 || month > 12 || day < 1) return false;
+  return day <= new Date(Date.UTC(year, month, 0)).getUTCDate();
+}
+function isLifecycleDate(value) {
+  const m = DATE_PATTERN.exec(String(value));
+  if (!m) return false;
+  if (m[1]) return isCalendarDate(Number(m[3]), MONTHS.indexOf(m[1]) + 1, Number(m[2])) && !/^0/.test(m[2]);
+  return isCalendarDate(Number(m[4]), Number(m[5]), Number(m[6]));
+}
 function checkLifecycleDates(entry, idx) {
   ['end_of_sale_announcement_date', 'end_of_sale_date', 'end_of_support_date'].forEach(field => {
     if (entry[field] == null) return;
     const value = String(entry[field]);
-    if (!DATE_FORMAT.test(value)) {
-      err(`${entryName(entry, idx)} ${field} "${value}" must be written like "August 7, 2025" or "2025-08-07", optionally followed by the vendor's qualifier (e.g. "December 31, 2026 or till stocks last").`);
+    if (!isLifecycleDate(value)) {
+      err(`${entryName(entry, idx)} ${field} "${value}" must be a real date written like "August 7, 2025" or "2025-08-07", optionally followed by the vendor's qualifier (e.g. "December 31, 2026 or till stocks last").`);
     }
   });
 }
