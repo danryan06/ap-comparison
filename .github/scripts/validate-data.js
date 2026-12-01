@@ -146,6 +146,10 @@ function escapeRegex(value) {
   return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+// min_poe_class is one standard with a class that standard defines, or "class not stated".
+// N/A is handled separately (it needs a "Not applicable:" opener).
+const MIN_POE_CLASS = /^(802\.3af \(Class [0-3]\)|802\.3at \(Class 4\)|802\.3bt \(Class [5-8]\)|802\.3(af|at|bt) \(class not stated\))$/;
+
 // AP_TEMPLATE_GUIDE.md conventions that are checked mechanically.
 function checkConventions(entry, idx) {
   const name = entryName(entry, idx);
@@ -158,8 +162,8 @@ function checkConventions(entry, idx) {
   const opener = new RegExp(`^(On (a single )?${level}(?=[\\s,.;:]|$)|${level}( PoE\\+{1,2})? is required\\b)`);
   if (minPoe === 'N/A') {
     if (!behavior.startsWith('Not applicable:')) err(`${name} min_poe_class is N/A, so behavior_min_power must start with "Not applicable:".`);
-  } else if (!/802\.3(af|at|bt)\b/.test(minPoe)) {
-    err(`${name} min_poe_class "${minPoe}" must name 802.3af, 802.3at or 802.3bt so the Finder can read it (or be "N/A" for an AP with no PoE input).`);
+  } else if (!MIN_POE_CLASS.test(minPoe)) {
+    err(`${name} min_poe_class "${minPoe}" must be exactly one of: "802.3af (Class 0-3)", "802.3at (Class 4)", "802.3bt (Class 5-8)", "802.3af/at/bt (class not stated)", or "N/A" for an AP with no PoE input.`);
   } else if (!opener.test(behavior)) {
     err(`${name} behavior_min_power must open with "On ${minPoe}" (see AP_TEMPLATE_GUIDE.md).`);
   }

@@ -334,7 +334,7 @@ See `templates/mount_template.json`. The example values there are illustrative o
 `validate-data.js` and `validate-site.js` run on every pull request. Besides field shapes, they enforce:
 
 - **Required fields** (listed above), with the right types. Fields the guide does not document are rejected.
-- **min_poe_class** names 802.3af, 802.3at, or 802.3bt so the Finder can read it. `"N/A"` is allowed only for an AP with no PoE input, and its `behavior_min_power` then opens `"Not applicable:"`.
+- **min_poe_class** is exactly one of `"802.3af (Class 0)"` to `"802.3af (Class 3)"`, `"802.3at (Class 4)"`, `"802.3bt (Class 5)"` to `"802.3bt (Class 8)"`, or `"802.3af/at/bt (class not stated)"` (one standard). `"N/A"` is allowed only for an AP with no PoE input, and its `behavior_min_power` then opens `"Not applicable:"`. Anything else fails, including two standards in one value or extra words such as `PoE+`, which belong in `behavior_min_power`.
 - **Lifecycle dates** are written `"August 7, 2025"` or `"2025-08-07"`, optionally followed by the vendor's own qualifier (see End of Sale Information). Anything else fails.
 - **URLs** in any field, including `mounts.json` sources, use https, are on a vendor-owned domain (the list is in `.github/scripts/lib/url-rules.js`), are not on a staging host (`sandboxenv.`, `staging.`, and similar), and carry no tracking parameters (`utm_*`, `trk`, `gclid`, and similar).
 - **in_box_source** is present whenever `in_box` is, including `[]`.
