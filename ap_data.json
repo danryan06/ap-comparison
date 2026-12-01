@@ -24,17 +24,22 @@
     "msrp": "unknown",
     "in_box": [
       {
-        "item": "Mounting Bracket",
+        "item": "Quick Installation Guide",
         "part_number": null,
         "qty": 1
       },
       {
-        "item": "M5 x 4.5 mm, Pan-head Screws",
+        "item": "mounting bracket",
+        "part_number": null,
+        "qty": 1
+      },
+      {
+        "item": "M5 x4.5 mm pan-head screws for the mounting bracket",
         "part_number": null,
         "qty": 2
       }
     ],
-    "in_box_source": "https://sandboxenv.alliedtelesis.com/wp-content/uploads/2026/05/ati-tq6403-gen2-ig.pdf"
+    "in_box_source": "https://www.alliedtelesis.com/sites/default/files/file/2024-07/ati-tq-m-6403-gen2-qig.pdf"
   },
   {
     "vendor": "Allied Telesis",
