@@ -254,6 +254,7 @@ Every other field is optional. `image_url` is optional because some APs have no 
 
 ### End of Sale Information (Optional)
 
+- Each date is written `"August 7, 2025"` or `"2025-08-07"`. When the vendor attaches a qualifier to the date, keep it verbatim after the date and a space, for example `"December 31, 2026 or till stocks last"`. The qualifier starts with a word or a parenthesis, not another number or date.
 - **end_of_sale_announcement_date**: Date the end of sale was announced
   - Format: `"February 7, 2025"` or `"2025-02-07"`
 - **end_of_sale_date**: Date the product reached end of sale
@@ -334,7 +335,7 @@ See `templates/mount_template.json`. The example values there are illustrative o
 
 - **Required fields** (listed above), with the right types. Fields the guide does not document are rejected.
 - **min_poe_class** names 802.3af, 802.3at, or 802.3bt so the Finder can read it. `"N/A"` is allowed only for an AP with no PoE input, and its `behavior_min_power` then opens `"Not applicable:"`.
-- **Lifecycle dates** are written `"August 7, 2025"` or `"2025-08-07"`. A valid date followed by the vendor's own qualifier (for example `"December 31, 2026 or till stocks last"`) is a warning for now.
+- **Lifecycle dates** are written `"August 7, 2025"` or `"2025-08-07"`, optionally followed by the vendor's own qualifier (see End of Sale Information). Anything else fails.
 - **URLs** in any field, including `mounts.json` sources, use https, are on a vendor-owned domain (the list is in `.github/scripts/lib/url-rules.js`), are not on a staging host (`sandboxenv.`, `staging.`, and similar), and carry no tracking parameters (`utm_*`, `trk`, `gclid`, and similar).
 - **in_box_source** is present whenever `in_box` is, including `[]`.
 - **supplemental_sources** has the `{ "field", "url" }` shape, names fields the entry has, and does not repeat `datasheet_url`.

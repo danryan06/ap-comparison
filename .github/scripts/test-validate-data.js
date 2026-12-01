@@ -33,6 +33,8 @@ const cases = [
   ['unreadable PoE', d => { const e = plain(d); e.min_poe_class = 'PoE+'; e.behavior_min_power = 'On PoE+, full function.'; }, /must name 802\.3af/],
   ['N/A without opener', d => { find(d, 'Aruba', 'AP-503R').behavior_min_power = 'DC powered.'; }, /must start with "Not applicable:"/],
   ['bad date', d => { plain(d).end_of_sale_date = '08/07/2025'; }, /must be written like/],
+  ['date with a trailing number', d => { plain(d).end_of_sale_date = 'December 31, 2026 2027'; }, /must be written like/],
+  ['invalid day before a qualifier', d => { plain(d).end_of_sale_date = 'February 31x, 2026 or later'; }, /must be written like/],
   ['in_box without source', d => { const e = plain(d); e.in_box = []; }, /no in_box_source/],
   ['staging URL', d => { plain(d).end_of_sale_url = 'https://sandboxenv.cisco.com/eol.html'; }, /staging host/],
   ['tracking parameter', d => { const e = plain(d); e.datasheet_url += (e.datasheet_url.includes('?') ? '&' : '?') + 'utm_source=x'; }, /tracking parameters/],
@@ -53,10 +55,15 @@ cases.forEach(([name, mutate, expect]) => {
     console.error(`FAIL: ${name}: expected exit != 0 and ${expect}\n${out.split('\n').slice(-6).join('\n')}`);
   }
 });
+const qualified = run(d => { plain(d).end_of_sale_date = 'December 31, 2026 or till stocks last'; });
+if (qualified.code !== base.code || /end_of_sale_date/.test(qualified.out)) {
+  failed += 1;
+  console.error('FAIL: a valid date followed by a vendor qualifier should pass without a warning.');
+}
 const warnCase = run(d => { plain(d).wifi_gen_radios = 'Generation not stated (2.4/5)'; });
 if (!/Warning: .*does not name a generation/.test(warnCase.out) || warnCase.code !== base.code) {
   failed += 1;
   console.error('FAIL: "Generation not stated" should be a warning, not an error.');
 }
 if (failed) process.exit(1);
-console.log(`OK: validate-data.js rejects all ${cases.length} broken cases and warns on an unstated Wi-Fi generation`);
+console.log(`OK: validate-data.js rejects all ${cases.length} broken cases, accepts a date with a vendor qualifier, and warns on an unstated Wi-Fi generation`);

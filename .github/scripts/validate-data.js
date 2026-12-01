@@ -203,19 +203,19 @@ function checkWifiGeneration(entry, idx) {
   if (/not stated/i.test(value)) warn(`${entryName(entry, idx)} wifi_gen_radios "${value}" does not name a generation; fill it from a vendor document when one states it.`);
 }
 
-// Lifecycle dates: "August 7, 2025" or "2025-08-07".
+// Lifecycle dates: "August 7, 2025" or "2025-08-07", optionally followed by the vendor's own
+// qualifier after a space, e.g. "December 31, 2026 or till stocks last". The qualifier starts with
+// a letter or "(" so a second number or date cannot slip through.
 const MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December';
-const DATE_FORMAT = new RegExp(`^((${MONTHS}) ([1-9]|[12]\\d|3[01]), \\d{4}|\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))$`);
+const DATE_CORE = `((${MONTHS}) ([1-9]|[12]\\d|3[01]), \\d{4}|\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))`;
+const DATE_FORMAT = new RegExp(`^${DATE_CORE}( [A-Za-z(].*\\S)?$`);
 function checkLifecycleDates(entry, idx) {
   ['end_of_sale_announcement_date', 'end_of_sale_date', 'end_of_support_date'].forEach(field => {
     if (entry[field] == null) return;
     const value = String(entry[field]);
-    if (DATE_FORMAT.test(value)) return;
-    const leading = value.match(new RegExp(`^((${MONTHS}) \\d{1,2}, \\d{4}|\\d{4}-\\d{2}-\\d{2})\\b`));
-    const message = `${entryName(entry, idx)} ${field} "${value}" must be written like "August 7, 2025" or "2025-08-07".`;
-    // A valid date followed by the vendor's own qualifier is a warning for now (see the PR that added this check).
-    if (leading && DATE_FORMAT.test(leading[1])) warn(`${message} The qualifier after the date has no field of its own yet.`);
-    else err(message);
+    if (!DATE_FORMAT.test(value)) {
+      err(`${entryName(entry, idx)} ${field} "${value}" must be written like "August 7, 2025" or "2025-08-07", optionally followed by the vendor's qualifier (e.g. "December 31, 2026 or till stocks last").`);
+    }
   });
 }
 
