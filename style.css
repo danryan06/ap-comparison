@@ -3493,6 +3493,9 @@ td a.model-link,
   .card.sheet h1 { font-size: 32px; }
   .card.sheet .kv-grid { grid-template-columns: 1fr; }
   .card.sheet .kv-grid .val { border-top: 0; padding-top: 0; }
+  /* Label above value: round each EoS pair as one block. */
+  .card.sheet .kv-grid .eos-key { border-radius: 4px 4px 0 0; }
+  .card.sheet .kv-grid .eos-val { border-radius: 0 0 4px 4px; }
 }
 
 /* Compare: differences marked in the margin, not by tinting every cell */
