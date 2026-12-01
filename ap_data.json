@@ -13901,7 +13901,9 @@
     ],
     "environmental_certifications_source": "https://webresources.ruckuswireless.com/datasheets/r730/ds-ruckus-r730.html",
     "msrp": "unknown",
-    "end_of_sale_url": "https://support.ruckuswireless.com/documents/3914-ruckus-r730-end-of-sale-pre-announcement"
+    "end_of_sale_url": "https://support.ruckuswireless.com/documents/3631-end-of-sale-and-end-of-life-product-datelines",
+    "end_of_sale_date": "February 28, 2022",
+    "end_of_support_date": "February 28, 2027"
   },
   {
     "vendor": "Juniper",
@@ -14103,7 +14105,11 @@
         "qty": 1
       }
     ],
-    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw"
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "end_of_sale_announcement_date": "July 31, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://support.juniper.net/support/eol/product/juniper_ap_series/"
   },
   {
     "vendor": "Juniper",
@@ -14139,7 +14145,11 @@
         "qty": 1
       }
     ],
-    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw"
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150854enw",
+    "end_of_sale_announcement_date": "July 31, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://support.juniper.net/support/eol/product/juniper_ap_series/"
   },
   {
     "vendor": "Juniper",
@@ -14184,7 +14194,11 @@
         "qty": 1
       }
     ],
-    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw"
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "end_of_sale_announcement_date": "July 31, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://support.juniper.net/support/eol/product/juniper_ap_series/"
   },
   {
     "vendor": "Juniper",
@@ -14225,7 +14239,11 @@
         "qty": 1
       }
     ],
-    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw"
+    "in_box_source": "https://www.hpe.com/psnow/doc/a00150787enw",
+    "end_of_sale_announcement_date": "July 31, 2026",
+    "end_of_sale_date": "December 31, 2026",
+    "end_of_support_date": "December 31, 2031",
+    "end_of_sale_url": "https://support.juniper.net/support/eol/product/juniper_ap_series/"
   },
   {
     "vendor": "Extreme",
