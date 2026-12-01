@@ -1607,6 +1607,219 @@ function buildProfiles(aps) {
     }));
   }
 
+  // --- Additions (November 2026 batch) ---
+  // Helper for the profiles below: one external Wi-Fi interface, optional extra interfaces.
+  const simpleExternal = (vendor, model, bands, ifaces, notes) => {
+    const ap = findAp(aps, vendor, model);
+    profiles.push(baseProfile(ap, {
+      antenna_architecture: 'external_only',
+      antenna_configurations: [
+        config({
+          active_bands: bands,
+          external_interfaces: ifaces.map(spec => iface({ ...spec, source_ids: defaultSourceIds(ap) }))
+        })
+      ],
+      notes
+    }));
+  };
+  simpleExternal('Alcatel-Lucent', 'AP1542', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 8, rf_path_count: 8,
+      path_groups: [pathGroup('two-four-five', 4, ['2.4', '5']), pathGroup('five-six', 4, ['5', '6'])] }
+  ], 'Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz.');
+  simpleExternal('Alcatel-Lucent', 'AP1322', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('five', 2, ['5'])] }
+  ], 'Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz.');
+  simpleExternal('Alcatel-Lucent', 'AP1362', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 6, rf_path_count: 6,
+      path_groups: [pathGroup('five', 4, ['5']), pathGroup('two-four', 2, ['2.4'])] }
+  ], 'Datasheet: 6 N-type female connectors; ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz; integrated 6KA lightning protection.');
+  simpleExternal('Allied Telesis', 'TQ7403', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2, path_groups: [] }
+  ], 'Quick installation guide: two 2.4GHz/5GHz dual band external antennas ship in the box. Connector family and the total connector count are not stated (the optional TQ0301 patch uses four cables), so the count of 2 reflects the shipped antennas only; consumers must return review_required.');
+  simpleExternal('Arista', 'C-230E', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 6, rf_path_count: 6, path_groups: [] }
+  ], 'Datasheet: 6 RP-SMA external connectors (RPSMA female type). The per-connector band map is not published.');
+  simpleExternal('Arista', 'O-235E', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 6, rf_path_count: 6, path_groups: [] }
+  ], 'Datasheet: 6 N-Type external connectors. The per-connector band map is not published.');
+  simpleExternal('Cisco Meraki', 'MR86', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Datasheet lists compatible antennas (MA-ANT-20/25/27, AIR-ANT2513P4M-N=) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  simpleExternal('Extreme', 'AP305CX', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
+  ], 'Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors).');
+  simpleExternal('Extreme', 'AP310e', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4, path_groups: [] },
+    { interface_id: 'ble-rpsma', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'rp-sma',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Datasheet: (4) RP SMA connectors plus (1) RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.');
+  simpleExternal('Extreme', 'AP360e', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 5, rf_path_count: 5, path_groups: [] }
+  ], 'Datasheet: (5) N-type connectors. The split between Wi-Fi and BLE ports and the band map are not published.');
+  simpleExternal('Extreme', 'AP460e', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'ble-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Datasheet: 8 N-type connectors plus 1 N-type connector for BLE. The per-connector band map is not published.');
+  simpleExternal('Extreme', 'AP510e', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'ble-rpsma', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'rp-sma',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Datasheet: 8 RP SMA connectors plus 1 RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.');
+  simpleExternal('Extreme', 'AP510CX', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 8, rf_path_count: 8,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
+  ], 'Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors.');
+  simpleExternal('Fortinet', 'FAP-432FR', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 5, rf_path_count: 5,
+      path_groups: [pathGroup('dual-band', 5, ['2.4', '5'])] },
+    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). A1-A4 radiate Radio1/Radio2 at 2.4/5.0GHz; a scanning antenna and a BLE/Zigbee antenna are also labeled. The 5-port group includes the scanning port.');
+  simpleExternal('Fortinet', 'FAP-233G', ['2.4', '5'], [
+    { interface_id: 'wifi-sma', family: 'sma', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only the 2 detachable SMA ports are modeled.');
+  simpleExternal('Fortinet', 'FAP-432F', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 6, rf_path_count: 6, path_groups: [] }
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). The per-connector map, including which port carries BLE/ZigBee, is not published for this model.');
+  simpleExternal('Fortinet', 'FAP-433F', ['2.4', '5'], [
+    { interface_id: 'wifi-sma', family: 'sma', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'QuickStart guide lists external dipole antennas with SMA connectors but not the connector count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  simpleExternal('Fortinet', 'FAP-U433F', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 10, rf_path_count: 10,
+      path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
+  ], 'QuickStart guide: the box includes 6 2.4/5.0 GHz antennas and 4 5.0 GHz antennas (dipole, RP SMA plug). The connector count is taken from the shipped antennas.');
+  simpleExternal('Fortinet', 'FAP-U432F', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 11, rf_path_count: 11, path_groups: [] }
+  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. The box lists 2.4 GHz, 5 GHz, and dual band antennas without counts, so no band map is modeled.');
+  simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Tech specs list external omni antenna gains (2.4 and 5 GHz) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  simpleExternal('Ubiquiti', 'U7 Outdoor', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'Tech specs: (2) external omni antennas and (2) RP-SMA connectors for external antenna; external omni gain is listed for 2.4 and 5 GHz.');
+  simpleExternal('TP-Link Omada', 'EAP725-Outdoor', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Spec page lists external omnidirectional antenna gains but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  simpleExternal('TP-Link Omada', 'EAP668-Outdoor HD', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
+  ], 'Spec page: 4x external dual-band omni antennas ship. Connector family not stated; consumers must return review_required.');
+  simpleExternal('TP-Link Omada', 'EAP625-Outdoor HD', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'Spec page: 2x external dual-band omni antennas, detachable. Connector family not stated; consumers must return review_required.');
+  simpleExternal('TP-Link Omada', 'EAP603-Outdoor', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Spec page lists external omnidirectional antenna gains (2 per band) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+
+  // --- Additions from vendor-supplied PDFs (Aruba, Juniper, Cisco) ---
+  simpleExternal('Aruba', 'AP-534', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
+  ], 'Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3).');
+  simpleExternal('Aruba', 'AP-634', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('two-four-five', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] }
+  ], 'Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA.');
+  simpleExternal('Aruba', 'AP-654', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 8, rf_path_count: 8,
+      path_groups: [pathGroup('two-four-five', 4, ['2.4', '5']), pathGroup('six', 4, ['6'])] }
+  ], 'Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA.');
+  simpleExternal('Aruba', 'AP-674', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] },
+    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', gender: 'female',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] },
+    { interface_id: 'gnss-n', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', gender: 'female',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'Datasheet: two NF dual band (2.4/5 GHz) connectors (DB0, DB1), two NF 6 GHz connectors (6G0, 6G1), one NF 2.4 GHz IoT connector (5 dBi antenna included), one NF GPS/GNSS connector (30 dBi antenna included).');
+  simpleExternal('Juniper', 'AP43E', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'male', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
+    { interface_id: 'scan-rpsma', purpose: 'scan_radio', family: 'rp-sma', gender: 'male', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band-scan', 2, ['2.4', '5'])] }
+  ], 'Datasheet: six RP-SMA male connectors (four dual-band for client radios; two dual-band for the third radio).');
+  simpleExternal('Juniper', 'AP63E', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
+    { interface_id: 'scan-n', purpose: 'scan_radio', family: 'n', gender: 'female', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band-scan', 2, ['2.4', '5'])] }
+  ], 'Datasheet: six N-type female connectors (four dual-band for client radios; two dual-band for the third radio).');
+  simpleExternal('Cisco', 'IW9167E-HZ', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-n', family: 'n', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'gnss-tnc', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'tnc',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'Datasheet (shared with IW9167E): 8x N-type antenna ports and 1x TNC GNSS antenna port; supports Self-Identifiable Antennas. The per-port band map is not published.');
+  simpleExternal('Cisco', 'IW9165E', ['5', '6'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4, path_groups: [] },
+    { interface_id: 'gnss-sma', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'sma',
+      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'Datasheet: 4x RP-SMA antenna ports and 1x SMA GNSS port; certified for antenna gains up to 15 dBi (5 GHz). Radios are 5 GHz 2x2 and 5/6 GHz 2x2; the per-port band map is not published.');
+  simpleExternal('Cisco', 'C9124AXE', ['2.4', '5'], [
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  {
+    const ap = findAp(aps, 'Cisco', 'IW9165D');
+    profiles.push(baseProfile(ap, {
+      antenna_architecture: 'selectable',
+      antenna_configurations: [
+        config({
+          configuration_id: 'integrated-directional',
+          label: 'Internal directional antenna (15 dBi, 30 x 30 deg)',
+          is_default: true,
+          active_bands: ['5'],
+          integrated_antenna_groups: [{ group_id: 'internal-directional', count: null, bands: ['5'], removable: false }],
+          external_interfaces: []
+        }),
+        config({
+          configuration_id: 'external-n',
+          label: 'External N-type antenna ports',
+          is_default: false,
+          active_bands: ['5', '6'],
+          external_interfaces: [
+            iface({ interface_id: 'wifi-n', family: 'n', connector_count: 2, rf_path_count: 2, path_groups: [], source_ids: defaultSourceIds(ap) }),
+            iface({ interface_id: 'gnss-tnc', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'tnc',
+              connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])], source_ids: defaultSourceIds(ap) })
+          ]
+        })
+      ],
+      notes: 'Datasheet lists a 15 dBi internal directional antenna (4900-5925 MHz) and, separately, 2x N-type antenna ports and 1x TNC GNSS port. How the AP switches between them is not published.'
+    }));
+  }
+  {
+    const ap = findAp(aps, 'Cisco', 'C9120AXP');
+    profiles.push(baseProfile(ap, {
+      antenna_architecture: 'external_only',
+      antenna_configurations: [
+        config({
+          configuration_id: 'rp-tnc',
+          label: 'Conventional RP-TNC ports',
+          is_default: true,
+          active_bands: ['2.4', '5'],
+          external_interfaces: [
+            iface({ interface_id: 'wifi-rptnc', family: 'rp-tnc', connector_count: 1, rf_path_count: 1, path_groups: [], source_ids: defaultSourceIds(ap) })
+          ]
+        }),
+        config({
+          configuration_id: 'dart',
+          label: 'Smart antenna connector (DART interface)',
+          is_default: false,
+          active_bands: ['2.4', '5'],
+          external_interfaces: [
+            iface({ interface_id: 'dart', attachment: 'proprietary_multiport', family: 'dart', variant: 'unpublished',
+              connector_count: 1, rf_path_count: 1, path_groups: [], source_ids: defaultSourceIds(ap), capabilities: ['self_identifying'] })
+          ]
+        })
+      ],
+      notes: 'Datasheet names RP-TNC ports (Self-Identifiable Antenna support on one RP-TNC port) and a smart antenna connector with DART interface, but not the RP-TNC port count. connector_count and rf_path_count 1 are schema placeholders; consumers must return review_required.'
+    }));
+  }
+
   // Sort deterministically by ap_id
   profiles.sort((a, b) => a.ap_id.localeCompare(b.ap_id));
   return profiles;
