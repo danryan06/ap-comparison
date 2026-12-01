@@ -2,6 +2,8 @@
 const fs = require('fs');
 const path = require('path');
 const { safeUrl, apSlug } = require('../../ap-format.js');
+const { REQUIRED_FIELDS, OPTIONAL_FIELDS, MOUNT_TYPES } = require('./lib/ap-fields.js');
+const { urlProblems } = require('./lib/url-rules.js');
 
 const root = process.cwd();
 const errors = [];
@@ -48,7 +50,23 @@ function checkLocalAsset(value, label) {
 
 const aps = readJson('ap_data.json');
 const mounts = readJson('mounts.json');
-['ap_template.json', 'templates/in_box_template.json', 'templates/mount_template.json'].forEach(readJson);
+['templates/in_box_template.json', 'templates/mount_template.json'].forEach(readJson);
+
+// Templates: the core template holds every required field and no optional field except image_url;
+// the optional-fields example holds only documented optional fields.
+const coreTemplate = readJson('ap_template.json');
+const optionalTemplate = readJson('templates/ap_optional_fields_template.json');
+if (coreTemplate) {
+  REQUIRED_FIELDS.filter(f => !(f in coreTemplate)).forEach(f => report(`ap_template.json is missing required field ${f}.`));
+  Object.keys(coreTemplate).filter(f => !REQUIRED_FIELDS.includes(f) && f !== 'image_url')
+    .forEach(f => report(`ap_template.json has optional field ${f}; put it in templates/ap_optional_fields_template.json.`));
+}
+if (optionalTemplate) {
+  Object.keys(optionalTemplate).filter(f => !OPTIONAL_FIELDS.includes(f))
+    .forEach(f => report(`templates/ap_optional_fields_template.json has ${f}, which is not a documented optional field.`));
+  OPTIONAL_FIELDS.filter(f => f !== 'image_url' && !(f in optionalTemplate))
+    .forEach(f => report(`templates/ap_optional_fields_template.json is missing optional field ${f}.`));
+}
 
 const apSlugs = new Set();
 if (Array.isArray(aps)) {
@@ -63,9 +81,12 @@ if (Array.isArray(aps)) {
     const slug = apSlug(entry);
     if (apSlugs.has(slug)) report(`${label} duplicates AP slug ${slug}.`);
     apSlugs.add(slug);
-    ['datasheet_url', 'install_guide_url', 'end_of_sale_url', 'in_box_source', 'environmental_certifications_source'].forEach(field => {
+    ['datasheet_url', 'end_of_sale_url', 'in_box_source', 'environmental_certifications_source'].forEach(field => {
       checkExternalUrl(entry[field], `${label}.${field}`);
     });
+    if (Array.isArray(entry.supplemental_sources)) {
+      entry.supplemental_sources.forEach((src, i) => checkExternalUrl(src && src.url, `${label}.supplemental_sources[${i}].url`));
+    }
     checkLocalAsset(entry.image_url, `${label}.image_url`);
     if (Object.prototype.hasOwnProperty.call(entry, 'in_box')) {
       if (!Array.isArray(entry.in_box)) {
@@ -108,11 +129,15 @@ if (Array.isArray(mounts)) {
     } else {
       mountIds.add(mount.id);
     }
-    if (!Array.isArray(mount.part_numbers) || !mount.part_numbers.length) {
-      report(`${label}.part_numbers must be a non-empty array.`);
+    // AP_TEMPLATE_GUIDE.md: part_numbers is [] when the vendor publishes no number.
+    if (!Array.isArray(mount.part_numbers)) {
+      report(`${label}.part_numbers must be an array ([] when no number is published).`);
     } else {
       mount.part_numbers.forEach((part, partIndex) => {
         const number = part && part.part_number;
+        if (!part || typeof part.vendor !== 'string' || !part.vendor.trim()) {
+          report(`${label}.part_numbers[${partIndex}].vendor is required.`);
+        }
         if (typeof number !== 'string' || !number.trim()) {
           report(`${label}.part_numbers[${partIndex}].part_number is required.`);
           return;
@@ -131,10 +156,46 @@ if (Array.isArray(mounts)) {
         if (!apSlugs.has(ap)) report(`${label}.compatible_aps references unknown AP ${ap}.`);
       });
     }
-    if (Array.isArray(mount.sources)) {
+    if (typeof mount.name !== 'string' || !mount.name.trim()) report(`${label}.name is required.`);
+    if (!Array.isArray(mount.mount_type) || !mount.mount_type.length) {
+      report(`${label}.mount_type must be a non-empty array.`);
+    } else {
+      mount.mount_type.filter(t => !MOUNT_TYPES.includes(t))
+        .forEach(t => report(`${label}.mount_type "${t}" is not a documented type (${MOUNT_TYPES.join(', ')}).`));
+      if (new Set(mount.mount_type).size !== mount.mount_type.length) report(`${label}.mount_type repeats a value.`);
+    }
+    if (mount.environment != null && !['indoor', 'outdoor', 'both'].includes(mount.environment)) {
+      report(`${label}.environment must be indoor, outdoor, or both.`);
+    }
+    if (mount.rail_style != null) {
+      const styles = Array.isArray(mount.rail_style) ? mount.rail_style : [mount.rail_style];
+      styles.filter(v => !['flush', 'recessed'].includes(v)).forEach(v => report(`${label}.rail_style "${v}" must be flush or recessed.`));
+    }
+    if (!Array.isArray(mount.sources) || !mount.sources.length) {
+      report(`${label}.sources must be a non-empty array of { url, doc, aps }.`);
+    } else {
+      const covered = new Set();
       mount.sources.forEach((source, sourceIndex) => {
-        checkExternalUrl(source && source.url, `${label}.sources[${sourceIndex}].url`);
+        const sourceLabel = `${label}.sources[${sourceIndex}]`;
+        if (!source || typeof source !== 'object') { report(`${sourceLabel} must be an object.`); return; }
+        if (typeof source.url !== 'string' || !/^https:\/\//.test(source.url)) report(`${sourceLabel}.url must be an https URL.`);
+        else urlProblems(source.url).forEach(problem => report(`${sourceLabel}.url ${problem}: ${source.url}`));
+        if (typeof source.doc !== 'string' || !source.doc.trim()) report(`${sourceLabel}.doc is required.`);
+        if (!Array.isArray(source.aps) || !source.aps.length) {
+          report(`${sourceLabel}.aps must list the compatible APs this document supports.`);
+        } else {
+          source.aps.forEach(ap => {
+            covered.add(ap);
+            if (!Array.isArray(mount.compatible_aps) || !mount.compatible_aps.includes(ap)) {
+              report(`${sourceLabel}.aps lists ${ap}, which is not in compatible_aps.`);
+            }
+          });
+        }
       });
+      if (Array.isArray(mount.compatible_aps)) {
+        mount.compatible_aps.filter(ap => !covered.has(ap))
+          .forEach(ap => report(`${label}.compatible_aps lists ${ap}, but no source's aps names it.`));
+      }
     }
   });
 } else if (mounts != null) {

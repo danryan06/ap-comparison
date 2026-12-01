@@ -7,7 +7,7 @@ on:
       - 'mounts.json'
       - 'ap_template.json'
       - 'templates/**'
-      - 'data/antenna-compatibility/**'
+      - 'data/**'
       - 'exports/antenna-compatibility/**'
       - '*.html'
       - '*.js'
@@ -21,7 +21,7 @@ on:
       - 'mounts.json'
       - 'ap_template.json'
       - 'templates/**'
-      - 'data/antenna-compatibility/**'
+      - 'data/**'
       - 'exports/antenna-compatibility/**'
       - '*.html'
       - '*.js'
@@ -55,5 +55,5 @@ jobs:
         run: node .github/scripts/test-antenna-finder-link.js
       - name: Test Finder Wi-Fi filters
         run: node .github/scripts/test-wifi-filter.js
-
-
+      - name: Test data validator rules
+        run: node .github/scripts/test-validate-data.js

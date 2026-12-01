@@ -328,6 +328,21 @@ Color, finish, and price.
 
 See `templates/mount_template.json`. The example values there are illustrative only.
 
+## Validation
+
+`validate-data.js` and `validate-site.js` run on every pull request. Besides field shapes, they enforce:
+
+- **Required fields** (listed above), with the right types. Fields the guide does not document are rejected.
+- **min_poe_class** names 802.3af, 802.3at, or 802.3bt so the Finder can read it. `"N/A"` is allowed only for an AP with no PoE input, and its `behavior_min_power` then opens `"Not applicable:"`.
+- **Lifecycle dates** are written `"August 7, 2025"` or `"2025-08-07"`. A valid date followed by the vendor's own qualifier (for example `"December 31, 2026 or till stocks last"`) is a warning for now.
+- **URLs** in any field, including `mounts.json` sources, use https, are on a vendor-owned domain (the list is in `.github/scripts/lib/url-rules.js`), are not on a staging host (`sandboxenv.`, `staging.`, and similar), and carry no tracking parameters (`utm_*`, `trk`, `gclid`, and similar).
+- **in_box_source** is present whenever `in_box` is, including `[]`.
+- **supplemental_sources** has the `{ "field", "url" }` shape, names fields the entry has, and does not repeat `datasheet_url`.
+- **Temperatures**: in `operating_temp_range`, each Celsius value and its Fahrenheit equivalent agree within 2 degrees. When the vendor document itself prints a wrong conversion, keep the vendor's text verbatim and add a record to `data/known-vendor-errata.json` (AP slug, field, the exact text, the vendor URL, and whether it has been confirmed against that URL). A listed record is accepted; any new, unlisted mismatch fails. If the mismatch is our transcription error, fix the data instead.
+- **Mounts**: `sources` is required, every slug in `compatible_aps` appears in at least one source's `aps`, `mount_type` values come from the list above, and `part_numbers` may be `[]`.
+- **Warnings** do not fail the build: a `wifi_gen_radios` that does not name a generation, and an errata record not yet confirmed against its vendor URL.
+- `test-validate-data.js` breaks a copy of the data once per rule to check that each rule still fires.
+
 ## Notes
 
 - Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`, `environmental_certifications`, `supplemental_sources`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.

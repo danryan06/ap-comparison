@@ -1,0 +1,62 @@
+#!/usr/bin/env node
+// Each rule in validate-data.js fails on a deliberately broken copy of the data; an unstated Wi-Fi generation only warns.
+'use strict';
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { spawnSync } = require('child_process');
+
+const root = process.cwd();
+const validator = path.join(__dirname, 'validate-data.js');
+const baseData = JSON.parse(fs.readFileSync(path.join(root, 'ap_data.json'), 'utf8'));
+const baseErrata = JSON.parse(fs.readFileSync(path.join(root, 'data', 'known-vendor-errata.json'), 'utf8'));
+
+function run(mutate) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'apdata-'));
+  const data = JSON.parse(JSON.stringify(baseData));
+  const errata = JSON.parse(JSON.stringify(baseErrata));
+  mutate(data, errata);
+  fs.mkdirSync(path.join(dir, 'data'));
+  fs.writeFileSync(path.join(dir, 'ap_data.json'), JSON.stringify(data));
+  fs.writeFileSync(path.join(dir, 'data', 'known-vendor-errata.json'), JSON.stringify(errata));
+  const res = spawnSync(process.execPath, [validator], { cwd: dir, encoding: 'utf8' });
+  fs.rmSync(dir, { recursive: true, force: true });
+  return { code: res.status, out: `${res.stdout}${res.stderr}` };
+}
+const find = (data, vendor, model) => data.find(e => e.vendor === vendor && e.model === model);
+const plain = data => data.find(e => !e.in_box && !e.supplemental_sources && e.min_poe_class.startsWith('802.3at (Class 4)'));
+
+const cases = [
+  ['missing required field', d => { delete plain(d).weight; }, /weight is required/],
+  ['wrong type', d => { plain(d).radios_iot_features = 'BLE'; }, /radios_iot_features is required/],
+  ['undocumented field', d => { plain(d).notes = 'x'; }, /does not document/],
+  ['unreadable PoE', d => { const e = plain(d); e.min_poe_class = 'PoE+'; e.behavior_min_power = 'On PoE+, full function.'; }, /must name 802\.3af/],
+  ['N/A without opener', d => { find(d, 'Aruba', 'AP-503R').behavior_min_power = 'DC powered.'; }, /must start with "Not applicable:"/],
+  ['bad date', d => { plain(d).end_of_sale_date = '08/07/2025'; }, /must be written like/],
+  ['in_box without source', d => { const e = plain(d); e.in_box = []; }, /no in_box_source/],
+  ['staging URL', d => { plain(d).end_of_sale_url = 'https://sandboxenv.cisco.com/eol.html'; }, /staging host/],
+  ['tracking parameter', d => { const e = plain(d); e.datasheet_url += (e.datasheet_url.includes('?') ? '&' : '?') + 'utm_source=x'; }, /tracking parameters/],
+  ['third-party host', d => { plain(d).end_of_sale_url = 'https://www.example-reseller.com/eol'; }, /not a known vendor domain/],
+  ['supplemental shape', d => { plain(d).supplemental_sources = [{ field: 'weight' }]; }, /url must be an https URL/],
+  ['supplemental unknown field', d => { plain(d).supplemental_sources = [{ field: 'nope', url: 'https://www.cisco.com/x.pdf' }]; }, /must name a field this entry has/],
+  ['certifications without source', d => { const e = plain(d); e.environmental_certifications = ['EN 50155']; delete e.environmental_certifications_source; }, /environmental_certifications_source must be/],
+  ['new temperature mismatch', d => { plain(d).operating_temp_range = '0°C to 50°C (32°F to 100°F) operating'; }, /50°C is 122°F, not 100°F/],
+  ['stale errata record', (d, x) => { x.errata[0].vendor_text = 'text that is not there'; }, /no longer contains/],
+];
+
+let failed = 0;
+const base = run(() => {});
+cases.forEach(([name, mutate, expect]) => {
+  const { code, out } = run(mutate);
+  if (code === 0 || !expect.test(out)) {
+    failed += 1;
+    console.error(`FAIL: ${name}: expected exit != 0 and ${expect}\n${out.split('\n').slice(-6).join('\n')}`);
+  }
+});
+const warnCase = run(d => { plain(d).wifi_gen_radios = 'Generation not stated (2.4/5)'; });
+if (!/Warning: .*does not name a generation/.test(warnCase.out) || warnCase.code !== base.code) {
+  failed += 1;
+  console.error('FAIL: "Generation not stated" should be a warning, not an error.');
+}
+if (failed) process.exit(1);
+console.log(`OK: validate-data.js rejects all ${cases.length} broken cases and warns on an unstated Wi-Fi generation`);

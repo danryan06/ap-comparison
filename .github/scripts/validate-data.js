@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 const fs = require('fs');
 const path = require('path');
-const { normalizeForSlug } = require('../../ap-format.js');
+const { normalizeForSlug, apSlug } = require('../../ap-format.js');
 
 function fail(msg) {
   console.error(msg);
@@ -149,7 +149,9 @@ function checkConventions(entry, idx) {
   const level = escapeRegex(minPoe);
   const opener = new RegExp(`^(On (a single )?${level}(?=[\\s,.;:]|$)|${level}( PoE\\+{1,2})? is required\\b)`);
   if (minPoe === 'N/A') {
-    if (!behavior.startsWith('Not applicable')) fail(`${name} min_poe_class is N/A, so behavior_min_power must start with "Not applicable".`);
+    if (!behavior.startsWith('Not applicable:')) fail(`${name} min_poe_class is N/A, so behavior_min_power must start with "Not applicable:".`);
+  } else if (!/802\.3(af|at|bt)\b/.test(minPoe)) {
+    fail(`${name} min_poe_class "${minPoe}" must name 802.3af, 802.3at or 802.3bt so the Finder can read it (or be "N/A" for an AP with no PoE input).`);
   } else if (!opener.test(behavior)) {
     fail(`${name} behavior_min_power must open with "On ${minPoe}" (see AP_TEMPLATE_GUIDE.md).`);
   }
@@ -164,6 +166,131 @@ function checkConventions(entry, idx) {
     fail(`${name} antenna_connectors must start with "None (internal" for an internal-antenna AP.`);
   }
   if (/\blbs\b/.test(String(entry.weight || ''))) fail(`${name} weight uses "lbs"; write "lb".`);
+}
+
+// ---- Checks that report every problem before failing -------------------------------------
+const errors = [];
+const warnings = [];
+const err = msg => errors.push(msg);
+const warn = msg => warnings.push(msg);
+
+// Required and optional fields from AP_TEMPLATE_GUIDE.md.
+const { REQUIRED_STRINGS, OPTIONAL_STRINGS, REQUIRED_FIELDS, OPTIONAL_FIELDS } = require('./lib/ap-fields.js');
+const KNOWN_FIELDS = new Set([...REQUIRED_FIELDS, ...OPTIONAL_FIELDS]);
+
+function checkRequiredFields(entry, idx) {
+  const name = entryName(entry, idx);
+  REQUIRED_STRINGS.forEach(field => {
+    if (typeof entry[field] !== 'string' || !entry[field].trim()) err(`${name} ${field} is required and must be a non-empty string.`);
+  });
+  OPTIONAL_STRINGS.forEach(field => {
+    if (entry[field] != null && (typeof entry[field] !== 'string' || !entry[field].trim())) {
+      err(`${name} ${field} must be a non-empty string when present.`);
+    }
+  });
+  if (!Array.isArray(entry.radios_iot_features) || entry.radios_iot_features.some(v => typeof v !== 'string' || !v.trim())) {
+    err(`${name} radios_iot_features is required: an array of non-empty strings ([] when none).`);
+  }
+  if (entry.antenna_gain_dbi != null) checkBandMap(entry, idx, 'antenna_gain_dbi', entry.antenna_gain_dbi, 'number');
+  Object.keys(entry).forEach(field => {
+    if (!KNOWN_FIELDS.has(field)) err(`${name} has field "${field}", which AP_TEMPLATE_GUIDE.md does not document.`);
+  });
+}
+
+// Wi-Fi generation the Finder can read. "Generation not stated" is allowed but flagged.
+function checkWifiGeneration(entry, idx) {
+  const value = String(entry.wifi_gen_radios || '');
+  if (/not stated/i.test(value)) warn(`${entryName(entry, idx)} wifi_gen_radios "${value}" does not name a generation; fill it from a vendor document when one states it.`);
+}
+
+// Lifecycle dates: "August 7, 2025" or "2025-08-07".
+const MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December';
+const DATE_FORMAT = new RegExp(`^((${MONTHS}) ([1-9]|[12]\\d|3[01]), \\d{4}|\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))$`);
+function checkLifecycleDates(entry, idx) {
+  ['end_of_sale_announcement_date', 'end_of_sale_date', 'end_of_support_date'].forEach(field => {
+    if (entry[field] == null) return;
+    const value = String(entry[field]);
+    if (DATE_FORMAT.test(value)) return;
+    const leading = value.match(new RegExp(`^((${MONTHS}) \\d{1,2}, \\d{4}|\\d{4}-\\d{2}-\\d{2})\\b`));
+    const message = `${entryName(entry, idx)} ${field} "${value}" must be written like "August 7, 2025" or "2025-08-07".`;
+    // A valid date followed by the vendor's own qualifier is a warning for now (see the PR that added this check).
+    if (leading && DATE_FORMAT.test(leading[1])) warn(`${message} The qualifier after the date has no field of its own yet.`);
+    else err(message);
+  });
+}
+
+// in_box needs a document behind it, including the empty array.
+function checkInBoxSource(entry, idx) {
+  if (Object.prototype.hasOwnProperty.call(entry, 'in_box') && (typeof entry.in_box_source !== 'string' || !entry.in_box_source.trim())) {
+    err(`${entryName(entry, idx)} has in_box but no in_box_source; a reviewed box (including []) needs its vendor document.`);
+  }
+  if (entry.in_box_condition != null && !Object.prototype.hasOwnProperty.call(entry, 'in_box')) {
+    err(`${entryName(entry, idx)} has in_box_condition without in_box.`);
+  }
+}
+
+// supplemental_sources: [{ field, url }] for values that do not come from datasheet_url.
+function checkSupplementalSources(entry, idx) {
+  const name = entryName(entry, idx);
+  const list = entry.supplemental_sources;
+  if (list == null) return;
+  if (!Array.isArray(list) || !list.length) {
+    err(`${name} supplemental_sources must be a non-empty array of { "field", "url" } (omit it when unused).`);
+    return;
+  }
+  const seen = new Set();
+  list.forEach((item, i) => {
+    const label = `${name} supplemental_sources[${i}]`;
+    if (!isPlainObject(item)) { err(`${label} must be an object.`); return; }
+    const extra = Object.keys(item).filter(k => k !== 'field' && k !== 'url');
+    if (extra.length) err(`${label} has unexpected keys: ${extra.join(', ')}. Only "field" and "url" are allowed.`);
+    if (typeof item.field !== 'string' || !item.field.trim()) {
+      err(`${label}.field is required.`);
+    } else if (!(item.field in entry) || ['supplemental_sources', 'vendor', 'model', 'datasheet_url'].includes(item.field)) {
+      err(`${label}.field "${item.field}" must name a field this entry has.`);
+    }
+    if (typeof item.url !== 'string' || !/^https:\/\/\S+$/.test(item.url)) err(`${label}.url must be an https URL.`);
+    else if (item.url === entry.datasheet_url) err(`${label}.url is datasheet_url; list only other documents.`);
+    const key = `${item.field}|${item.url}`;
+    if (seen.has(key)) err(`${label} repeats ${key}.`);
+    seen.add(key);
+  });
+}
+
+// URLs: vendor-hosted, no staging hosts, no tracking parameters (rules in lib/url-rules.js).
+const { urlProblems } = require('./lib/url-rules.js');
+function collectUrls(value, at, out) {
+  if (typeof value === 'string') {
+    if (/^[a-z]+:\/\//i.test(value)) out.push([at, value]);
+  } else if (Array.isArray(value)) {
+    value.forEach((v, i) => collectUrls(v, `${at}[${i}]`, out));
+  } else if (isPlainObject(value)) {
+    Object.entries(value).forEach(([k, v]) => collectUrls(v, at ? `${at}.${k}` : k, out));
+  }
+  return out;
+}
+function checkUrls(label, record) {
+  collectUrls(record, '', []).forEach(([at, value]) => {
+    urlProblems(value).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
+  });
+}
+
+// operating_temp_range: Celsius and Fahrenheit in the same clause must agree within 2 degrees.
+// Vendor misprints stay verbatim and are listed in data/known-vendor-errata.json.
+function tempMismatches(text) {
+  const out = [];
+  String(text || '').split(';').forEach(raw => {
+    const clause = raw.trim();
+    const seg = clause.replace(/(°\s*[CF])\s*[–—-]\s*/g, '$1 to ');
+    const num = s => parseFloat(s.replace('−', '-').replace('+', ''));
+    const c = [...seg.matchAll(/([-+−]?\d+(?:\.\d+)?)\s*°\s*C\b/g)].map(m => num(m[1]));
+    const f = [...seg.matchAll(/([-+−]?\d+(?:\.\d+)?)\s*°\s*F\b/g)].map(m => num(m[1]));
+    if (!c.length || !f.length) return;
+    if (c.length !== f.length) { out.push({ clause, detail: `${c.length} Celsius values but ${f.length} Fahrenheit values` }); return; }
+    const bad = c.map((cv, i) => [cv, f[i]]).filter(([cv, fv]) => Math.abs(cv * 9 / 5 + 32 - fv) > 2);
+    if (bad.length) out.push({ clause, detail: bad.map(([cv, fv]) => `${cv}°C is ${Math.round((cv * 9 / 5 + 32) * 10) / 10}°F, not ${fv}°F`).join('; ') });
+  });
+  return out;
 }
 
 if (normalizeForSlug('AP-518') === normalizeForSlug('AP-999')) {
@@ -189,7 +316,54 @@ try {
     checkOptionalStrings(entry, idx);
     checkConventions(entry, idx);
     checkEnvironmentalCertifications(entry, idx);
+    checkRequiredFields(entry, idx);
+    checkWifiGeneration(entry, idx);
+    checkLifecycleDates(entry, idx);
+    checkInBoxSource(entry, idx);
+    checkSupplementalSources(entry, idx);
+    checkUrls(entryName(entry, idx), entry);
   });
+
+  // Temperature pairs against the known-errata list.
+  const errataFile = path.join(process.cwd(), 'data', 'known-vendor-errata.json');
+  const errata = JSON.parse(fs.readFileSync(errataFile, 'utf8')).errata;
+  if (!Array.isArray(errata)) fail('data/known-vendor-errata.json must have an "errata" array.');
+  const bySlug = new Map(data.map(e => [apSlug(e), e]));
+  const used = new Set();
+  errata.forEach((rec, i) => {
+    const label = `data/known-vendor-errata.json errata[${i}]`;
+    ['ap', 'field', 'vendor_text', 'url', 'note'].forEach(k => {
+      if (typeof rec[k] !== 'string' || !rec[k].trim()) err(`${label}.${k} is required.`);
+    });
+    if (typeof rec.confirmed !== 'boolean') err(`${label}.confirmed must be true or false.`);
+    const entry = bySlug.get(rec.ap);
+    if (!entry) { err(`${label} names unknown AP ${rec.ap}.`); return; }
+    if (!String(entry[rec.field] || '').includes(rec.vendor_text)) {
+      err(`${label} (${rec.ap}) ${rec.field} no longer contains "${rec.vendor_text}". Update or remove the record.`);
+    }
+    if (typeof rec.url === 'string') urlProblems(rec.url).forEach(p => err(`${label}.url ${p}: ${rec.url}`));
+    if (rec.confirmed === false) warn(`${label} (${rec.ap}) is not yet confirmed against ${rec.url}.`);
+  });
+  data.forEach((entry, idx) => {
+    const slug = apSlug(entry);
+    tempMismatches(entry.operating_temp_range).forEach(({ clause, detail }) => {
+      const rec = errata.find(r => r.ap === slug && r.field === 'operating_temp_range' && clause.includes(r.vendor_text));
+      if (rec) { used.add(rec); return; }
+      err(`${entryName(entry, idx)} operating_temp_range "${clause}": ${detail}. If the vendor document prints it this way, add it to data/known-vendor-errata.json; otherwise fix the transcription.`);
+    });
+  });
+  errata.forEach((rec, i) => {
+    if (rec.field === 'operating_temp_range' && !used.has(rec)) {
+      err(`data/known-vendor-errata.json errata[${i}] (${rec.ap}) no longer matches a Celsius/Fahrenheit mismatch. Remove it.`);
+    }
+  });
+
+  warnings.forEach(w => console.warn(`Warning: ${w}`));
+  if (errors.length) {
+    errors.forEach(e => console.error(e));
+    console.error(`${errors.length} error(s).`);
+    process.exit(1);
+  }
 
   const slugToIndexes = new Map();
   data.forEach((e, idx) => {
@@ -205,7 +379,7 @@ try {
     process.exit(2);
   }
 
-  console.log('ap_data.json validation passed.');
+  console.log(`ap_data.json validation passed (${data.length} APs, ${errata.length} known vendor errata, ${warnings.length} warning(s)).`);
   process.exit(0);
 } catch (err) {
   fail(`Validation failed: ${err.message}`);

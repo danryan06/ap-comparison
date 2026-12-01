@@ -1,0 +1,229 @@
+{
+  "_about": "Vendor documents that print a value wrongly. ap_data.json keeps the vendor text verbatim; validate-data.js accepts a listed entry and fails on any unlisted Celsius/Fahrenheit mismatch. Each record names the AP slug, the field, the exact text, and the vendor URL where the error appears.",
+  "errata": [
+    {
+      "ap": "alcatel-lucent-ap1541",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 50°C (-32°F to +122°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1542",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 50°C (-32°F to +122°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1501",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 50°C (-32°F to +122°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1501-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1431",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1431-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1411",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1411-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1451",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1451-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1301",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-ap1301-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1301h",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1301h-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1311",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1311-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1321",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 50°C (-32°F to +122°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1322",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 50°C (-32°F to +122°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1331",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1331-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "alcatel-lucent-ap1351",
+      "field": "operating_temp_range",
+      "vendor_text": "0°C to 45°C (-32°F to +113°F) operating",
+      "url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1351-datasheet-en.pdf",
+      "note": "Alcatel-Lucent prints the Fahrenheit equivalent of 0°C as -32°F (it is 32°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "arista-c-230",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C ~ +70°C (-40°F ~ +158°F) storage",
+      "url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230-Datasheet.pdf",
+      "note": "Arista prints the Fahrenheit equivalent of -25°C as -40°F (it is -13°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "arista-o-235",
+      "field": "operating_temp_range",
+      "vendor_text": "-20°C ~ +65°C (-4°F ~ +104°F) operating",
+      "url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235-Datasheet.pdf",
+      "note": "Arista prints the Fahrenheit equivalent of +65°C as +104°F (it is 149°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "arista-o-235",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C ~ +70°C (-40°F ~ +158°F) storage",
+      "url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235-Datasheet.pdf",
+      "note": "Arista prints the Fahrenheit equivalent of -25°C as -40°F (it is -13°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "aruba-ap-503",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a00129290enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-503r",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a00133164enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-605h",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a00136586enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-605r",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a00133163enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-721h",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a50014767enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-723h",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a50014767enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "aruba-ap-725h",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a50014767enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "juniper-ap-723h",
+      "field": "operating_temp_range",
+      "vendor_text": "-25°C to +55°C (+13°F to +131°F) storage",
+      "url": "https://www.hpe.com/psnow/doc/a50014767enw",
+      "note": "HPE prints the Fahrenheit equivalent of -25°C as +13°F (it is -13°F).",
+      "confirmed": false,
+      "confirmation_note": "Not re-read for this list: www.hpe.com/psnow returned 503 or timed out on 2026-12-01. HPE QuickSpecs for the 503 Series (a50006989enw) prints the same +13F; the AP-503 installation guide prints -13ºF."
+    },
+    {
+      "ap": "ruckus-t750",
+      "field": "operating_temp_range",
+      "vendor_text": "-40°C to 65°C (-40°F to 145°F)",
+      "url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
+      "note": "CommScope RUCKUS prints the Fahrenheit equivalent of 65°C as 145°F (it is 149°F).",
+      "confirmed": true
+    },
+    {
+      "ap": "ruckus-t750se",
+      "field": "operating_temp_range",
+      "vendor_text": "-40°C to 65°C (-40°F to 145°F)",
+      "url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
+      "note": "CommScope RUCKUS prints the Fahrenheit equivalent of 65°C as 145°F (it is 149°F); the T750 datasheet covers the T750SE.",
+      "confirmed": true
+    },
+    {
+      "ap": "fortinet-fap-831f",
+      "field": "dimensions",
+      "vendor_text": "230 x 230 x 55 mm (9.05 x 89.05 x 2.15 in)",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf",
+      "note": "The FortiAP series datasheet prints the width as 89.05 inches next to 230 mm (it is 9.05 in). Not checked by a validator; listed for the record.",
+      "confirmed": true
+    }
+  ]
+}
