@@ -18,6 +18,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
   <link rel="stylesheet" href="style.css?v=14" />
+  <style>
+    .inbox-status summary { cursor: pointer; padding: 0.5rem 0; font-weight: 600; }
+    .inbox-status summary .count { color: var(--muted, inherit); font-weight: 500; }
+    .inbox-status details + details { border-top: 1px solid var(--line); }
+    .inbox-status details > p { margin: 0 0 0.5rem; }
+    .inbox-status table { margin-bottom: 0.75rem; }
+  </style>
 </head>
 <body>
   <header class="site-header" data-page="data-issues"></header>
@@ -46,6 +53,29 @@
         <tbody id="issues-body"></tbody>
       </table>
       <div id="error-message" class="error" style="display:none;"></div>
+    </div>
+
+    <div class="card inbox-status" style="margin-top:1rem;">
+      <h2>In-box review status</h2>
+      <p class="subtitle" id="inbox-summary">Scanning…</p>
+      <details id="inbox-unreviewed">
+        <summary>Not yet reviewed <span class="count"></span></summary>
+        <p class="subtitle">No <code>in_box</code> field: nobody has checked a vendor document for what ships with these APs.</p>
+        <table><thead><tr><th>Vendor</th><th>Model</th></tr></thead><tbody></tbody></table>
+      </details>
+      <details id="inbox-empty">
+        <summary>Reviewed, nothing listed <span class="count"></span></summary>
+        <p class="subtitle"><code>in_box: []</code>: the vendor document lists nothing that ships unconditionally beyond the AP.</p>
+        <table><thead><tr><th>Vendor</th><th>Model</th><th>Source</th></tr></thead><tbody></tbody></table>
+      </details>
+      <details id="inbox-listed">
+        <summary>Reviewed, items listed <span class="count"></span></summary>
+        <p class="subtitle"><code>in_box</code> lists what the vendor document says ships.</p>
+        <table><thead><tr><th>Vendor</th><th>Model</th><th>Items</th><th>Source</th></tr></thead><tbody></tbody></table>
+      </details>
+      <div class="actions" style="margin-top:0.75rem;">
+        <button id="export-inbox" class="btn-link" type="button">Export In-box Status CSV</button>
+      </div>
     </div>
 
     <div class="card" style="margin-top:1rem;">
@@ -105,6 +135,54 @@
       return issues;
     }
 
+    // in_box review state per AP_TEMPLATE_GUIDE.md: absent = not reviewed, [] = reviewed with nothing listed.
+    function inBoxState(entry) {
+      if (!Object.prototype.hasOwnProperty.call(entry, 'in_box')) return 'unreviewed';
+      return Array.isArray(entry.in_box) && entry.in_box.length ? 'listed' : 'empty';
+    }
+
+    function cell(tr, content) {
+      const td = document.createElement('td');
+      if (content instanceof Node) td.appendChild(content); else td.textContent = content;
+      tr.appendChild(td);
+    }
+
+    function renderInBoxStatus(data) {
+      const groups = { unreviewed: [], empty: [], listed: [] };
+      data.forEach(entry => groups[inBoxState(entry)].push(entry));
+      const byName = (a, b) => `${a.vendor} ${a.model}`.localeCompare(`${b.vendor} ${b.model}`);
+      Object.entries(groups).forEach(([state, list]) => {
+        const details = document.getElementById(`inbox-${state}`);
+        details.querySelector('.count').textContent = `(${list.length})`;
+        const body = details.querySelector('tbody');
+        body.innerHTML = '';
+        list.sort(byName).forEach(entry => {
+          const tr = document.createElement('tr');
+          cell(tr, normalizeString(entry.vendor));
+          const link = document.createElement('a');
+          link.href = buildApDetailHref(apSlug(entry));
+          link.textContent = normalizeString(entry.model);
+          cell(tr, link);
+          if (state === 'listed') cell(tr, String(entry.in_box.length));
+          if (state !== 'unreviewed') {
+            const url = safeUrl(entry.in_box_source);
+            if (url) {
+              const a = document.createElement('a');
+              a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'document';
+              cell(tr, a);
+            } else {
+              cell(tr, 'missing');
+            }
+          }
+          body.appendChild(tr);
+        });
+        details.querySelector('table').style.display = list.length ? '' : 'none';
+      });
+      document.getElementById('inbox-summary').textContent =
+        `${data.length} APs: ${groups.unreviewed.length} not yet reviewed, ${groups.empty.length} reviewed with nothing listed, ${groups.listed.length} with items listed.`;
+      return groups;
+    }
+
     async function load() {
       const errorEl = document.getElementById('error-message');
       const tbody = document.getElementById('issues-body');
@@ -121,6 +199,7 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           const data = await res.json();
           const includeUnknown = includeUnknownEl.checked;
+          inBoxGroups = renderInBoxStatus(data);
           let totalIssues = 0;
           dupsBody.innerHTML = '';
           const slugToIdx = new Map();
@@ -176,6 +255,27 @@
       }
 
       includeUnknownEl.addEventListener('change', render);
+
+      let inBoxGroups = null;
+      document.getElementById('export-inbox').addEventListener('click', () => {
+        if (!inBoxGroups) return;
+        const esc = v => { const s = String(v == null ? '' : v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+        const labels = { unreviewed: 'not reviewed', empty: 'reviewed, nothing listed', listed: 'reviewed, items listed' };
+        const rows = [];
+        Object.entries(inBoxGroups).forEach(([state, list]) => list.forEach(e => {
+          rows.push([e.vendor, e.model, labels[state], state === 'listed' ? e.in_box.length : '', e.in_box_source || ''].map(esc).join(','));
+        }));
+        const csv = ['Vendor,Model,In-box status,Items,Source', ...rows].join('\n');
+        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ap-in-box-status.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
 
       document.getElementById('export-issues').addEventListener('click', () => {
         const includeUnknown = includeUnknownEl.checked;
