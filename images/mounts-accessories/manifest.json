@@ -1,8 +1,8 @@
 {
-  "total_mounts": 132,
-  "with_images": 87,
-  "photos": 37,
-  "drawings": 50,
+  "total_mounts": 153,
+  "with_images": 108,
+  "photos": 52,
+  "drawings": 56,
   "missing": 45,
   "retrieved": "2026-11-25",
   "sourcing_rule": "Vendor-hosted product pages, datasheets, install guides, or ordering guides only (vendor domains/CDNs).",
@@ -123,6 +123,26 @@
       "source_page_url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/AP-270-MNT-V2/AP-270-MNT-V2_Install_Guide.pdf",
       "source_detail": "AP-270-MNT-V2 Mount Kit Installation Guide, Figure 1: Attaching the Mounting Bracket to a Wall; 300 dpi page render crop",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "aruba-ap-600h-mnt1",
+      "vendor": "Aruba",
+      "file": "images/mounts-accessories/aruba/aruba-ap-600h-mnt1.png",
+      "image_type": "drawing",
+      "source_page_url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/ap-600h-mnt1/AP-600H-MNT1.pdf",
+      "source_detail": "AP-600H-MNT1 Mount Kit Installation Guide, Edition 2 (December 2023), p3 Figure 2, Attaching Mount Bracket to Single-gang Wall Box",
+      "retrieved": "2026-12-02",
+      "caption_note": "shows the bracket being fastened to a single-gang wall box"
+    },
+    {
+      "mount_id": "aruba-ap-600h-mnt2",
+      "vendor": "Aruba",
+      "file": "images/mounts-accessories/aruba/aruba-ap-600h-mnt2.png",
+      "image_type": "drawing",
+      "source_page_url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/ap-600h-mnt2/AP-600H-MNT2.pdf",
+      "source_detail": "AP-600H-MNT2 Mount Kit Installation Guide, Edition 2 (December 2023), p3 Figure 2, Attaching Mount Bracket to Dual-gang Wall Box",
+      "retrieved": "2026-12-02",
+      "caption_note": "shows the bracket being fastened to a dual-gang wall box"
     },
     {
       "mount_id": "aruba-ap-mnt-a",
@@ -253,6 +273,35 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "cisco-air-mnt-horz1",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-air-mnt-horz1.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+      "source_detail": "Installing the Access Point: Figure 15, Pole Mounted Horizontal Kit (AIR-MNT-HORZ1=)",
+      "retrieved": "2026-12-02",
+      "caption_note": "shown on a pole with the AP attached"
+    },
+    {
+      "mount_id": "cisco-air-mnt-strand1",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-air-mnt-strand1.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+      "source_detail": "Strand Mounting the AP: Figure 19, Assembling the cable bracket and Clamps (SMK upper and lower brackets and cable clamps; Table 9 names the kit AIR-MNT-STRAND1=)",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "cisco-air-mnt-vert2",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-air-mnt-vert2.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+      "source_detail": "Installing the Access Point: Figure 6, Mounting Bracket for Wall and Pole Mounting AP with Power Supply (section \"Vertically Mounting the AP with DC Supply to a Wall\" names AIR-MNT-VERT2=)",
+      "retrieved": "2026-12-02",
+      "caption_note": "shows power supply screw holes and dimensions"
+    },
+    {
       "mount_id": "cisco-cw-acc-desk1-00",
       "vendor": "Cisco",
       "file": "images/mounts-accessories/cisco/cisco-cw-acc-desk1-00.png",
@@ -289,6 +338,33 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "cisco-meraki-ma-mnt-clg-1",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-clg-1.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+      "source_detail": "Mounts table: MA-MNT-CLG-1 product image",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "cisco-meraki-ma-mnt-mr-14",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-mr-14.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+      "source_detail": "Mounts table: MA-MNT-MR-14 product image (same image Meraki uses for MA-MNT-MR-15)",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "cisco-meraki-ma-mnt-mr-15",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-mr-15.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+      "source_detail": "Mounts table: MA-MNT-MR-15 product image (same image Meraki uses for MA-MNT-MR-14)",
+      "retrieved": "2026-12-02"
+    },
+    {
       "mount_id": "cisco-meraki-ma-mnt-mr-16",
       "vendor": "Cisco Meraki",
       "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-mr-16.jpg",
@@ -298,6 +374,15 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "cisco-meraki-ma-mnt-mr-17",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-mr-17.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+      "source_detail": "Mounts table: MA-MNT-MR-17 product image",
+      "retrieved": "2026-12-02"
+    },
+    {
       "mount_id": "cisco-meraki-ma-mnt-mr-h1a",
       "vendor": "Cisco Meraki",
       "file": "images/mounts-accessories/cisco/cisco-meraki-ma-mnt-mr-h1a.png",
@@ -305,6 +390,15 @@
       "source_page_url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR36H_Installation_Guide",
       "source_detail": "MR36H Installation Guide, mount plate drawing (MA-MNT-MR-H1A); composited from vendor PNG onto white",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "cisco-meraki-ma-umnt-mr-a3",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-umnt-mr-a3.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+      "source_detail": "Mounts table: MA-UMNT-MR-A3 product image",
+      "retrieved": "2026-12-02"
     },
     {
       "mount_id": "extreme-37201",
@@ -395,6 +489,15 @@
       "source_page_url": "https://documentation.extremenetworks.com/AP4020%20Installation%20Guide/downloads/AP4020_Installation_Guide.pdf",
       "source_detail": "AP4020 Installation Guide : ACC-BKT-TB-NF adapter",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "extreme-acc-mbo-kt-ax",
+      "vendor": "Extreme",
+      "file": "images/mounts-accessories/extreme/extreme-acc-mbo-kt-ax.png",
+      "image_type": "drawing",
+      "source_page_url": "https://documentation.extremenetworks.com/wireless/Accessories_Guide/GUID-527FA0DE-B9E0-4B30-BE52-3EA8FF40CDF7.shtml",
+      "source_detail": "Install the Access Point on a Wall Using ACC-MBO-KT-AX Adapter and KT-147407-02 Bracket Parts: figure \"ACC-MBO-KT-AX adapter bracket for outdoor access point tilt\"",
+      "retrieved": "2026-12-02"
     },
     {
       "mount_id": "extreme-ah-acc-bkt-916-kit",
@@ -676,6 +779,15 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "juniper-apbr-wp1",
+      "vendor": "Juniper",
+      "file": "images/mounts-accessories/juniper/juniper-apbr-wp1.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://www.mist.com/wp-content/uploads/mist-ap-bracket-guide.pdf",
+      "source_detail": "Mounting Accessories datasheet p5: APBR-WP1 Top View product photo",
+      "retrieved": "2026-12-02"
+    },
+    {
       "mount_id": "juniper-apoutbr-art2",
       "vendor": "Juniper",
       "file": "images/mounts-accessories/juniper/juniper-apoutbr-art2.jpg",
@@ -683,6 +795,15 @@
       "source_page_url": "https://www.mist.com/wp-content/uploads/mist-ap-bracket-guide.pdf",
       "source_detail": "Mist AP Mounting Brackets datasheet : product photo",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "juniper-apoutbr-fm",
+      "vendor": "Juniper",
+      "file": "images/mounts-accessories/juniper/juniper-apoutbr-fm.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://www.mist.com/wp-content/uploads/mist-ap-bracket-guide.pdf",
+      "source_detail": "Mounting Accessories datasheet p7: APOUTBR-FM Top View product photo (AP64 guide Figure 4 also captions this part)",
+      "retrieved": "2026-12-02"
     },
     {
       "mount_id": "juniper-apoutbr-fm2",
@@ -766,6 +887,51 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "tp-link-apm-100",
+      "vendor": "TP-Link",
+      "file": "images/mounts-accessories/tp-link/tp-link-apm-100.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://www.omadanetworks.com/en/business-networking/omada-accessory-ap-accessory/apm-100/",
+      "source_detail": "Product page gallery image 1",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "tp-link-apm-103",
+      "vendor": "TP-Link",
+      "file": "images/mounts-accessories/tp-link/tp-link-apm-103.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://www.omadanetworks.com/us/business-networking/omada-accessory-ap-accessory/apm-103/",
+      "source_detail": "Product page gallery image 1",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "tp-link-apm-110",
+      "vendor": "TP-Link",
+      "file": "images/mounts-accessories/tp-link/tp-link-apm-110.jpg",
+      "image_type": "photo",
+      "source_page_url": "https://www.omadanetworks.com/en/business-networking/omada-accessory-ap-accessory/apm-110/",
+      "source_detail": "Product page gallery image 1",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "ubiquiti-flexhd-cm-3",
+      "vendor": "Ubiquiti",
+      "file": "images/mounts-accessories/ubiquiti/ubiquiti-flexhd-cm-3.png",
+      "image_type": "photo",
+      "source_page_url": "https://store.ui.com/us/en/products/flexhd-cm-3",
+      "source_detail": "UniFi Store product gallery image (mount parts without AP)",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "ubiquiti-nanohd-retrofit-3",
+      "vendor": "Ubiquiti",
+      "file": "images/mounts-accessories/ubiquiti/ubiquiti-nanohd-retrofit-3.png",
+      "image_type": "photo",
+      "source_page_url": "https://store.ui.com/us/en/products/nanohd-retrofit-3",
+      "source_detail": "UniFi Store product image",
+      "retrieved": "2026-12-02"
+    },
+    {
       "mount_id": "ubiquiti-uacc-ap-am",
       "vendor": "Ubiquiti",
       "file": "images/mounts-accessories/ubiquiti/ubiquiti-uacc-ap-am.png",
@@ -773,6 +939,15 @@
       "source_page_url": "https://store.ui.com/us/en/products/uacc-ap-am",
       "source_detail": "Ubiquiti Store product page : official PNG render",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "ubiquiti-uacc-pro-ap-am",
+      "vendor": "Ubiquiti",
+      "file": "images/mounts-accessories/ubiquiti/ubiquiti-uacc-pro-ap-am.png",
+      "image_type": "photo",
+      "source_page_url": "https://store.ui.com/us/en/products/uacc-pro-ap-am",
+      "source_detail": "UniFi Store product gallery image (mount without AP)",
+      "retrieved": "2026-12-02"
     },
     {
       "mount_id": "ubiquiti-uacc-u7-pro-wall-fm",
@@ -791,6 +966,24 @@
       "source_page_url": "https://store.ui.com/us/en/products/uacc-u7-pro-wall-ts",
       "source_detail": "Ubiquiti Store product page : official PNG render",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "ubiquiti-uacc-u7-pro-xg-wall-fm",
+      "vendor": "Ubiquiti",
+      "file": "images/mounts-accessories/ubiquiti/ubiquiti-uacc-u7-pro-xg-wall-fm.png",
+      "image_type": "photo",
+      "source_page_url": "https://store.ui.com/us/en/products/uacc-u7-pro-xg-wall-fm",
+      "source_detail": "UniFi Store product gallery image (flush mount frame without AP)",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "mount_id": "ubiquiti-uacc-u7-pro-xg-wall-ts",
+      "vendor": "Ubiquiti",
+      "file": "images/mounts-accessories/ubiquiti/ubiquiti-uacc-u7-pro-xg-wall-ts.png",
+      "image_type": "photo",
+      "source_page_url": "https://store.ui.com/us/en/products/uacc-u7-pro-xg-wall-ts",
+      "source_detail": "UniFi Store product image",
+      "retrieved": "2026-12-02"
     }
   ],
   "missing_ids": [
