@@ -4422,13 +4422,14 @@
     },
     "form_factor": "Indoor",
     "radios_iot_features": [
-      "BLE 5.3",
-      "UWB",
-      "GNSS/GPS (L1/L5)",
+      "BLE 5.3 (upgradable to BLE 6)",
+      "Dedicated IoT radio",
       "AI/ML-driven scan radio",
-      "Dedicated IoT radio"
+      "GNSS/GPS (L1/L5)",
+      "Ultra-Wideband (UWB)",
+      "Accelerometer"
     ],
-    "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/wireless-9178-series-access-point-ds.html",
+    "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9178-series-access-points-ds.html",
     "image_url": "images/cisco/cisco-cw9178i.png",
     "dimensions": "25.1 x 25.1 x 5.1 cm (9.9 x 9.9 x 2.0 in)",
     "weight": "1.87 kg (4.1 lb)",
@@ -6205,11 +6206,12 @@
     },
     "form_factor": "Indoor",
     "radios_iot_features": [
-      "BLE 5.3",
-      "UWB",
-      "GNSS/GPS (L1/L5)",
+      "BLE 5.3 (upgradable to BLE 6)",
+      "Dedicated IoT radio",
       "AI/ML-driven scan radio",
-      "Dedicated IoT radio"
+      "GNSS/GPS (L1/L5)",
+      "Ultra-Wideband (UWB)",
+      "Accelerometer"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9178I_Datasheet",
     "image_url": "images/cisco/cisco-cw9178i.png",
@@ -6233,7 +6235,13 @@
         "qty": 5
       }
     ],
-    "in_box_source": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9178I_Installation_Guide"
+    "in_box_source": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9178I_Installation_Guide",
+    "supplemental_sources": [
+      {
+        "field": "radios_iot_features",
+        "url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9178-series-access-points-ds.html"
+      }
+    ]
   },
   {
     "vendor": "Cisco Meraki",
