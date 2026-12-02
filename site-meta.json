@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-02",
+   "pr": 131,
+   "title": "Add GoatCounter page, device and section counting"
+  },
+  {
+   "date": "2026-12-02",
    "pr": 130,
    "title": "Add verified mounting accessory images"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 104,
    "title": "Link external-antenna APs to the AntennaComparison Finder"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 103,
-   "title": "Short detail URLs via sessionStorage Back"
   }
  ]
 }
