@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "entries": {
   "allied-telesis-tq6403-gen2": "2026-12-01",
   "allied-telesis-tq6702e-gen2": "2026-11-18",
@@ -111,7 +111,7 @@
   "cisco-catalyst-9166d1": "2026-11-18",
   "cisco-catalyst-9166i": "2026-11-18",
   "cisco-iw9167e": "2026-11-24",
-  "cisco-cw9178i": "2026-11-30",
+  "cisco-cw9178i": "2026-12-02",
   "cisco-9105axi": "2026-11-30",
   "cisco-9105axw": "2026-11-30",
   "cisco-9115axi": "2026-11-30",
@@ -152,7 +152,7 @@
   "cisco-meraki-cw9177e": "2026-11-18",
   "cisco-meraki-cw9177i": "2026-11-18",
   "cisco-meraki-cw9179f": "2026-11-18",
-  "cisco-meraki-cw9178i": "2026-11-18",
+  "cisco-meraki-cw9178i": "2026-12-02",
   "cisco-meraki-cw9162i": "2026-11-30",
   "cisco-meraki-cw9164i": "2026-11-30",
   "cisco-meraki-cw9166i": "2026-11-30",
@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-01",
+   "pr": 129,
+   "title": "Fix CW9178I radios/IoT features: add accelerometer"
+  },
+  {
+   "date": "2026-12-01",
    "pr": 128,
    "title": "Add five APs from discovery, mounts, and end-of-sale updates"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-22",
    "pr": 101,
    "title": "Enrich AP RF export completeness (genders + topology)"
-  },
-  {
-   "date": "2026-11-22",
-   "pr": 100,
-   "title": "Add versioned AP RF connector topology export (v1)"
   }
  ]
 }
