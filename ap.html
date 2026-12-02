@@ -18,6 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
   <link rel="stylesheet" href="style.css?v=16" />
+  <script src="usage.js?v=1" data-site="ap" data-page="detail"></script>
+  <script data-goatcounter="https://apcomparison.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
   <header class="site-header" data-page="detail"></header>
@@ -472,6 +474,21 @@
       ) || null;
     }
 
+    // GoatCounter (usage.js): ap/<vendor-model> when the AP opens and
+    // ap/<vendor-model>/<section> when a section is expanded. No-op if blocked.
+    function trackAp(entry, section, label) {
+      if (!window.trackView) return;
+      const base = 'ap/' + window.slug(entry.vendor, entry.model);
+      const name = `${entry.vendor || ''} ${entry.model || ''}`.trim();
+      window.trackView(section ? `${base}/${section}` : base, label ? `${name} · ${label}` : name);
+    }
+
+    function trackOnExpand(detailsBox, entry, section, label) {
+      detailsBox.addEventListener('toggle', () => {
+        if (detailsBox.open) trackAp(entry, section, label);
+      });
+    }
+
     function renderMounting(detailsEl, entry, mounts, mountImages) {
       const slug = apSlug(entry);
       const hasBox = Object.prototype.hasOwnProperty.call(entry, 'in_box');
@@ -489,6 +506,7 @@
         boxHeading.addEventListener('mousedown', e => e.preventDefault());
         fillCollapseSummary(boxHeading, PACKAGE_ICON, 'In the Box', entry.in_box_condition || '', boxCount);
         box.appendChild(boxHeading);
+        trackOnExpand(box, entry, 'in-the-box', 'In the Box');
         const block = document.createElement('div');
         block.className = 'spec-block';
         if (boxItems.length === 0) {
@@ -541,6 +559,7 @@
       mountsHeading.addEventListener('mousedown', e => e.preventDefault());
       fillCollapseSummary(mountsHeading, WRENCH_ICON, 'Orderable Mounts', '', `${compatible.length} ${compatible.length === 1 ? 'part' : 'parts'}`);
       mountsSection.appendChild(mountsHeading);
+      trackOnExpand(mountsSection, entry, 'mounts', 'Orderable Mounts');
       const block = document.createElement('div');
       block.className = 'spec-block';
       const list = document.createElement('ul');
@@ -626,6 +645,7 @@
         const titleText = `${entry.vendor || ''} ${entry.model || ''}`.trim() || 'AP Details';
         titleHeaderEl.textContent = titleText;
         document.title = `${titleText} | Enterprise AP Comparison Database`;
+        trackAp(entry);
         subtitleEl.textContent = normalizeString(entry.wifi_gen_radios);
 
         // Add End of Sale alert banner if applicable
