@@ -8168,5 +8168,109 @@
       }
     ],
     "notes": "\"The AP-600H-MNT2 mount kit is for securing a supported access point to a dual-gang wall box.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, four #6-32 x 1 Phillips screws, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw."
+  },
+  {
+    "id": "aruba-ap-600h-mnt1",
+    "part_numbers": [
+      {
+        "vendor": "Aruba",
+        "part_number": "AP-600H-MNT1"
+      }
+    ],
+    "name": "Single-gang wall box mount kit",
+    "mount_type": [
+      "wall"
+    ],
+    "compatible_aps": [
+      "aruba-ap-605h"
+    ],
+    "sources": [
+      {
+        "url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/ap-600h-mnt1/AP-600H-MNT1.pdf",
+        "doc": "AP-600H-MNT1 Mount Kit Installation Guide",
+        "aps": [
+          "aruba-ap-605h"
+        ]
+      }
+    ],
+    "notes": "\"The AP-600H-MNT1 mount kit is for securing a supported access point to a single-gang wall box or a flat surface.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, two #6-32 x 1 Phillips screws, two wood screws, two plastic anchors, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw."
+  },
+  {
+    "id": "cisco-meraki-ma-mnt-mr-14",
+    "part_numbers": [
+      {
+        "vendor": "Cisco Meraki",
+        "part_number": "MA-MNT-MR-14"
+      }
+    ],
+    "name": "Mounting Kit for MR55 and MR56",
+    "mount_type": [
+      "ceiling_tbar",
+      "wall"
+    ],
+    "rail_width": [
+      "9/16 in",
+      "15/16 in",
+      "1 ½ in"
+    ],
+    "rail_style": [
+      "flush",
+      "recessed"
+    ],
+    "compatible_aps": [
+      "cisco-meraki-mr55",
+      "cisco-meraki-mr56"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "doc": "Meraki MR Accessories",
+        "aps": [
+          "cisco-meraki-mr55",
+          "cisco-meraki-mr56"
+        ]
+      }
+    ],
+    "notes": "\"Can be used to mount to most 9/16 in, 15/16 in, or 1 1/2 in T-rails.\" Contains a replacement mount plate, drop ceiling clips, security screw tool, flush and recessed T-rail screws, two rubber spacers, four wall screws and anchors, and security screws. Meraki publishes the same image file for MA-MNT-MR-14 and MA-MNT-MR-15 (identical 774x350 PNG originals), each captioned with its own SKU; the listed contents of the two kits are also identical."
+  },
+  {
+    "id": "cisco-meraki-ma-mnt-mr-15",
+    "part_numbers": [
+      {
+        "vendor": "Cisco Meraki",
+        "part_number": "MA-MNT-MR-15"
+      }
+    ],
+    "name": "Mounting Kit for MR44, MR45, MR46",
+    "mount_type": [
+      "ceiling_tbar",
+      "wall"
+    ],
+    "rail_width": [
+      "9/16 in",
+      "15/16 in",
+      "1 ½ in"
+    ],
+    "rail_style": [
+      "flush",
+      "recessed"
+    ],
+    "compatible_aps": [
+      "cisco-meraki-mr44",
+      "cisco-meraki-mr45",
+      "cisco-meraki-mr46"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "doc": "Meraki MR Accessories",
+        "aps": [
+          "cisco-meraki-mr44",
+          "cisco-meraki-mr45",
+          "cisco-meraki-mr46"
+        ]
+      }
+    ],
+    "notes": "\"This kit provides mounting accessories and hardware for Cisco Meraki MR44, MR45, and MR46 access points. Can be used to mount to most 9/16 in, 15/16 in, or 1 1/2 in T-rails.\" Contains a replacement mount plate, drop ceiling clips, security screw tool, flush and recessed T-rail screws, two rubber spacers, four wall screws and anchors, and security screws. Meraki publishes the same image file for MA-MNT-MR-14 and MA-MNT-MR-15 (identical 774x350 PNG originals), each captioned with its own SKU; the listed contents of the two kits are also identical."
   }
 ]
