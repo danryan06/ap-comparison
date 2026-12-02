@@ -1,8 +1,8 @@
 {
-  "total_mounts": 149,
-  "with_images": 104,
+  "total_mounts": 150,
+  "with_images": 105,
   "photos": 50,
-  "drawings": 54,
+  "drawings": 55,
   "missing": 45,
   "retrieved": "2026-11-25",
   "sourcing_rule": "Vendor-hosted product pages, datasheets, install guides, or ordering guides only (vendor domains/CDNs).",
@@ -123,6 +123,16 @@
       "source_page_url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/AP-270-MNT-V2/AP-270-MNT-V2_Install_Guide.pdf",
       "source_detail": "AP-270-MNT-V2 Mount Kit Installation Guide, Figure 1: Attaching the Mounting Bracket to a Wall; 300 dpi page render crop",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "aruba-ap-600h-mnt2",
+      "vendor": "Aruba",
+      "file": "images/mounts-accessories/aruba/aruba-ap-600h-mnt2.png",
+      "image_type": "drawing",
+      "source_page_url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/ap-600h-mnt2/AP-600H-MNT2.pdf",
+      "source_detail": "AP-600H-MNT2 Mount Kit Installation Guide, Edition 2 (December 2023), p3 Figure 2, Attaching Mount Bracket to Dual-gang Wall Box",
+      "retrieved": "2026-12-02",
+      "caption_note": "shows the bracket being fastened to a dual-gang wall box"
     },
     {
       "mount_id": "aruba-ap-mnt-a",

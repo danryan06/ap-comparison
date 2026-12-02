@@ -8142,5 +8142,31 @@
       }
     ],
     "notes": "\"Flush mount accessory for U7 Pro XG Wall access points.\" Separate part from UACC-U7-Pro-Wall-FM."
+  },
+  {
+    "id": "aruba-ap-600h-mnt2",
+    "part_numbers": [
+      {
+        "vendor": "Aruba",
+        "part_number": "AP-600H-MNT2"
+      }
+    ],
+    "name": "Dual-gang wall box mount kit",
+    "mount_type": [
+      "wall"
+    ],
+    "compatible_aps": [
+      "aruba-ap-605h"
+    ],
+    "sources": [
+      {
+        "url": "https://arubanetworking.hpe.com/techdocs/hardware/accessories/ap-600h-mnt2/AP-600H-MNT2.pdf",
+        "doc": "AP-600H-MNT2 Mount Kit Installation Guide",
+        "aps": [
+          "aruba-ap-605h"
+        ]
+      }
+    ],
+    "notes": "\"The AP-600H-MNT2 mount kit is for securing a supported access point to a dual-gang wall box.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, four #6-32 x 1 Phillips screws, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw."
   }
 ]
