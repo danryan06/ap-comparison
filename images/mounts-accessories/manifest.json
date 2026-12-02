@@ -1,7 +1,7 @@
 {
-  "total_mounts": 150,
-  "with_images": 105,
-  "photos": 51,
+  "total_mounts": 149,
+  "with_images": 104,
+  "photos": 50,
   "drawings": 54,
   "missing": 45,
   "retrieved": "2026-11-25",
@@ -882,15 +882,6 @@
       "image_type": "photo",
       "source_page_url": "https://store.ui.com/us/en/products/flexhd-cm-3",
       "source_detail": "UniFi Store product gallery image (mount parts without AP)",
-      "retrieved": "2026-12-02"
-    },
-    {
-      "mount_id": "ubiquiti-nanohd-rcm-3",
-      "vendor": "Ubiquiti",
-      "file": "images/mounts-accessories/ubiquiti/ubiquiti-nanohd-rcm-3.png",
-      "image_type": "photo",
-      "source_page_url": "https://store.ui.com/us/en/products/nanohd-rcm-3",
-      "source_detail": "UniFi Store product image",
       "retrieved": "2026-12-02"
     },
     {

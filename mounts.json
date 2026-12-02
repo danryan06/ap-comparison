@@ -7734,26 +7734,34 @@
       "recessed"
     ],
     "compatible_aps": [
+      "cisco-meraki-mr28",
       "cisco-meraki-mr36",
       "cisco-meraki-mr44",
+      "cisco-meraki-mr45",
       "cisco-meraki-mr46",
       "cisco-meraki-mr46e",
-      "cisco-meraki-mr56"
+      "cisco-meraki-mr55",
+      "cisco-meraki-mr56",
+      "cisco-meraki-mr57"
     ],
     "sources": [
       {
         "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
         "doc": "Meraki MR Accessories",
         "aps": [
+          "cisco-meraki-mr28",
           "cisco-meraki-mr36",
           "cisco-meraki-mr44",
+          "cisco-meraki-mr45",
           "cisco-meraki-mr46",
           "cisco-meraki-mr46e",
-          "cisco-meraki-mr56"
+          "cisco-meraki-mr55",
+          "cisco-meraki-mr56",
+          "cisco-meraki-mr57"
         ]
       }
     ],
-    "notes": "\"Includes two deep-drop ceiling clips and T-rail adapter for recessed T-rail and flush T-rail. Compatible with all Meraki MR indoor APs and MV12 and MV32 cameras.\" compatible_aps follows the Compatible With column (MR36, MR44, MR46, MR46E, MR56), not the family wording."
+    "notes": "\"Includes two deep-drop ceiling clips and T-rail adapter for recessed T-rail and flush T-rail. Compatible with all Meraki MR indoor APs and MV12 and MV32 cameras.\" Per the family rule, compatible_aps lists every MR indoor AP in ap_data.json (form factor Indoor). The Compatible With column itself prints MR36, MR44, MR46, MR46E, MR56. MR36H is not listed because ap_data.json classes it as a wall plate AP."
   },
   {
     "id": "cisco-meraki-ma-mnt-mr-17",
@@ -7868,7 +7876,6 @@
       "wall",
       "pole"
     ],
-    "environment": "outdoor",
     "compatible_aps": [
       "juniper-ap63",
       "juniper-ap63e",
@@ -8057,34 +8064,6 @@
       }
     ],
     "notes": "\"Retrofit mount for U6 Lite, U6+, and nanoHD.\" \"Allows installation over existing UniFi AP mounting brackets.\" Sold as a 3-pack. nanoHD is not in ap_data.json."
-  },
-  {
-    "id": "ubiquiti-nanohd-rcm-3",
-    "part_numbers": [
-      {
-        "vendor": "Ubiquiti",
-        "part_number": "nanoHD-RCM-3"
-      }
-    ],
-    "name": "Compact Flagship AP Recessed Ceiling Mount",
-    "mount_type": [
-      "hard_ceiling"
-    ],
-    "compatible_aps": [
-      "ubiquiti-u6-lite",
-      "ubiquiti-u6"
-    ],
-    "sources": [
-      {
-        "url": "https://store.ui.com/us/en/products/nanohd-rcm-3",
-        "doc": "UniFi Store: Compact Flagship AP Recessed Ceiling Mount",
-        "aps": [
-          "ubiquiti-u6-lite",
-          "ubiquiti-u6"
-        ]
-      }
-    ],
-    "notes": "\"Recessed ceiling mount for U6 Lite, U6+, AC Lite and nanoHD.\" \"Low-profile mounting option to sit discreetly within your ceiling.\" Sold as a 3-pack. The page does not name the ceiling material; hard_ceiling is the closest documented type. AC Lite and nanoHD are not in ap_data.json."
   },
   {
     "id": "ubiquiti-flexhd-cm-3",
