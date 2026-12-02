@@ -8157,7 +8157,8 @@
     ],
     "compatible_aps": [
       "aruba-ap-605h",
-      "aruba-ap-723h"
+      "aruba-ap-723h",
+      "juniper-ap-723h"
     ],
     "sources": [
       {
@@ -8171,11 +8172,12 @@
         "url": "https://networkingdocs.hpe.com/documentation/us/en/hardware/ap-mounting/ap-mounting.pdf",
         "doc": "Access Point Mounting Guide (Juniper Networks, hosted by HPE)",
         "aps": [
-          "aruba-ap-723h"
+          "aruba-ap-723h",
+          "juniper-ap-723h"
         ]
       }
     ],
-    "notes": "\"The AP-600H-MNT2 mount kit is for securing a supported access point to a dual-gang wall box.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, four #6-32 x 1 Phillips screws, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw. Access Point Mounting Guide p30 (PDF page 35), \"Mount an Access Point Using the AP-600H-MNT2 Bracket\": \"This topic is applicable to AP-723H access points (APs)\"; its mounting options table also lists AP-600H-MNT2 for \"AP-723H\" under double-gang junction box. That guide is Juniper's; juniper-ap-723h is the same hardware (shared datasheet) and is not listed here."
+    "notes": "\"The AP-600H-MNT2 mount kit is for securing a supported access point to a dual-gang wall box.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, four #6-32 x 1 Phillips screws, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw. Access Point Mounting Guide p30 (PDF page 35), \"Mount an Access Point Using the AP-600H-MNT2 Bracket\": \"This topic is applicable to AP-723H access points (APs)\"; its mounting options table also lists AP-600H-MNT2 for \"AP-723H\" under double-gang junction box. AP-723H is a dual-boot platform that runs under either Juniper Mist or HPE Aruba Networking management (one shared datasheet), so the bracket is listed on both aruba-ap-723h and juniper-ap-723h, the same way Cisco and Meraki twins are listed."
   },
   {
     "id": "aruba-ap-600h-mnt1",
@@ -8191,7 +8193,8 @@
     ],
     "compatible_aps": [
       "aruba-ap-605h",
-      "aruba-ap-723h"
+      "aruba-ap-723h",
+      "juniper-ap-723h"
     ],
     "sources": [
       {
@@ -8205,11 +8208,12 @@
         "url": "https://networkingdocs.hpe.com/documentation/us/en/hardware/ap-mounting/ap-mounting.pdf",
         "doc": "Access Point Mounting Guide (Juniper Networks, hosted by HPE)",
         "aps": [
-          "aruba-ap-723h"
+          "aruba-ap-723h",
+          "juniper-ap-723h"
         ]
       }
     ],
-    "notes": "\"The AP-600H-MNT1 mount kit is for securing a supported access point to a single-gang wall box or a flat surface.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, two #6-32 x 1 Phillips screws, two wood screws, two plastic anchors, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw. Access Point Mounting Guide p24 (PDF page 29), \"Mount an Access Point Using the AP-600H-MNT1 Bracket\": \"This topic is applicable to AP-723H access points (APs)\"; its mounting options table also lists AP-600H-MNT1 for \"AP-723H\" under single-gang junction box. That guide is Juniper's; juniper-ap-723h is the same hardware (shared datasheet) and is not listed here."
+    "notes": "\"The AP-600H-MNT1 mount kit is for securing a supported access point to a single-gang wall box or a flat surface.\" The guide names no model list; its screw note says the M2.5 x 14 T8H Torx screw \"is for the access point with long security screw hole, such as 600H series access points\" and the M2.5 x 6.5 screw is for \"500H series access points\". Per the family rule, compatible_aps lists the 600H series model in ap_data.json (AP-605H); no 500H model is in ap_data.json. Kit contents: mount bracket, two #6-32 x 1 Phillips screws, two wood screws, two plastic anchors, one M2.5 x 14 and one M2.5 x 6.5 T8H security Torx screw. Access Point Mounting Guide p24 (PDF page 29), \"Mount an Access Point Using the AP-600H-MNT1 Bracket\": \"This topic is applicable to AP-723H access points (APs)\"; its mounting options table also lists AP-600H-MNT1 for \"AP-723H\" under single-gang junction box. AP-723H is a dual-boot platform that runs under either Juniper Mist or HPE Aruba Networking management (one shared datasheet), so the bracket is listed on both aruba-ap-723h and juniper-ap-723h, the same way Cisco and Meraki twins are listed."
   },
   {
     "id": "cisco-meraki-ma-mnt-mr-14",
