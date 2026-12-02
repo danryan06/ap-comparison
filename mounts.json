@@ -7632,5 +7632,536 @@
       }
     ],
     "notes": "Datasheets list \"AT-BRKT-CONV-AP1 Replacement bracket converter\" under Related Products. The converter's own installation guide (613-002987 Rev. A, 2021) says it adapts an existing Cisco AIR-AP-BRACKET-1 / AIR-AP-BRACKET-2 or Fortinet 650-00234 bracket to fit a TQ Series AP; its model list (TQ1402, TQm1402, TQ5403, TQm5403, TQ6602) predates the GEN2 models. Bracket-to-bracket, so no surface type."
+  },
+  {
+    "id": "cisco-air-mnt-vert2",
+    "part_numbers": [
+      {
+        "vendor": "Cisco",
+        "part_number": "AIR-MNT-VERT2="
+      }
+    ],
+    "name": "Vertical mount with DC adapter",
+    "mount_type": [
+      "wall",
+      "pole"
+    ],
+    "compatible_aps": [
+      "cisco-9124axd",
+      "cisco-9124axe"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+        "doc": "Catalyst 9124AX Series Outdoor AP Hardware Installation Guide",
+        "aps": [
+          "cisco-9124axd",
+          "cisco-9124axe"
+        ]
+      }
+    ],
+    "notes": "Kit table: \"Fixed mounting kit, allowing mounting of both AP and power supply, for vertical mounting on wall and for pole of diameter 2 to 5 inch (51 to 127 mm).\" The same table marks 9124AXI N, 9124AXD Y, 9124AXE Y."
+  },
+  {
+    "id": "cisco-air-mnt-horz1",
+    "part_numbers": [
+      {
+        "vendor": "Cisco",
+        "part_number": "AIR-MNT-HORZ1="
+      }
+    ],
+    "name": "Horizontal mount",
+    "mount_type": [
+      "wall",
+      "pole"
+    ],
+    "compatible_aps": [
+      "cisco-9124axi",
+      "cisco-9124axe"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+        "doc": "Catalyst 9124AX Series Outdoor AP Hardware Installation Guide",
+        "aps": [
+          "cisco-9124axi",
+          "cisco-9124axe"
+        ]
+      }
+    ],
+    "notes": "Mounting brackets table: \"Horizontal mount to a wall or 2 to 5 inch (51 to 127 mm) diameter pole.\" Kit table marks 9124AXI Y, 9124AXD N, 9124AXE Y. Kit contents include an L-bracket, solar shield and two band clamps. AIR-ACC-PS-MNT1 is an optional add-on for a DC power supply."
+  },
+  {
+    "id": "cisco-air-mnt-strand1",
+    "part_numbers": [
+      {
+        "vendor": "Cisco",
+        "part_number": "AIR-MNT-STRAND1="
+      }
+    ],
+    "name": "Cable strand horizontal mount",
+    "mount_type": [
+      "strand"
+    ],
+    "compatible_aps": [
+      "cisco-9124axi"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/9124ax/install-guide/b-hig-9124ax/installation-overview.html",
+        "doc": "Catalyst 9124AX Series Outdoor AP Hardware Installation Guide",
+        "aps": [
+          "cisco-9124axi"
+        ]
+      }
+    ],
+    "notes": "Kit table marks 9124AXI Y, 9124AXD N, 9124AXE N. \"The SMK can accommodate a 2 to 3-inch (51 to 76-mm) cable bundle between the support cable strand and the AP's back surface. The SMK can also accommodate up to 10 degrees of strand or cable droop.\""
+  },
+  {
+    "id": "cisco-meraki-ma-mnt-clg-1",
+    "part_numbers": [
+      {
+        "vendor": "Cisco Meraki",
+        "part_number": "MA-MNT-CLG-1"
+      }
+    ],
+    "name": "T-rail Mount Kit",
+    "mount_type": [
+      "ceiling_tbar"
+    ],
+    "rail_style": [
+      "flush",
+      "recessed"
+    ],
+    "compatible_aps": [
+      "cisco-meraki-mr36",
+      "cisco-meraki-mr44",
+      "cisco-meraki-mr46",
+      "cisco-meraki-mr46e",
+      "cisco-meraki-mr56"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "doc": "Meraki MR Accessories",
+        "aps": [
+          "cisco-meraki-mr36",
+          "cisco-meraki-mr44",
+          "cisco-meraki-mr46",
+          "cisco-meraki-mr46e",
+          "cisco-meraki-mr56"
+        ]
+      }
+    ],
+    "notes": "\"Includes two deep-drop ceiling clips and T-rail adapter for recessed T-rail and flush T-rail. Compatible with all Meraki MR indoor APs and MV12 and MV32 cameras.\" compatible_aps follows the Compatible With column (MR36, MR44, MR46, MR46E, MR56), not the family wording."
+  },
+  {
+    "id": "cisco-meraki-ma-mnt-mr-17",
+    "part_numbers": [
+      {
+        "vendor": "Cisco Meraki",
+        "part_number": "MA-MNT-MR-17"
+      }
+    ],
+    "name": "Mounting Kit for MR36",
+    "mount_type": [
+      "ceiling_tbar",
+      "wall"
+    ],
+    "rail_width": [
+      "9/16 in",
+      "15/16 in",
+      "1 ½ in"
+    ],
+    "rail_style": [
+      "flush",
+      "recessed"
+    ],
+    "compatible_aps": [
+      "cisco-meraki-mr36"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "doc": "Meraki MR Accessories",
+        "aps": [
+          "cisco-meraki-mr36"
+        ]
+      }
+    ],
+    "notes": "\"Can be used to mount to most 9/16 in, 15/16 in, or 1 1/2 in T-rails.\" Contains a replacement mount plate, drop ceiling clips, security screw tool, flush and recessed T-rail screws, two rubber spacers, four wall screws and anchors, and security screws."
+  },
+  {
+    "id": "cisco-meraki-ma-umnt-mr-a3",
+    "part_numbers": [
+      {
+        "vendor": "Cisco Meraki",
+        "part_number": "MA-UMNT-MR-A3"
+      }
+    ],
+    "name": "Aruba Universal Mounting Adapter",
+    "mount_type": [
+      "adapter"
+    ],
+    "compatible_aps": [
+      "cisco-meraki-mr36",
+      "cisco-meraki-mr44",
+      "cisco-meraki-mr45",
+      "cisco-meraki-mr46",
+      "cisco-meraki-mr46e",
+      "cisco-meraki-mr55",
+      "cisco-meraki-mr56"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "doc": "Meraki MR Accessories",
+        "aps": [
+          "cisco-meraki-mr36",
+          "cisco-meraki-mr44",
+          "cisco-meraki-mr45",
+          "cisco-meraki-mr46",
+          "cisco-meraki-mr46e",
+          "cisco-meraki-mr55",
+          "cisco-meraki-mr56"
+        ]
+      }
+    ],
+    "notes": "\"Designed to simplify the transition from Aruba access points to Cisco Meraki access points. Can be attached directly to the Aruba universal bracket.\" Compatible With also lists MR33, MR42/E and MR52, which are not in ap_data.json."
+  },
+  {
+    "id": "juniper-apbr-wp1",
+    "part_numbers": [
+      {
+        "vendor": "Juniper",
+        "part_number": "APBR-WP1"
+      }
+    ],
+    "name": "Wall plate bracket for AP12",
+    "mount_type": [
+      "wall"
+    ],
+    "compatible_aps": [
+      "juniper-ap12"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mist.com/wp-content/uploads/mist-ap-bracket-guide.pdf",
+        "doc": "Juniper Mist AP Mounting Accessories datasheet",
+        "aps": [
+          "juniper-ap12"
+        ]
+      }
+    ],
+    "notes": "Datasheet: \"APBR-WP1 Wall Plate Bracket for AP12\", listed under \"Mounting Brackets, Compatible with AP12\"."
+  },
+  {
+    "id": "juniper-apoutbr-fm",
+    "part_numbers": [
+      {
+        "vendor": "Juniper",
+        "part_number": "APOUTBR-FM"
+      }
+    ],
+    "name": "Flush mount bracket for outdoor AP",
+    "mount_type": [
+      "wall",
+      "pole"
+    ],
+    "environment": "outdoor",
+    "compatible_aps": [
+      "juniper-ap63",
+      "juniper-ap63e",
+      "juniper-ap64"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mist.com/wp-content/uploads/mist-ap-bracket-guide.pdf",
+        "doc": "Juniper Mist AP Mounting Accessories datasheet",
+        "aps": [
+          "juniper-ap63",
+          "juniper-ap63e"
+        ]
+      },
+      {
+        "url": "https://networkingdocs.hpe.com/documentation/us/en/hardware/ap64/ap64.pdf",
+        "doc": "AP64 Hardware Installation Guide",
+        "aps": [
+          "juniper-ap64"
+        ]
+      }
+    ],
+    "notes": "Mounting Accessories datasheet: \"Compatible with Outdoor AP63(E) and AP61(E)\"; AP61 is not in ap_data.json. AP64 guide Table 2 lists APOUTBR-FM \"Flush mount brackets\" and APOUTBR-FM2 \"(new)\", with procedures for wall and pole mounting using APOUTBR-FM and two hose clamps. Separate part from APOUTBR-FM2."
+  },
+  {
+    "id": "extreme-acc-mbo-kt-ax",
+    "part_numbers": [
+      {
+        "vendor": "Extreme",
+        "part_number": "ACC-MBO-KT-AX"
+      }
+    ],
+    "name": "Adapter bracket for outdoor access point tilt",
+    "mount_type": [
+      "adapter"
+    ],
+    "environment": "outdoor",
+    "compatible_aps": [
+      "extreme-ap460c",
+      "extreme-ap460s6c",
+      "extreme-ap460s12c"
+    ],
+    "sources": [
+      {
+        "url": "https://documentation.extremenetworks.com/wireless/Accessories_Guide/GUID-889A1282-34EE-4528-AFB8-B7FE53D00311.shtml",
+        "doc": "802.11ax and Cloud AP Accessories Guide, Outdoor Mounting Accessory Compatibility with Access Points",
+        "aps": [
+          "extreme-ap460c",
+          "extreme-ap460s6c",
+          "extreme-ap460s12c"
+        ]
+      }
+    ],
+    "notes": "Compatibility table ticks ACC-MBO-KT-AX for \"AP460C, AP460S6C, and AP460S12C\" only. Install guide: \"the ACC-MBO-KT-AX adapter is used in combination with the KT-147407-02 bracket wall and pole parts.\""
+  },
+  {
+    "id": "tp-link-apm-100",
+    "part_numbers": [
+      {
+        "vendor": "TP-Link",
+        "part_number": "APM-100"
+      }
+    ],
+    "name": "Omada Access Point Mount Accessory",
+    "mount_type": [
+      "articulating"
+    ],
+    "compatible_aps": [
+      "tp-link-omada-eap668-outdoor-hd"
+    ],
+    "sources": [
+      {
+        "url": "https://www.omadanetworks.com/en/business-networking/omada-accessory-ap-accessory/apm-100/",
+        "doc": "APM-100 product page",
+        "aps": [
+          "tp-link-omada-eap668-outdoor-hd"
+        ]
+      }
+    ],
+    "notes": "\"Enhances installation flexibility with ±45° vertical and ±45° horizontal adjustments.\" \"Designed for EAP668-Outdoor HD.\" The page does not name a mounting surface."
+  },
+  {
+    "id": "tp-link-apm-110",
+    "part_numbers": [
+      {
+        "vendor": "TP-Link",
+        "part_number": "APM-110"
+      }
+    ],
+    "name": "Omada Access Point Mount Accessory",
+    "mount_type": [
+      "articulating"
+    ],
+    "compatible_aps": [
+      "tp-link-omada-eap668-outdoor-hd"
+    ],
+    "sources": [
+      {
+        "url": "https://www.omadanetworks.com/en/business-networking/omada-accessory-ap-accessory/apm-110/",
+        "doc": "APM-110 product page",
+        "aps": [
+          "tp-link-omada-eap668-outdoor-hd"
+        ]
+      }
+    ],
+    "notes": "\"Enhances installation flexibility with ±90° vertical and ±45° horizontal adjustments.\" \"Designed for EAP668-Outdoor HD.\" The page does not name a mounting surface."
+  },
+  {
+    "id": "tp-link-apm-103",
+    "part_numbers": [
+      {
+        "vendor": "TP-Link",
+        "part_number": "APM-103"
+      }
+    ],
+    "name": "Omada Access Point Mount Accessory",
+    "mount_type": [
+      "articulating"
+    ],
+    "compatible_aps": [
+      "tp-link-omada-eap650-d30-outdoor",
+      "tp-link-omada-eap650-d120-outdoor"
+    ],
+    "sources": [
+      {
+        "url": "https://www.omadanetworks.com/us/business-networking/omada-accessory-ap-accessory/apm-103/",
+        "doc": "APM-103 product page",
+        "aps": [
+          "tp-link-omada-eap650-d30-outdoor",
+          "tp-link-omada-eap650-d120-outdoor"
+        ]
+      }
+    ],
+    "notes": "\"Enhances installation flexibility with ±45° vertical and ±45° horizontal adjustments. Designed for EAP650 D30-Outdoor and EAP650 D120-Outdoor.\" Package includes screws. The page does not name a mounting surface."
+  },
+  {
+    "id": "ubiquiti-uacc-pro-ap-am",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "UACC-Pro-AP-AM"
+      }
+    ],
+    "name": "Access Point Pro Arm Mount",
+    "mount_type": [
+      "wall"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u6-pro"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/uacc-pro-ap-am",
+        "doc": "UniFi Store: Access Point Pro Arm Mount",
+        "aps": [
+          "ubiquiti-u6-pro"
+        ]
+      }
+    ],
+    "notes": "\"Wall mount for U6 Pro and AC Pro.\" \"Allows to mount a Pro AP to the wall instead of the ceiling.\" AC Pro is not in ap_data.json."
+  },
+  {
+    "id": "ubiquiti-nanohd-retrofit-3",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "nanoHD-RetroFit-3"
+      }
+    ],
+    "name": "Compact Flagship AP Retrofit Mount",
+    "mount_type": [
+      "adapter"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u6-lite",
+      "ubiquiti-u6"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/nanohd-retrofit-3",
+        "doc": "UniFi Store: Compact Flagship AP Retrofit Mount",
+        "aps": [
+          "ubiquiti-u6-lite",
+          "ubiquiti-u6"
+        ]
+      }
+    ],
+    "notes": "\"Retrofit mount for U6 Lite, U6+, and nanoHD.\" \"Allows installation over existing UniFi AP mounting brackets.\" Sold as a 3-pack. nanoHD is not in ap_data.json."
+  },
+  {
+    "id": "ubiquiti-nanohd-rcm-3",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "nanoHD-RCM-3"
+      }
+    ],
+    "name": "Compact Flagship AP Recessed Ceiling Mount",
+    "mount_type": [
+      "hard_ceiling"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u6-lite",
+      "ubiquiti-u6"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/nanohd-rcm-3",
+        "doc": "UniFi Store: Compact Flagship AP Recessed Ceiling Mount",
+        "aps": [
+          "ubiquiti-u6-lite",
+          "ubiquiti-u6"
+        ]
+      }
+    ],
+    "notes": "\"Recessed ceiling mount for U6 Lite, U6+, AC Lite and nanoHD.\" \"Low-profile mounting option to sit discreetly within your ceiling.\" Sold as a 3-pack. The page does not name the ceiling material; hard_ceiling is the closest documented type. AC Lite and nanoHD are not in ap_data.json."
+  },
+  {
+    "id": "ubiquiti-flexhd-cm-3",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "FlexHD-CM-3"
+      }
+    ],
+    "name": "Mesh AP In-Ceiling Mount",
+    "mount_type": [
+      "hard_ceiling"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u6-mesh"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/flexhd-cm-3",
+        "doc": "UniFi Store: Mesh AP In-Ceiling Mount",
+        "aps": [
+          "ubiquiti-u6-mesh"
+        ]
+      }
+    ],
+    "notes": "\"Recessed ceiling mount for U6 Mesh and FlexHD.\" \"Mounts to a drop ceiling tile, drywall ceiling, or solid ceiling.\" Requires a 2 1/8 in (54 mm) cut-out. Sold as a 3-pack. FlexHD is not in ap_data.json."
+  },
+  {
+    "id": "ubiquiti-uacc-u7-pro-xg-wall-ts",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "UACC-U7-Pro-XG-Wall-TS"
+      }
+    ],
+    "name": "U7 Pro XG Wall Table Stand",
+    "mount_type": [
+      "desk"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u7-pro-xg-wall"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/uacc-u7-pro-xg-wall-ts",
+        "doc": "UniFi Store: U7 Pro XG Wall Table Stand",
+        "aps": [
+          "ubiquiti-u7-pro-xg-wall"
+        ]
+      }
+    ],
+    "notes": "\"Table stand accessory for U7 Pro XG Wall access points.\" Separate part from UACC-U7-Pro-Wall-TS."
+  },
+  {
+    "id": "ubiquiti-uacc-u7-pro-xg-wall-fm",
+    "part_numbers": [
+      {
+        "vendor": "Ubiquiti",
+        "part_number": "UACC-U7-Pro-XG-Wall-FM"
+      }
+    ],
+    "name": "U7 Pro XG Wall Flush Mount",
+    "mount_type": [
+      "wall"
+    ],
+    "compatible_aps": [
+      "ubiquiti-u7-pro-xg-wall"
+    ],
+    "sources": [
+      {
+        "url": "https://store.ui.com/us/en/products/uacc-u7-pro-xg-wall-fm",
+        "doc": "UniFi Store: U7 Pro XG Wall Flush Mount",
+        "aps": [
+          "ubiquiti-u7-pro-xg-wall"
+        ]
+      }
+    ],
+    "notes": "\"Flush mount accessory for U7 Pro XG Wall access points.\" Separate part from UACC-U7-Pro-Wall-FM."
   }
 ]
