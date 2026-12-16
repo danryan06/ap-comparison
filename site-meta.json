@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-16",
  "entries": {
   "allied-telesis-tq6403-gen2": "2026-12-01",
   "allied-telesis-tq6702e-gen2": "2026-11-18",
@@ -379,6 +379,11 @@
  },
  "changes": [
   {
+   "date": "2026-12-16",
+   "pr": 132,
+   "title": "Add CW9177 install guide drawings for six Cisco mounts"
+  },
+  {
    "date": "2026-12-02",
    "pr": 131,
    "title": "Add GoatCounter page, device and section counting"
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 105,
    "title": "Remove dead CSS and JS, share one slugify"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 104,
-   "title": "Link external-antenna APs to the AntennaComparison Finder"
   }
  ]
 }
