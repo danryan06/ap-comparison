@@ -629,7 +629,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GqkiqrRLY89tMPhSJ7V7YA%3D%3D&fcc_id=TOR-C460",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -667,23 +668,13 @@
       }
     ],
     "in_box_source": "https://www.arista.com/en/qsg-wap-c460e/wap-c460e-package-content",
-    "regulatory_6ghz": {
-      "us": [
-        {
-          "fcc_id": "TOR-C460",
-          "equipment_classes": [
-            "6ID",
-            "6SD",
-            "6PP"
-          ],
-          "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GqkiqrRLY89tMPhSJ7V7YA%3D%3D&fcc_id=TOR-C460",
-          "checked": "2026-12-16"
-        }
-      ]
-    },
     "regulatory_6ghz_notes": [
       {
-        "note": "Arista C-460E datasheet: The C-460E is a Standard Power access point which supports Automated Frequency Coordination (AFC) for operating in the 6 GHz band.",
+        "note": "FCC ID TOR-C460 Class II Permissive Change dated 09/23/2024: \"Adds a new model (C-460E) with external antennas. Disables U-NII Bands 2A, 2C and 5 \u2013 8 via software.\" U-NII-5 through 8 is the entire 6 GHz band. Later TOR-C460 grants reviewed on apps.fcc.gov (including 11/13/2024 6SD and 02/20/2025 6ID/6PP, the latter naming Model TOR-C460 for an alternative FEM) do not re-enable U-NII-5\u20138 for the C-460E. No 6 GHz equipment classes are recorded for C-460E.",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=zL3i5CbbIrDmsPEYDkc%2Bhg%3D%3D&fcc_id=TOR-C460"
+      },
+      {
+        "note": "Arista C-460E datasheet still markets Standard Power / AFC for 6 GHz; that conflicts with the TOR-C460 permissive-change grant note above.",
         "source_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460E-Datasheet.pdf"
       }
     ]
@@ -734,7 +725,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=45Jjj1sAfdCGP8%2BKWIEV2Q%3D%3D&fcc_id=TOR-O405",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -768,10 +760,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=45Jjj1sAfdCGP8%2BKWIEV2Q%3D%3D&fcc_id=TOR-O405",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model O-405E is recorded under shared FCC ID TOR-O405. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=45Jjj1sAfdCGP8%2BKWIEV2Q%3D%3D&fcc_id=TOR-O405"
+      }
+    ]
   },
   {
     "vendor": "Arista",
@@ -824,7 +823,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=kuHQ0hwRBhmXaIBpL783ag%3D%3D&fcc_id=TOR-O435",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -880,10 +880,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=kuHQ0hwRBhmXaIBpL783ag%3D%3D&fcc_id=TOR-O435",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model O-435E is recorded under shared FCC ID TOR-O435. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=kuHQ0hwRBhmXaIBpL783ag%3D%3D&fcc_id=TOR-O435"
+      }
+    ]
   },
   {
     "vendor": "Arista",
@@ -2274,10 +2281,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP-675 is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2338,10 +2352,21 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
+        "note": "Model AP-675EX is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2395,10 +2420,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP-677 is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2459,10 +2491,21 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
+        "note": "Model AP-677EX is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2516,10 +2559,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP-679 is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2580,10 +2630,21 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
+        "note": "Model AP-679EX is recorded under shared FCC ID Q9DAPEX0674579. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -2775,7 +2836,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o%2B2%2F3LmbNEkxNg1sCghdww%3D%3D&fcc_id=Q9DAPEX0765",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -2839,10 +2901,21 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o%2B2%2F3LmbNEkxNg1sCghdww%3D%3D&fcc_id=Q9DAPEX0765",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0765 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
+        "note": "Model AP-765EX is recorded under shared FCC ID Q9DAPEX0765. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o%2B2%2F3LmbNEkxNg1sCghdww%3D%3D&fcc_id=Q9DAPEX0765"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -3550,7 +3623,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -3644,10 +3718,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP-723H is recorded under shared FCC ID Q9DAPINH723725. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725"
+      }
+    ]
   },
   {
     "vendor": "Aruba",
@@ -3687,10 +3768,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP-725H is recorded under shared FCC ID Q9DAPINH723725. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725"
+      }
+    ]
   },
   {
     "vendor": "Cambium",
@@ -4285,7 +4373,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=m%2FjtnL2%2F7GgfRZcP4wyjHQ%3D%3D&fcc_id=UDX-600219010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4358,7 +4447,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=yoLpCHxy4XyeSyYtxxgokw%3D%3D&fcc_id=UDX-600215010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4414,7 +4504,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=tjFOeweXNOHsrSjU3agMsQ%3D%3D&fcc_id=UDX-600214010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4479,7 +4570,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=F9I8jR97ojJ2fo%2Fm7yStuw%3D%3D&fcc_id=UDX-600218010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4538,7 +4630,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IFYE9RcggCoy6Y7tLW%2FBsg%3D%3D&fcc_id=UDX-600218020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4606,7 +4699,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4669,7 +4763,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4752,7 +4847,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4825,7 +4921,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vaiHg1oOQkbo9G1AjGcfnw%3D%3D&fcc_id=UDX-CW9177E",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4903,7 +5000,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -4978,7 +5076,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=y5j5Cc68bdPBz%2BfEbdo2Iw%3D%3D&fcc_id=UDX-600216010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         },
         {
           "fcc_id": "UDX-600216020",
@@ -4986,7 +5085,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=BBavZZHedhslBh7jd1L5Vw%3D%3D&fcc_id=UDX-600216020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5058,7 +5158,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=sMPt7FG19V2guW6DAhSVYQ%3D%3D&fcc_id=UDX-600191010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5110,7 +5211,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         },
         {
           "fcc_id": "LDK-9160S2875",
@@ -5119,7 +5221,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=a6jfm4h3%2BHSIdaDBAFd58Q%3D%3D&fcc_id=LDK-9160S2875",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5170,7 +5273,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=cKv8NhoRljX77Fr61ioeOA%3D%3D&fcc_id=LDK-9160S2579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5223,7 +5327,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5291,7 +5396,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vLlsOdnq%2BDfb8dCeYsDxew%3D%3D&fcc_id=LDKIW9167EH",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5341,7 +5447,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=ogtcxzp0%2F4b%2FH4XAh%2B%2BjcA%3D%3D&fcc_id=UDX-600200010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -5848,7 +5955,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=eO%2BTlGbnU2hGyB%2FLmhLi%2FQ%3D%3D&fcc_id=UDX-600155010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6077,7 +6185,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vLlsOdnq%2BDfb8dCeYsDxew%3D%3D&fcc_id=LDKIW9167EH",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6596,7 +6705,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=sMPt7FG19V2guW6DAhSVYQ%3D%3D&fcc_id=UDX-600191010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6656,7 +6766,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=m%2FjtnL2%2F7GgfRZcP4wyjHQ%3D%3D&fcc_id=UDX-600219010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6725,7 +6836,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=yoLpCHxy4XyeSyYtxxgokw%3D%3D&fcc_id=UDX-600215010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6787,7 +6899,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=tjFOeweXNOHsrSjU3agMsQ%3D%3D&fcc_id=UDX-600214010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6852,7 +6965,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=F9I8jR97ojJ2fo%2Fm7yStuw%3D%3D&fcc_id=UDX-600218010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6911,7 +7025,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IFYE9RcggCoy6Y7tLW%2FBsg%3D%3D&fcc_id=UDX-600218020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -6971,7 +7086,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7035,7 +7151,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7118,7 +7235,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7191,7 +7309,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vaiHg1oOQkbo9G1AjGcfnw%3D%3D&fcc_id=UDX-CW9177E",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7269,7 +7388,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7344,7 +7464,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=y5j5Cc68bdPBz%2BfEbdo2Iw%3D%3D&fcc_id=UDX-600216010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         },
         {
           "fcc_id": "UDX-600216020",
@@ -7352,7 +7473,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=BBavZZHedhslBh7jd1L5Vw%3D%3D&fcc_id=UDX-600216020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7422,7 +7544,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=ogtcxzp0%2F4b%2FH4XAh%2B%2BjcA%3D%3D&fcc_id=UDX-600200010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7473,7 +7596,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=eO%2BTlGbnU2hGyB%2FLmhLi%2FQ%3D%3D&fcc_id=UDX-600155010",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7524,7 +7648,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         },
         {
           "fcc_id": "LDK-9160S2875",
@@ -7533,7 +7658,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=a6jfm4h3%2BHSIdaDBAFd58Q%3D%3D&fcc_id=LDK-9160S2875",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7592,7 +7718,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7659,7 +7786,8 @@
             "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=cKv8NhoRljX77Fr61ioeOA%3D%3D&fcc_id=LDK-9160S2579",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7912,7 +8040,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=JZvMyq2ff9jnsR7F5pZ2yw%3D%3D&fcc_id=QXO-AP5022",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -7985,7 +8114,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=JZvMyq2ff9jnsR7F5pZ2yw%3D%3D&fcc_id=QXO-AP5022",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -8049,14 +8179,20 @@
         {
           "fcc_id": "QXO-AP5022",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=JZvMyq2ff9jnsR7F5pZ2yw%3D%3D&fcc_id=QXO-AP5022",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP5022 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      }
+    ]
   },
   {
     "vendor": "Extreme",
@@ -8116,7 +8252,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=N%2FjMG4EANoGi8n74s1acXA%3D%3D&fcc_id=QXO-AP4020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -8180,14 +8317,20 @@
         {
           "fcc_id": "QXO-AP4020",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=N%2FjMG4EANoGi8n74s1acXA%3D%3D&fcc_id=QXO-AP4020",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP4020 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      }
+    ]
   },
   {
     "vendor": "Extreme",
@@ -8343,7 +8486,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=NeQG1Xvd60WtmId6OebsuA%3D%3D&fcc_id=QXO-AP3000",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -8377,14 +8521,24 @@
         {
           "fcc_id": "QXO-AP3000",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=NeQG1Xvd60WtmId6OebsuA%3D%3D&fcc_id=QXO-AP3000",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP3000 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
+        "note": "Model AP3000X is recorded under shared FCC ID QXO-AP3000. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=NeQG1Xvd60WtmId6OebsuA%3D%3D&fcc_id=QXO-AP3000"
+      }
+    ]
   },
   {
     "vendor": "Extreme",
@@ -8920,10 +9074,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Grant note on FCC ID TVE-240602 may limit this filing: ms, including drones. Indoor use only. Class II Permissive Change: Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K. CC: This device is certified pursuant to two different Part 15 rules sections. EP: Output power is Effective Isotropic Radiated Power (EIRP) MO: This Multiple Input Multiple Output (MIMO) device was evaluated",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -8989,10 +9150,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Grant note on FCC ID TVE-240602 may limit this filing: ms, including drones. Indoor use only. Class II Permissive Change: Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K. CC: This device is certified pursuant to two different Part 15 rules sections. EP: Output power is Effective Isotropic Radiated Power (EIRP) MO: This Multiple Input Multiple Output (MIMO) device was evaluated",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -9152,10 +9320,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=dQGKQFp46Zxvq9cYwrFDcg%3D%3D&fcc_id=TVE-3918T05646",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model FAP-431G is recorded under shared FCC ID TVE-3918T05646. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=dQGKQFp46Zxvq9cYwrFDcg%3D%3D&fcc_id=TVE-3918T05646"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -9301,10 +9476,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=dQGKQFp46Zxvq9cYwrFDcg%3D%3D&fcc_id=TVE-3918T05646",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model FAP-433G is recorded under shared FCC ID TVE-3918T05646. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=dQGKQFp46Zxvq9cYwrFDcg%3D%3D&fcc_id=TVE-3918T05646"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -9364,7 +9546,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=abLbdEtnfM48umxQJ8H5yA%3D%3D&fcc_id=TVE-512178E8741",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -9432,7 +9615,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=abLbdEtnfM48umxQJ8H5yA%3D%3D&fcc_id=TVE-512178E8741",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -9770,10 +9954,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OhBbNaxE0QQPZkGz%2BqCH3A%3D%3D&fcc_id=TVE-3518T01236",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model FAP-231G is recorded under shared FCC ID TVE-3518T01236. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OhBbNaxE0QQPZkGz%2BqCH3A%3D%3D&fcc_id=TVE-3518T01236"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -9836,10 +10027,17 @@
             "6ID"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OhBbNaxE0QQPZkGz%2BqCH3A%3D%3D&fcc_id=TVE-3518T01236",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model FAP-233G is recorded under shared FCC ID TVE-3518T01236. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OhBbNaxE0QQPZkGz%2BqCH3A%3D%3D&fcc_id=TVE-3518T01236"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -10582,7 +10780,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=LPXRYNjKXQeGq3IIXSybBw%3D%3D&fcc_id=2AHBN-AP27",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -10633,15 +10832,19 @@
         {
           "fcc_id": "2AHBN-AP27",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=LPXRYNjKXQeGq3IIXSybBw%3D%3D&fcc_id=2AHBN-AP27",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     },
     "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP27 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
       {
         "note": "HPE Mist documentation lists AP27E 6 GHz power mode as Standard Power only (external-antenna indoor AP).",
         "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
@@ -10752,7 +10955,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -10819,7 +11023,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
     },
@@ -10827,6 +11032,10 @@
       {
         "note": "HPE Mist documentation: AP36M defaults to integrated directional antenna and Low Power Indoor; uses Standard Power when equipped with an external antenna.",
         "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
+      },
+      {
+        "note": "Model AP36M appears on shared FCC ID 2AHBN-AP36 in exhibit titles/filenames only (e.g. antenna/block-diagram/schematic exhibits), not in application or grant fields. Classes recorded from the shared grant; evidence=exhibits_only.",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36"
       }
     ]
   },
@@ -10882,10 +11091,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP37 appears on shared FCC ID 2AHBN-AP36 in exhibit titles/filenames only (e.g. antenna/block-diagram/schematic exhibits), not in application or grant fields. Classes recorded from the shared grant; evidence=exhibits_only.",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36"
+      }
+    ]
   },
   {
     "vendor": "Juniper",
@@ -10936,7 +11152,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=advuM70e6jZcvBT4a8Po%2BQ%3D%3D&fcc_id=2AHBN-AP45",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -10986,18 +11203,26 @@
         {
           "fcc_id": "2AHBN-AP45",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=advuM70e6jZcvBT4a8Po%2BQ%3D%3D&fcc_id=2AHBN-AP45",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
     },
     "regulatory_6ghz_notes": [
       {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP45 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
         "note": "HPE Mist documentation: weatherized outdoor APs and APs with an external antenna, such as AP47E and AP45E, do not have LPI mode; when radio is enabled the default 6 GHz power mode is Standard Power.",
         "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
+      },
+      {
+        "note": "Model AP45E is recorded under shared FCC ID 2AHBN-AP45. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=advuM70e6jZcvBT4a8Po%2BQ%3D%3D&fcc_id=2AHBN-AP45"
       }
     ]
   },
@@ -11053,7 +11278,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=DXRtCHvjEdnN8M38tkzeCQ%3D%3D&fcc_id=2AHBN-AP47",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -11115,7 +11341,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=DXRtCHvjEdnN8M38tkzeCQ%3D%3D&fcc_id=2AHBN-AP47",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -11168,15 +11395,19 @@
         {
           "fcc_id": "2AHBN-AP47",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=DXRtCHvjEdnN8M38tkzeCQ%3D%3D&fcc_id=2AHBN-AP47",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     },
     "regulatory_6ghz_notes": [
+      {
+        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP47 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
       {
         "note": "HPE Mist documentation lists AP47/E 6 GHz power mode as Standard Power only.",
         "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
@@ -11284,7 +11515,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=mr9lEMX1jELk2M%2FU8K5TXA%3D%3D&fcc_id=2AHBN-AP66",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     },
@@ -11348,7 +11580,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=mr9lEMX1jELk2M%2FU8K5TXA%3D%3D&fcc_id=2AHBN-AP66",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     },
@@ -14821,10 +15054,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GRVssUIMUU5g%2FgKJygzo9g%3D%3D&fcc_id=2AI9TOAW-AP157X",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP1572 is recorded under shared FCC ID 2AI9TOAW-AP157X. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GRVssUIMUU5g%2FgKJygzo9g%3D%3D&fcc_id=2AI9TOAW-AP157X"
+      }
+    ]
   },
   {
     "vendor": "Alcatel-Lucent",
@@ -14859,10 +15099,17 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GRVssUIMUU5g%2FgKJygzo9g%3D%3D&fcc_id=2AI9TOAW-AP157X",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Model AP1571 is recorded under shared FCC ID 2AI9TOAW-AP157X. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=GRVssUIMUU5g%2FgKJygzo9g%3D%3D&fcc_id=2AI9TOAW-AP157X"
+      }
+    ]
   },
   {
     "vendor": "Alcatel-Lucent",
@@ -16836,7 +17083,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=HSNtKBSSDOVB1OE41uwiYA%3D%3D&fcc_id=QXO-AP4060",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -16910,7 +17158,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=HSNtKBSSDOVB1OE41uwiYA%3D%3D&fcc_id=QXO-AP4060",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -17027,7 +17276,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=7iHcwVK596dTvmbPdHOFzg%3D%3D&fcc_id=QXO-AP5050",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -17107,7 +17357,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=7iHcwVK596dTvmbPdHOFzg%3D%3D&fcc_id=QXO-AP5050",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -17178,7 +17429,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=M6R%2BfsIatHQ0llZazwYr5A%3D%3D&fcc_id=QXO-AP5060",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -17261,7 +17513,8 @@
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=M6R%2BfsIatHQ0llZazwYr5A%3D%3D&fcc_id=QXO-AP5060",
-          "checked": "2026-12-16"
+          "checked": "2026-12-16",
+          "evidence": "grant_notes"
         }
       ]
     }
@@ -18256,7 +18509,13 @@
           "checked": "2026-12-16"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "FCC ID QXO-AP3020X grants (6ID and 6SD, both dated 10/12/2026) state the device \"operates with specific antennas in MIMO configurations as described in this filing\" but do not list antenna model numbers or internal vs external on the grant page itself. Which antennas the 6ID class covers is only in the filing exhibits, not the grant text.",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=PM8I%2FeZDv2IfFVKnlm%2FRYA%3D%3D&fcc_id=QXO-AP3020X"
+      }
+    ]
   },
   {
     "vendor": "Meter",
