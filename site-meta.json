@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-16",
+   "pr": 134,
+   "title": "Add Meraki guide drawings for AIR-MNT-VERT1 and MA-UMNT-MR-A2"
+  },
+  {
+   "date": "2026-12-16",
    "pr": 133,
    "title": "List CW9177I on MA-MNT-MR-16 and CW-MNT-ART3"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 107,
    "title": "UI fixes: shared header, Finder Wi-Fi filter, empty IoT list, link color"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 106,
-   "title": "Fix sideways scrolling on phones across all pages"
   }
  ]
 }
