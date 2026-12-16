@@ -57,7 +57,7 @@
     </div>
   </dialog>
 
-  <script src="ap-format.js?v=8"></script>
+  <script src="ap-format.js?v=9"></script>
   <script src="fresh.js?v=4"></script>
   <script>
     const DATA_URL = 'ap_data.json';
@@ -267,7 +267,9 @@
       end_of_sale_date: 'End of Sale Date',
       end_of_support_date: 'End of Support Date',
       end_of_sale_url: 'End of Sale URL',
-      manufacturer_suggested_replacement: 'Manufacturer Suggested Replacement'
+      manufacturer_suggested_replacement: 'Manufacturer Suggested Replacement',
+      regulatory_6ghz: '6 GHz Regulatory',
+      regulatory_6ghz_notes: '6 GHz Regulatory Notes'
     };
 
     function partLine(part) {
@@ -936,6 +938,118 @@
           }
         ];
 
+        const renderRegulatory6GHz = () => {
+          const reg = entry.regulatory_6ghz;
+          if (!reg || typeof reg !== 'object') return;
+          const rows = [];
+          const pushCountry = (label, entries) => {
+            if (!Array.isArray(entries) || !entries.length) return;
+            entries.forEach((item, idx) => {
+              if (!item || typeof item !== 'object') return;
+              const key = entries.length > 1 ? `${label} (${idx + 1})` : label;
+              rows.push({ key, item, country: label });
+            });
+          };
+          pushCountry('United States', reg.us);
+          pushCountry('Canada', reg.ca);
+          if (!rows.length && !(Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length)) {
+            return;
+          }
+          addSectionHeader(detailsEl, '6 GHz Regulatory');
+          rows.forEach((row, index) => {
+            const isLast =
+              index === rows.length - 1 &&
+              !(Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length);
+            const keyDiv = document.createElement('div');
+            keyDiv.className = 'key';
+            if (isLast) keyDiv.classList.add('last-field');
+            keyDiv.textContent = row.key;
+            const valDiv = document.createElement('div');
+            valDiv.className = 'val';
+            if (isLast) valDiv.classList.add('last-field');
+
+            if (row.country === 'United States') {
+              const label = formatRegulatory6GHzClasses(row.item.equipment_classes);
+              const codes = formatRegulatory6GHzClassCodes(row.item.equipment_classes);
+              const grantUrl = safeUrl(row.item.grant_url);
+              if (label && grantUrl) {
+                const link = document.createElement('a');
+                link.href = grantUrl;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.textContent = label;
+                link.title = codes || label;
+                link.style.color = 'var(--accent)';
+                link.style.textDecoration = 'underline';
+                valDiv.appendChild(link);
+              } else {
+                valDiv.textContent = label || 'not stated';
+              }
+              if (codes && label) {
+                const codeSpan = document.createElement('span');
+                codeSpan.className = 'muted';
+                codeSpan.style.marginLeft = '0.4em';
+                codeSpan.style.fontSize = '0.9em';
+                codeSpan.textContent = `(${(row.item.equipment_classes || []).join(', ')})`;
+                codeSpan.title = codes;
+                valDiv.appendChild(codeSpan);
+              }
+              if (row.item.fcc_id) {
+                valDiv.appendChild(document.createTextNode(` · FCC ID ${row.item.fcc_id}`));
+              }
+            } else {
+              const info = row.item.rel_6ghz_info || 'not stated';
+              const relUrl = safeUrl(row.item.rel_url);
+              if (relUrl) {
+                const link = document.createElement('a');
+                link.href = relUrl;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.textContent = info;
+                link.style.color = 'var(--accent)';
+                link.style.textDecoration = 'underline';
+                valDiv.appendChild(link);
+              } else {
+                valDiv.textContent = info;
+              }
+              if (row.item.ic_id) {
+                valDiv.appendChild(document.createTextNode(` · IC ${row.item.ic_id}`));
+              }
+            }
+            detailsEl.appendChild(keyDiv);
+            detailsEl.appendChild(valDiv);
+          });
+
+          if (Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length) {
+            entry.regulatory_6ghz_notes.forEach((note, idx) => {
+              if (!note || !note.note) return;
+              const isLast = idx === entry.regulatory_6ghz_notes.length - 1;
+              const keyDiv = document.createElement('div');
+              keyDiv.className = 'key';
+              if (isLast) keyDiv.classList.add('last-field');
+              keyDiv.textContent = entry.regulatory_6ghz_notes.length > 1
+                ? `Vendor note (${idx + 1})`
+                : 'Vendor note';
+              const valDiv = document.createElement('div');
+              valDiv.className = 'val';
+              if (isLast) valDiv.classList.add('last-field');
+              valDiv.appendChild(document.createTextNode(note.note));
+              const src = safeUrl(note.source_url);
+              if (src) {
+                valDiv.appendChild(document.createTextNode(' '));
+                const link = document.createElement('a');
+                link.href = src;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.textContent = '(source)';
+                valDiv.appendChild(link);
+              }
+              detailsEl.appendChild(keyDiv);
+              detailsEl.appendChild(valDiv);
+            });
+          }
+        };
+
         // Render sections
         sections.forEach(section => {
           const fieldsToRender = section.fields.filter(field =>
@@ -994,6 +1108,8 @@
           }
         });
 
+        renderRegulatory6GHz();
+
         // Render any remaining fields not in sections
         const allSectionFields = sections.flatMap(s => s.fields);
         const remainingFields = Object.keys(entry).filter(k => 
@@ -1007,6 +1123,8 @@
           k !== 'environmental_certifications_source' &&
           k !== 'supplemental_sources' &&
           k !== 'in_box_condition' &&
+          k !== 'regulatory_6ghz' &&
+          k !== 'regulatory_6ghz_notes' &&
           entry[k] != null &&
           entry[k] !== ''
         ).sort();

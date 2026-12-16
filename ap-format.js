@@ -40,6 +40,54 @@ function has6GHz(value) {
   return bands.split(/[\/,]|\bor\b/).some(part => /^6\b/.test(part.trim()));
 }
 
+// FCC 6 GHz AP equipment-class codes → display labels. Unknown codes stay raw.
+const REGULATORY_6GHZ_CLASS_LABELS = {
+  '6ID': 'Low Power Indoor',
+  '6SD': 'Standard Power'
+};
+
+function regulatory6GHzClassLabel(code) {
+  const key = String(code || '').trim().toUpperCase();
+  return REGULATORY_6GHZ_CLASS_LABELS[key] || String(code || '').trim();
+}
+
+// Join equipment_classes for display: both → "Standard Power and Low Power Indoor",
+// one known code → its label, anything else → raw code(s).
+function formatRegulatory6GHzClasses(classes) {
+  const list = Array.isArray(classes)
+    ? classes.map(c => String(c || '').trim()).filter(Boolean)
+    : [];
+  if (!list.length) return '';
+  const upper = list.map(c => c.toUpperCase());
+  const hasId = upper.includes('6ID');
+  const hasSd = upper.includes('6SD');
+  const known = new Set(['6ID', '6SD']);
+  const others = list.filter((c, i) => !known.has(upper[i]));
+  let main = '';
+  if (hasId && hasSd) main = 'Standard Power and Low Power Indoor';
+  else if (hasSd) main = 'Standard Power';
+  else if (hasId) main = 'Low Power Indoor';
+  const parts = [];
+  if (main) parts.push(main);
+  others.forEach(code => parts.push(code));
+  return parts.join('; ');
+}
+
+// Tooltip / secondary text listing each code with its label, e.g. "Standard Power (6SD)".
+function formatRegulatory6GHzClassCodes(classes) {
+  const list = Array.isArray(classes)
+    ? classes.map(c => String(c || '').trim()).filter(Boolean)
+    : [];
+  return list
+    .map(code => {
+      const label = regulatory6GHzClassLabel(code);
+      return label && label.toUpperCase() !== code.toUpperCase()
+        ? `${label} (${code})`
+        : code;
+    })
+    .join(', ');
+}
+
 
 // min_poe_class -> 1 (802.3af), 2 (802.3at), 3 (802.3bt), 0 (none or not stated).
 function poeLevel(value) {
@@ -325,6 +373,10 @@ if (typeof module !== "undefined" && module.exports) {
     poeLevel,
     fastestPortGbps,
     has6GHz,
+    REGULATORY_6GHZ_CLASS_LABELS,
+    regulatory6GHzClassLabel,
+    formatRegulatory6GHzClasses,
+    formatRegulatory6GHzClassCodes,
     normalizeForSlug,
     safeUrl,
     DETAIL_BACK_STORAGE_KEY,

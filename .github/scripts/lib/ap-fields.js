@@ -19,7 +19,7 @@ const OPTIONAL_STRINGS = [
 ];
 const OPTIONAL_OTHER = [
   'hardened', 'antenna_gain_dbi', 'beamwidth', 'antenna_modes', 'environmental_certifications',
-  'supplemental_sources', 'in_box'
+  'supplemental_sources', 'in_box', 'regulatory_6ghz', 'regulatory_6ghz_notes'
 ];
 const OPTIONAL_FIELDS = [...OPTIONAL_STRINGS, ...OPTIONAL_OTHER];
 
