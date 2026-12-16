@@ -9455,13 +9455,18 @@
     "model": "AP66",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
-    "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3at (Class 4)",
-    "behavior_min_power": "802.3at (Class 4) is required for Wi-Fi client service, which provides full functionality. On 802.3af, the AP connects to the cloud only.",
-    "ethernet_ports_speed": "1× 1/2.5/5/10 GbE (PoE-in on Eth0)",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated)",
+    "behavior_min_power": "802.3at (class not stated) is required for Wi-Fi client service, which provides full functionality. On 802.3af, all radios are disabled and the AP connects to the cloud only.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
     "antenna_type": [
       "Internal"
     ],
+    "antenna_gain_dbi": {
+      "2.4": 4,
+      "5": 6,
+      "6": 6
+    },
     "form_factor": "Outdoor",
     "radios_iot_features": [
       "BLE 6.0",
@@ -9475,7 +9480,7 @@
     "dimensions": "232 x 232 x 71 mm",
     "weight": "2.0 kg",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "-40°C to 55°C (with solar load); -40°C to 65°C (without solar load)",
+    "operating_temp_range": "-40°C to +55°C (-40°F to 140°F) with solar loading",
     "msrp": "$2,485",
     "in_box": [
       {
@@ -9494,15 +9499,17 @@
     "model": "AP66D",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
-    "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3at (Class 4)",
-    "behavior_min_power": "802.3at (Class 4) is required for Wi-Fi client service, which provides full functionality. On 802.3af, the AP connects to the cloud only.",
-    "ethernet_ports_speed": "1× 1/2.5/5/10 GbE (PoE-in on Eth0)",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated)",
+    "behavior_min_power": "802.3at (class not stated) is required for Wi-Fi client service, which provides full functionality. On 802.3af, all radios are disabled and the AP connects to the cloud only.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
     "antenna_type": [
       "Directional"
     ],
+    "antenna_gain_dbi": {
+      "2.4": 6
+    },
     "beamwidth": {
-      "2.4": "90° x 90°, 90° x 30°, 30° x 30°",
       "5": "90° x 90°, 90° x 30°, 30° x 30°",
       "6": "90° x 90°, 90° x 30°, 30° x 30°"
     },
@@ -9518,8 +9525,8 @@
     "image_url": "images/juniper/juniper-ap66d.jpg",
     "dimensions": "232 x 232 x 88 mm",
     "weight": "2.1 kg",
-    "antenna_connectors": "None (internal directional antennas)",
-    "operating_temp_range": "-40°C to 55°C (with solar load); -40°C to 65°C (without solar load)",
+    "antenna_connectors": "None (internal antennas: 2.4 GHz fixed omnidirectional; 5 GHz and 6 GHz configurable directional)",
+    "operating_temp_range": "-40°C to +55°C (-40°F to 140°F) with solar loading",
     "msrp": "$2,685",
     "in_box": [
       {
