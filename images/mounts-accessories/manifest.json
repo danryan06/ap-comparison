@@ -1,9 +1,9 @@
 {
   "total_mounts": 153,
-  "with_images": 108,
+  "with_images": 114,
   "photos": 52,
-  "drawings": 56,
-  "missing": 45,
+  "drawings": 62,
+  "missing": 39,
   "retrieved": "2026-11-25",
   "sourcing_rule": "Vendor-hosted product pages, datasheets, install guides, or ordering guides only (vendor domains/CDNs).",
   "images": [
@@ -273,6 +273,15 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "cisco-air-mnt-art1",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-air-mnt-art1.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Articulating mounting with AIR-MNT-ART1=: Bracket views and dimensions (isometric view)",
+      "retrieved": "2026-12-16"
+    },
+    {
       "mount_id": "cisco-air-mnt-horz1",
       "vendor": "Cisco",
       "file": "images/mounts-accessories/cisco/cisco-air-mnt-horz1.png",
@@ -329,6 +338,25 @@
       "retrieved": "2026-11-25"
     },
     {
+      "mount_id": "cisco-cw-mnt-art3",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-cw-mnt-art3.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Mount the AP to a pole with CW-MNT-ART3: Figure 67, Attach the articulating bracket arm (the guide has no bracket-views figure for CW-MNT-ART3)",
+      "retrieved": "2026-12-16",
+      "caption_note": "assembly view"
+    },
+    {
+      "mount_id": "cisco-cw-mnt-art4",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-cw-mnt-art4.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Articulating mounting with CW-MNT-ART4: Bracket views and dimensions (isometric view, with intermediate arm)",
+      "retrieved": "2026-12-16"
+    },
+    {
       "mount_id": "cisco-cw-mnt-h1",
       "vendor": "Cisco",
       "file": "images/mounts-accessories/cisco/cisco-cw-mnt-h1.jpg",
@@ -336,6 +364,33 @@
       "source_page_url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9172H_Installation_Guide",
       "source_detail": "CW9172H Installation Guide : Wall Mount Cradle (CW-MNT-H1)",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "cisco-cw-mnt-horz2",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-cw-mnt-horz2.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Horizontal mounting with CW-MNT-HORZ2: Bracket views and dimensions (isometric view)",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "mount_id": "cisco-cw-mnt-strand1a",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-cw-mnt-strand1a.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Strand mounting with CW-MNT-STRAND1A: Bracket views and dimensions (isometric view)",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "mount_id": "cisco-cw-mnt-vert3",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-cw-mnt-vert3.png",
+      "image_type": "drawing",
+      "source_page_url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
+      "source_detail": "Cisco Wireless 9177 Series AP Hardware Installation Guide, Vertical mounting with CW-MNT-VERT3: Bracket views and dimensions (isometric view)",
+      "retrieved": "2026-12-16"
     },
     {
       "mount_id": "cisco-meraki-ma-mnt-clg-1",
@@ -1009,15 +1064,9 @@
     "cisco-air-ap-bracket-w4",
     "cisco-air-ap-t-rail-f",
     "cisco-air-chnl-adapter",
-    "cisco-air-mnt-art1",
     "cisco-air-mnt-vert1",
     "cisco-c9105axw-kit",
     "cisco-cw-mnt-9",
-    "cisco-cw-mnt-art3",
-    "cisco-cw-mnt-art4",
-    "cisco-cw-mnt-horz2",
-    "cisco-cw-mnt-strand1a",
-    "cisco-cw-mnt-vert3",
     "cisco-meraki-ma-mnt-mr-h2",
     "cisco-meraki-ma-umnt-mr-a2",
     "extreme-acc-bkt-deskstd-ap3020w",
