@@ -1,9 +1,9 @@
 {
   "total_mounts": 153,
-  "with_images": 114,
+  "with_images": 116,
   "photos": 52,
-  "drawings": 62,
-  "missing": 39,
+  "drawings": 64,
+  "missing": 37,
   "retrieved": "2026-11-25",
   "sourcing_rule": "Vendor-hosted product pages, datasheets, install guides, or ordering guides only (vendor domains/CDNs).",
   "images": [
@@ -301,6 +301,15 @@
       "retrieved": "2026-12-02"
     },
     {
+      "mount_id": "cisco-air-mnt-vert1",
+      "vendor": "Cisco",
+      "file": "images/mounts-accessories/cisco/cisco-air-mnt-vert1.png",
+      "image_type": "drawing",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide",
+      "source_detail": "CW9163E-MR Installation Guide, AIR-MNT-VERT1 mount plate with callouts (front and back views); composited from vendor PNG onto white",
+      "retrieved": "2026-12-16"
+    },
+    {
       "mount_id": "cisco-air-mnt-vert2",
       "vendor": "Cisco",
       "file": "images/mounts-accessories/cisco/cisco-air-mnt-vert2.png",
@@ -445,6 +454,16 @@
       "source_page_url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR36H_Installation_Guide",
       "source_detail": "MR36H Installation Guide, mount plate drawing (MA-MNT-MR-H1A); composited from vendor PNG onto white",
       "retrieved": "2026-11-25"
+    },
+    {
+      "mount_id": "cisco-meraki-ma-umnt-mr-a2",
+      "vendor": "Cisco Meraki",
+      "file": "images/mounts-accessories/cisco/cisco-meraki-ma-umnt-mr-a2.png",
+      "image_type": "drawing",
+      "source_page_url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MA-UMNT-MR-A2_Universal_Mounting_Adapter_Installation_Guide",
+      "source_detail": "MA-UMNT-MR-A2 Universal Mounting Adapter Installation Guide, package contents figure (adapter and two M3.5 screws); composited from vendor PNG onto white",
+      "retrieved": "2026-12-16",
+      "caption_note": "shown with the two included screws"
     },
     {
       "mount_id": "cisco-meraki-ma-umnt-mr-a3",
@@ -1064,11 +1083,9 @@
     "cisco-air-ap-bracket-w4",
     "cisco-air-ap-t-rail-f",
     "cisco-air-chnl-adapter",
-    "cisco-air-mnt-vert1",
     "cisco-c9105axw-kit",
     "cisco-cw-mnt-9",
     "cisco-meraki-ma-mnt-mr-h2",
-    "cisco-meraki-ma-umnt-mr-a2",
     "extreme-acc-bkt-deskstd-ap3020w",
     "extreme-acc-bkt-wp-ap3020w",
     "extreme-ah-acc-bkt-asm",
