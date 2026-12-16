@@ -357,7 +357,8 @@ function collectUrls(value, at, out) {
 }
 function checkUrls(label, record) {
   collectUrls(record, '', []).forEach(([at, value]) => {
-    urlProblems(value).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
+    const allowRegulator = /(^|\.)(grant_url|rel_url)$/.test(at);
+    urlProblems(value, { allowRegulator }).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
   });
 }
 
