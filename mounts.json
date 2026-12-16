@@ -1188,6 +1188,8 @@
       "articulating"
     ],
     "compatible_aps": [
+      "cisco-cw9177i",
+      "cisco-meraki-cw9177i",
       "cisco-cw9177d",
       "cisco-meraki-cw9177d",
       "cisco-cw9179f",
@@ -1198,6 +1200,8 @@
         "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
         "doc": "Hardware installation guide",
         "aps": [
+          "cisco-cw9177i",
+          "cisco-meraki-cw9177i",
           "cisco-cw9177d",
           "cisco-meraki-cw9177d"
         ]
@@ -1211,7 +1215,7 @@
         ]
       }
     ],
-    "notes": "9177 HIG: on CW9177D use only the 1-pivot option; the 2-pivot configuration is not permitted for safety reasons. 9179F HIG: small pole 2 to 3 in, large pole 3 to 5 in."
+    "notes": "9177 HIG: on CW9177D use only the 1-pivot option; the 2-pivot configuration is not permitted for safety reasons. 9179F HIG: small pole 2 to 3 in, large pole 3 to 5 in. CW9177I is listed from the 9177 HIG summary table (Table 2: Y) and the pole procedure (Table 24: Y); the wall and ceiling procedures (Tables 25 and 26) mark 9177I N. Maintainer decision to follow the summary table."
   },
   {
     "id": "cisco-cw-mnt-vert3",
@@ -1261,6 +1265,8 @@
       "hard_ceiling"
     ],
     "compatible_aps": [
+      "cisco-cw9177i",
+      "cisco-meraki-cw9177i",
       "cisco-cw9177d",
       "cisco-meraki-cw9177d",
       "cisco-cw9177e",
@@ -1273,6 +1279,8 @@
         "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9177/cw9177-hig/installation-overview/mount-the-ap.html",
         "doc": "Hardware installation guide",
         "aps": [
+          "cisco-cw9177i",
+          "cisco-meraki-cw9177i",
           "cisco-cw9177d",
           "cisco-meraki-cw9177d",
           "cisco-cw9177e",
@@ -1296,7 +1304,7 @@
         ]
       }
     ],
-    "notes": "Pole range differs by document: 9177 HIG says 2 to 5 inch; 9163E HIG and Meraki guide say 2.5 to 3.9 inch. CW9177I is not compatible: the pole and wall procedure tables under the MA-MNT-MR-16 headings mark 9177I N. The summary table and the ceiling procedure mark it Y; those were not followed. hard_ceiling is from the ceiling procedure, which names this kit for the CW9177D and CW9177E."
+    "notes": "Pole range differs by document: 9177 HIG says 2 to 5 inch; 9163E HIG and Meraki guide say 2.5 to 3.9 inch. CW9177I is listed from the 9177 HIG summary table (Table 2: Y) and the ceiling procedure (Table 18: Y). The pole and wall procedures under the MA-MNT-MR-16 headings (Tables 16 and 17) mark 9177I N, but their text names CW-MNT-VERT3 and their values match the CW-MNT-VERT3 row, so they read as copied from that kit; maintainer decision to follow the summary table."
   },
   {
     "id": "cisco-cw-mnt-horz2",
