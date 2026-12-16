@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-16",
+   "pr": 133,
+   "title": "List CW9177I on MA-MNT-MR-16 and CW-MNT-ART3"
+  },
+  {
+   "date": "2026-12-16",
    "pr": 132,
    "title": "Add CW9177 install guide drawings for six Cisco mounts"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 106,
    "title": "Fix sideways scrolling on phones across all pages"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 105,
-   "title": "Remove dead CSS and JS, share one slugify"
   }
  ]
 }
