@@ -258,10 +258,13 @@ Every other field is optional. `image_url` is optional because some APs have no 
 Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/SP verdict; the site derives display text from `equipment_classes`.
 
 - **regulatory_6ghz**: Optional object with `us` and/or `ca` arrays (omit a country when unchecked).
-  - US entry: `{ "fcc_id", "equipment_classes", "grant_url", "checked" }`
-    - `equipment_classes` copies FCC codes from the grant (e.g. `["6ID"]`, `["6SD"]`, or both). Map grant class descriptions using the FCC Equipment Class list (`6ID` = 15E 6 GHz Low Power Indoor Access Point; `6SD` = 15E 6 GHz Standard Power Access Point). Do not infer a missing class from absence.
+  - US entry: `{ "fcc_id", "equipment_classes", "grant_url", "checked", "evidence"? }`
+    - `equipment_classes` copies FCC codes from the grant (e.g. `["6ID"]`, `["6SD"]`, or both). Map grant class descriptions using the FCC Equipment Class list (`6ID` = 15E 6 GHz Low Power Indoor Access Point; `6SD` = 15E 6 GHz Standard Power Access Point; `6PP` = 15E 6 GHz Subordinate Indoor Device, displayed as Subordinate (LPI)). Do not infer a missing class from absence.
+    - For external-antenna variants that share a grant with an internal-antenna model, omit `6ID` from displayed `equipment_classes` (47 CFR 15.407(a)(10) requires a permanently attached integrated antenna for LPI) and quote the shared grant's full class list in `regulatory_6ghz_notes`.
     - `grant_url` is an apps.fcc.gov URL that displays the grant. Never cite third-party mirrors.
     - `checked` is an ISO date (`YYYY-MM-DD`) when the grant was verified.
+    - `evidence` (optional, for shared FCC IDs): `"grant_notes"` when the model is named in application Notes or grant comments; `"exhibits_only"` when it appears only in exhibit titles/filenames.
+  - Site display prefixes US classes with `FCC certified:` (not "Supports"), because SP also depends on vendor software and AFC.
   - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked" }`
     - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim, or `"not stated"`.
     - `rel_url` is an ised-isde.canada.ca (or sms-sgs.ic.gc.ca) URL.

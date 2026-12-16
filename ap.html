@@ -268,7 +268,7 @@
       end_of_support_date: 'End of Support Date',
       end_of_sale_url: 'End of Sale URL',
       manufacturer_suggested_replacement: 'Manufacturer Suggested Replacement',
-      regulatory_6ghz: '6 GHz Regulatory',
+      regulatory_6ghz: 'FCC certified (6 GHz)',
       regulatory_6ghz_notes: '6 GHz Regulatory Notes'
     };
 
@@ -955,7 +955,7 @@
           if (!rows.length && !(Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length)) {
             return;
           }
-          addSectionHeader(detailsEl, '6 GHz Regulatory');
+          addSectionHeader(detailsEl, 'FCC certified (6 GHz)');
           rows.forEach((row, index) => {
             const isLast =
               index === rows.length - 1 &&
@@ -993,6 +993,19 @@
                 codeSpan.textContent = `(${(row.item.equipment_classes || []).join(', ')})`;
                 codeSpan.title = codes;
                 valDiv.appendChild(codeSpan);
+              }
+              if (row.item.evidence) {
+                const ev = document.createElement('span');
+                ev.className = 'muted';
+                ev.style.marginLeft = '0.4em';
+                ev.style.fontSize = '0.85em';
+                ev.textContent = row.item.evidence === 'exhibits_only'
+                  ? '· exhibits only'
+                  : '· grant notes';
+                ev.title = row.item.evidence === 'exhibits_only'
+                  ? 'Model named in exhibit titles/filenames only, not in grant application fields'
+                  : 'Model named in grant application Notes or grant comments';
+                valDiv.appendChild(ev);
               }
               if (row.item.fcc_id) {
                 valDiv.appendChild(document.createTextNode(` · FCC ID ${row.item.fcc_id}`));

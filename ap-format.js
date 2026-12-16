@@ -42,8 +42,9 @@ function has6GHz(value) {
 
 // FCC 6 GHz AP equipment-class codes → display labels. Unknown codes stay raw.
 const REGULATORY_6GHZ_CLASS_LABELS = {
-  '6ID': 'Low Power Indoor',
-  '6SD': 'Standard Power'
+  '6ID': 'LPI',
+  '6SD': 'SP',
+  '6PP': 'Subordinate (LPI)'
 };
 
 function regulatory6GHzClassLabel(code) {
@@ -51,26 +52,27 @@ function regulatory6GHzClassLabel(code) {
   return REGULATORY_6GHZ_CLASS_LABELS[key] || String(code || '').trim();
 }
 
-// Join equipment_classes for display: both → "Standard Power and Low Power Indoor",
-// one known code → its label, anything else → raw code(s).
+// Join equipment_classes for display, e.g. "FCC certified: LPI, SP".
+// 6PP → "Subordinate (LPI)". Unknown codes stay raw. Not "Supports" — SP also
+// depends on vendor software and AFC.
 function formatRegulatory6GHzClasses(classes) {
   const list = Array.isArray(classes)
     ? classes.map(c => String(c || '').trim()).filter(Boolean)
     : [];
   if (!list.length) return '';
-  const upper = list.map(c => c.toUpperCase());
-  const hasId = upper.includes('6ID');
-  const hasSd = upper.includes('6SD');
-  const known = new Set(['6ID', '6SD']);
-  const others = list.filter((c, i) => !known.has(upper[i]));
-  let main = '';
-  if (hasId && hasSd) main = 'Standard Power and Low Power Indoor';
-  else if (hasSd) main = 'Standard Power';
-  else if (hasId) main = 'Low Power Indoor';
-  const parts = [];
-  if (main) parts.push(main);
-  others.forEach(code => parts.push(code));
-  return parts.join('; ');
+  const order = { '6ID': 0, '6SD': 1, '6PP': 2 };
+  const seen = new Set();
+  const labels = [];
+  list
+    .slice()
+    .sort((a, b) => (order[a.toUpperCase()] ?? 9) - (order[b.toUpperCase()] ?? 9))
+    .forEach(code => {
+      const key = code.toUpperCase();
+      if (seen.has(key)) return;
+      seen.add(key);
+      labels.push(regulatory6GHzClassLabel(code));
+    });
+  return `FCC certified: ${labels.join(', ')}`;
 }
 
 // Tooltip / secondary text listing each code with its label, e.g. "Standard Power (6SD)".

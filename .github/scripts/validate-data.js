@@ -268,6 +268,11 @@ function checkRegulatory6GHz(entry, idx) {
           item.equipment_classes.some(c => typeof c !== 'string' || !c.trim())) {
         err(`${at}.equipment_classes must be a non-empty array of non-empty strings.`);
       }
+      if (item.evidence != null) {
+        if (item.evidence !== 'grant_notes' && item.evidence !== 'exhibits_only') {
+          err(`${at}.evidence must be "grant_notes" or "exhibits_only" when present.`);
+        }
+      }
       if (typeof item.checked === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(item.checked)) {
         err(`${at}.checked must be YYYY-MM-DD.`);
       }
@@ -357,7 +362,10 @@ function collectUrls(value, at, out) {
 }
 function checkUrls(label, record) {
   collectUrls(record, '', []).forEach(([at, value]) => {
-    const allowRegulator = /(^|\.)(grant_url|rel_url)$/.test(at);
+    // Regulator hosts are allowed on grant_url / rel_url and on regulatory_6ghz_notes source_url
+    // when the note quotes an FCC/ISED grant fact.
+    const allowRegulator = /(^|\.)(grant_url|rel_url)$/.test(at)
+      || /(^|\.)regulatory_6ghz_notes\[\d+\]\.source_url$/.test(at);
     urlProblems(value, { allowRegulator }).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
   });
 }

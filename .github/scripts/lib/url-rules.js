@@ -8,7 +8,9 @@ const VENDOR_DOMAINS = [
 ];
 // Regulator hosts allowed only on regulatory_6ghz grant_url / rel_url fields.
 const REGULATOR_DOMAINS = [
-  'fcc.gov', 'apps.fcc.gov', 'ic.gc.ca', 'canada.ca', 'ised-isde.canada.ca'
+  'fcc.gov', 'apps.fcc.gov', 'ic.gc.ca', 'canada.ca', 'ised-isde.canada.ca',
+  // eCFR citations in regulatory_6ghz_notes (e.g. 47 CFR 15.407 antenna rule)
+  'ecfr.gov'
 ];
 const STAGING_HOST = /(^|[.-])(sandbox\w*|staging|stage|dev|test|qa|uat|preview|preprod)([.-]|$)/i;
 const TRACKING_PARAM = /^(utm_\w+|trk|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|_hsenc|_hsmi|srsltid|igshid)$/i;

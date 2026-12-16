@@ -54,7 +54,8 @@
         "fcc_id": "Q9DAPIN0635",
         "equipment_classes": ["6ID"],
         "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=EXAMPLE&fcc_id=Q9DAPIN0635",
-        "checked": "2026-12-16"
+        "checked": "2026-12-16",
+        "evidence": "grant_notes"
       }
     ],
     "ca": [
