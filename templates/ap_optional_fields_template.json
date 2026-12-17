@@ -47,5 +47,32 @@
     }
   ],
   "in_box_source": "https://vendor.example.com/quick-start-guide.pdf",
-  "in_box_condition": "Ready to Go option"
+  "in_box_condition": "Ready to Go option",
+  "regulatory_6ghz": {
+    "us": [
+      {
+        "fcc_id": "Q9DAPIN0635",
+        "equipment_classes": ["6ID"],
+        "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=EXAMPLE&fcc_id=Q9DAPIN0635",
+        "checked": "2026-12-16",
+        "evidence": "grant_notes",
+        "variant": "indoor"
+      }
+    ],
+    "ca": [
+      {
+        "ic_id": "4675A-APIN0635",
+        "rel_6ghz_info": "not stated",
+        "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+        "checked": "2026-12-16",
+        "ised_technologies": ["Low-power indoor access point"]
+      }
+    ]
+  },
+  "regulatory_6ghz_notes": [
+    {
+      "note": "Vendor states external-antenna variant runs Standard Power only.",
+      "source_url": "https://vendor.example.com/6ghz-afc-guide.html"
+    }
+  ]
 }

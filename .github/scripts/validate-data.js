@@ -246,6 +246,92 @@ function checkInBoxSource(entry, idx) {
   }
 }
 
+// regulatory_6ghz: optional US FCC / Canada ISED grant facts for 6 GHz operation.
+function checkRegulatory6GHz(entry, idx) {
+  const name = entryName(entry, idx);
+  const reg = entry.regulatory_6ghz;
+  if (reg != null) {
+    if (!isPlainObject(reg)) {
+      err(`${name} regulatory_6ghz must be an object with optional us/ca arrays.`);
+      return;
+    }
+    Object.keys(reg).forEach(k => {
+      if (k !== 'us' && k !== 'ca') err(`${name} regulatory_6ghz has unknown key "${k}".`);
+    });
+    const checkUs = (item, i) => {
+      const at = `${name} regulatory_6ghz.us[${i}]`;
+      if (!isPlainObject(item)) { err(`${at} must be an object.`); return; }
+      ['fcc_id', 'grant_url', 'checked'].forEach(k => {
+        if (typeof item[k] !== 'string' || !item[k].trim()) err(`${at}.${k} must be a non-empty string.`);
+      });
+      if (!Array.isArray(item.equipment_classes) || !item.equipment_classes.length ||
+          item.equipment_classes.some(c => typeof c !== 'string' || !c.trim())) {
+        err(`${at}.equipment_classes must be a non-empty array of non-empty strings.`);
+      }
+      if (item.evidence != null) {
+        if (item.evidence !== 'grant_notes' && item.evidence !== 'exhibits_only') {
+          err(`${at}.evidence must be "grant_notes" or "exhibits_only" when present.`);
+        }
+      }
+      if (item.variant != null && (typeof item.variant !== 'string' || !item.variant.trim())) {
+        err(`${at}.variant must be a non-empty string when present.`);
+      }
+      if (typeof item.checked === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(item.checked)) {
+        err(`${at}.checked must be YYYY-MM-DD.`);
+      }
+      if (typeof item.grant_url === 'string' && item.grant_url.trim() &&
+          !/apps\.fcc\.gov/i.test(item.grant_url) && !/fcc\.gov/i.test(item.grant_url)) {
+        err(`${at}.grant_url must be an fcc.gov URL.`);
+      }
+    };
+    const checkCa = (item, i) => {
+      const at = `${name} regulatory_6ghz.ca[${i}]`;
+      if (!isPlainObject(item)) { err(`${at} must be an object.`); return; }
+      ['ic_id', 'rel_6ghz_info', 'rel_url', 'checked'].forEach(k => {
+        if (typeof item[k] !== 'string' || !item[k].trim()) err(`${at}.${k} must be a non-empty string.`);
+      });
+      if (typeof item.checked === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(item.checked)) {
+        err(`${at}.checked must be YYYY-MM-DD.`);
+      }
+      if (typeof item.rel_url === 'string' && item.rel_url.trim() &&
+          !/(ised-isde\.canada\.ca|ic\.gc\.ca)/i.test(item.rel_url)) {
+        err(`${at}.rel_url must be an ISED/Canada regulator URL.`);
+      }
+      if (typeof item.rel_url === 'string' && /[?&]execution=/i.test(item.rel_url)) {
+        err(`${at}.rel_url must not be a session URL (execution=); use the REL search page.`);
+      }
+      if (item.ised_technologies != null) {
+        if (!Array.isArray(item.ised_technologies) || !item.ised_technologies.length ||
+            item.ised_technologies.some(t => typeof t !== 'string' || !t.trim())) {
+          err(`${at}.ised_technologies must be a non-empty array of strings when present.`);
+        }
+      }
+    };
+    if (reg.us != null) {
+      if (!Array.isArray(reg.us) || !reg.us.length) err(`${name} regulatory_6ghz.us must be a non-empty array when present.`);
+      else reg.us.forEach(checkUs);
+    }
+    if (reg.ca != null) {
+      if (!Array.isArray(reg.ca) || !reg.ca.length) err(`${name} regulatory_6ghz.ca must be a non-empty array when present.`);
+      else reg.ca.forEach(checkCa);
+    }
+    if (reg.us == null && reg.ca == null) err(`${name} regulatory_6ghz needs at least one of us or ca.`);
+  }
+  const notes = entry.regulatory_6ghz_notes;
+  if (notes != null) {
+    if (!Array.isArray(notes) || !notes.length) {
+      err(`${name} regulatory_6ghz_notes must be a non-empty array of { "note", "source_url" } (omit when unused).`);
+      return;
+    }
+    notes.forEach((item, i) => {
+      const at = `${name} regulatory_6ghz_notes[${i}]`;
+      if (!isPlainObject(item)) { err(`${at} must be an object.`); return; }
+      if (typeof item.note !== 'string' || !item.note.trim()) err(`${at}.note must be a non-empty string.`);
+      if (typeof item.source_url !== 'string' || !item.source_url.trim()) err(`${at}.source_url must be a non-empty string.`);
+    });
+  }
+}
+
 // supplemental_sources: [{ field, url }] for values that do not come from datasheet_url.
 function checkSupplementalSources(entry, idx) {
   const name = entryName(entry, idx);
@@ -288,7 +374,11 @@ function collectUrls(value, at, out) {
 }
 function checkUrls(label, record) {
   collectUrls(record, '', []).forEach(([at, value]) => {
-    urlProblems(value).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
+    // Regulator hosts are allowed on grant_url / rel_url and on regulatory_6ghz_notes source_url
+    // when the note quotes an FCC/ISED grant fact.
+    const allowRegulator = /(^|\.)(grant_url|rel_url)$/.test(at)
+      || /(^|\.)regulatory_6ghz_notes\[\d+\]\.source_url$/.test(at);
+    urlProblems(value, { allowRegulator }).forEach(problem => err(`${label} ${at} ${problem}: ${value}`));
   });
 }
 
@@ -339,6 +429,7 @@ try {
     checkLifecycleDates(entry, idx);
     checkInBoxSource(entry, idx);
     checkSupplementalSources(entry, idx);
+    checkRegulatory6GHz(entry, idx);
     checkUrls(entryName(entry, idx), entry);
   });
 

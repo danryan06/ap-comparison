@@ -253,6 +253,26 @@ Every other field is optional. `image_url` is optional because some APs have no 
   - Format: `"$1,000"` or `"unknown"` if not available
   - Use `"~$1,000"` for approximate prices
 
+### 6 GHz regulatory (Optional)
+
+Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/SP verdict; the site derives display text from `equipment_classes`.
+
+- **regulatory_6ghz**: Optional object with `us` and/or `ca` arrays (omit a country when unchecked).
+  - US entry: `{ "fcc_id", "equipment_classes", "grant_url", "checked", "evidence"? }`
+    - `equipment_classes` copies FCC codes from the grant (e.g. `["6ID"]`, `["6SD"]`, or both). Map grant class descriptions using the FCC Equipment Class list (`6ID` = 15E 6 GHz Low Power Indoor Access Point; `6SD` = 15E 6 GHz Standard Power Access Point; `6PP` = 15E 6 GHz Subordinate Indoor Device, displayed as Subordinate (LPI)). Do not infer a missing class from absence.
+    - For external-antenna variants that share a grant with an internal-antenna model, omit `6ID` from displayed `equipment_classes` (47 CFR 15.407(a)(10) requires a permanently attached integrated antenna for LPI) and quote the shared grant's full class list in `regulatory_6ghz_notes`.
+    - `grant_url` is an apps.fcc.gov URL that displays the grant. Never cite third-party mirrors.
+    - `checked` is an ISO date (`YYYY-MM-DD`) when the grant was verified.
+    - `evidence` (optional, for shared FCC IDs): `"grant_notes"` when the model is named in application Notes or grant comments; `"exhibits_only"` when it appears only in exhibit titles/filenames.
+    - `variant` (optional): short SKU/placement label from the grant text when a model has more than one US grant (e.g. `"indoor"`, `"outdoor"`). The site shows `United States (indoor, UDX-…)`.
+  - Site display: detail/compare show a **6 GHz power modes** row (LPI / SP / Subordinate pills from `equipment_classes`) after Wi-Fi Generation & Radios — not a separate bottom section. SP still depends on vendor software and AFC; the info control explains that.
+  - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked", "ised_technologies"? }`
+    - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim. When the IC ID is on REL but has no RSS-248 (6 GHz) emission rows, use `"Not listed for 6 GHz in Canada (ISED)"`.
+    - `rel_url` must be a stable ISED REL URL (ised-isde.canada.ca or sms-sgs.ic.gc.ca). Prefer the REL search page `https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments` — do not store session URLs with `execution=` parameters (they expire). The site shows the IC ID next to the link so readers can look the listing up.
+    - `ised_technologies` (optional): distinct RSS-248 Emission Details **Technology** values from the REL (e.g. `["Low-power indoor access point"]`). Omit when there are no RSS248 rows.
+  - Multiple IDs for one model (e.g. indoor and outdoor) are separate array entries.
+- **regulatory_6ghz_notes**: Optional array of `{ "note", "source_url" }` for vendor-hosted statements (for example external-antenna variants that run SP only). Source must be the vendor's own site.
+
 ### End of Sale Information (Optional)
 
 - Each date is written `"August 7, 2025"` or `"2025-08-07"`. When the vendor attaches a qualifier to the date, keep it verbatim after the date and a space, for example `"December 31, 2026 or till stocks last"`. The qualifier starts with a word or a parenthesis, not another number or date. The date must exist on the calendar: `"February 29, 2024"` passes, `"February 29, 2026"` and `"April 31, 2026"` fail.
@@ -347,8 +367,8 @@ See `templates/mount_template.json`. The example values there are illustrative o
 
 ## Notes
 
-- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`, `environmental_certifications`, `supplemental_sources`. Objects: `antenna_gain_dbi`, `beamwidth`, and the gain or beamwidth object inside a mode.
-- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `supplemental_sources`, `antenna_modes`, `in_box`, `in_box_source`, and `in_box_condition` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
+- Strings are the default. Arrays: `antenna_type`, `radios_iot_features`, `antenna_modes`, `in_box`, `environmental_certifications`, `supplemental_sources`, `regulatory_6ghz_notes`. Objects: `antenna_gain_dbi`, `beamwidth`, the gain or beamwidth object inside a mode, and `regulatory_6ghz`.
+- `hardened`, `operating_humidity`, `ingress_protection`, `hazloc_certification`, `environmental_certifications` (with its source), `supplemental_sources`, `antenna_modes`, `in_box`, `in_box_source`, `in_box_condition`, `regulatory_6ghz`, and `regulatory_6ghz_notes` are omitted when they do not apply. `hardened` is omitted rather than set to `false`. `in_box: []` means the document lists nothing that ships unconditionally. Do not set the other optional fields to empty strings or empty arrays just to hold a place.
 - Use `"unknown"` for a missing `msrp`. The site does not display that field.
 - Do not infer a number, temperature, certification class, or antenna type that the vendor documentation does not state.
 - Every factual value comes from a vendor-hosted English document. The datasheet_url document is the default source; anything else is listed in `supplemental_sources`.

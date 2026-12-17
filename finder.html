@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=16" />
+  <link rel="stylesheet" href="style.css?v=17" />
   <script src="usage.js?v=1" data-site="ap" data-page="finder"></script>
   <script data-goatcounter="https://apcomparison.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -58,6 +58,12 @@
           <legend>Wi-Fi generation</legend>
           <div id="wifi-options" class="opt-list opt-row"></div>
           <p class="ff-hint">Tick each generation you will accept.</p>
+        </fieldset>
+
+        <fieldset class="ff-group">
+          <legend>6 GHz power modes</legend>
+          <div id="power-mode-options" class="opt-list"></div>
+          <p class="ff-hint">Based on FCC grant classes (not vendor software).</p>
         </fieldset>
 
         <fieldset class="ff-group">
@@ -116,7 +122,7 @@
 
   <button id="compare-fab" class="btn-primary floating-compare" style="display:none;" type="button" disabled>Compare (0)</button>
 
-  <script src="ap-format.js?v=8"></script>
+  <script src="ap-format.js?v=10"></script>
   <script>
     const DATA_URL = 'ap_data.json';
     // Generations, newest first. A ticked generation matches that generation only.
@@ -142,6 +148,12 @@
       { id: 'hardened', label: 'Hardened' }
     ];
 
+    const powerModeOptions = [
+      { id: 'any', value: 'any', label: 'Any' },
+      { id: 'sp', value: 'sp', label: 'SP certified' },
+      { id: 'lpi_only', value: 'lpi_only', label: 'LPI only (no SP)' }
+    ];
+
     const state = {
       wifi: new Set(),
       poe: new Set(),
@@ -149,12 +161,14 @@
       env: new Set(),
       vendors: new Set(),
       antenna: new Set(),
-      form: new Set()
+      form: new Set(),
+      power_mode: new Set()
     };
     const CHIP_LABELS = {
       poe: value => `Runs on ${(poeOptions.find(o => o.id === value) || {}).label || value}`,
       uplink: value => (uplinkOptions.find(o => o.id === value) || {}).label || value,
-      env: value => (envOptions.find(o => o.id === value) || {}).label || value
+      env: value => (envOptions.find(o => o.id === value) || {}).label || value,
+      power_mode: value => (powerModeOptions.find(o => o.value === value) || {}).label || value
     };
 
     const selectedIds = new Set(); // For comparison
@@ -210,6 +224,7 @@
 
     function buildFilterOptions() {
       renderCheckboxGroup('wifi-options', wifiOptions, 'wifi');
+      renderRadioGroup('power-mode-options', powerModeOptions, 'power_mode');
       renderCheckboxGroup('poe-options', poeOptions, 'poe');
       renderCheckboxGroup('uplink-options', uplinkOptions, 'uplink');
       renderCheckboxGroup('env-options', envOptions, 'env');
@@ -270,6 +285,36 @@
       });
     }
 
+    function renderRadioGroup(targetId, options, type) {
+      const container = document.getElementById(targetId);
+      container.innerHTML = '';
+      const name = `filter-${type}`;
+      options.forEach(option => {
+        const id = `${type}-${option.id || slugify(option.value || option.label)}`;
+        const label = document.createElement('label');
+        label.className = 'opt';
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = name;
+        input.id = id;
+        input.dataset.filterType = type;
+        input.dataset.filterValue = option.value || option.id;
+        if (option.value === 'any') input.checked = !state[type].size || state[type].has('any');
+        else if (state[type].has(option.value)) input.checked = true;
+        input.addEventListener('change', () => {
+          if (!input.checked) return;
+          state[type].clear();
+          if (option.value !== 'any') state[type].add(option.value);
+          applyFilters();
+        });
+        const span = document.createElement('span');
+        span.textContent = option.label;
+        label.appendChild(input);
+        label.appendChild(span);
+        container.appendChild(label);
+      });
+    }
+
     function toggleSelection(type, value, checked) {
       const targetSet = state[type];
       if (!targetSet) return;
@@ -309,6 +354,10 @@
       if (state.vendors.size && !state.vendors.has(entry.vendor)) return false;
       if (state.form.size && !state.form.has(entry.form_factor)) return false;
       if (!antennaMatchesAny(entry.antenna_type, state.antenna)) return false;
+      if (state.power_mode.size) {
+        const mode = Array.from(state.power_mode)[0];
+        if (!matchesPowerModeFilter(entry, mode)) return false;
+      }
       return true;
     }
 
@@ -443,6 +492,7 @@
         const option = wifiOptions.find(opt => opt.id === value);
         return option ? option.label : value;
       });
+      pushChips('power_mode', state.power_mode, CHIP_LABELS.power_mode);
       pushChips('env', state.env, CHIP_LABELS.env);
       pushChips('poe', state.poe, CHIP_LABELS.poe);
       pushChips('uplink', state.uplink, CHIP_LABELS.uplink);
@@ -483,13 +533,18 @@
       const selector = `input[data-filter-type="${type}"][data-filter-value="${escapeAttrValue(value)}"]`;
       const input = document.querySelector(selector);
       if (input) input.checked = false;
+      if (type === 'power_mode') {
+        const any = document.querySelector('input[data-filter-type="power_mode"][data-filter-value="any"]');
+        if (any) any.checked = true;
+      }
       applyFilters();
     }
 
     function clearAllFilters() {
       Object.keys(state).forEach(key => state[key].clear());
       document.querySelectorAll('input[data-filter-type]').forEach(input => {
-        input.checked = false;
+        if (input.type === 'radio' && input.dataset.filterValue === 'any') input.checked = true;
+        else input.checked = false;
       });
       selectedIds.clear();
       applyFilters();
@@ -509,7 +564,7 @@
       if (matches.length === 0) return;
 
       const primaryKeys = [
-        'vendor','model','wifi_gen_radios','spatial_streams','min_poe_class',
+        'vendor','model','wifi_gen_radios','6ghz_power_modes','spatial_streams','min_poe_class',
         'recommended_poe','behavior_min_power','ethernet_ports_speed',
         'radios_iot_features','antenna_type','form_factor','dimensions',
         'weight','antenna_connectors','operating_temp_range','datasheet_url'
@@ -521,7 +576,8 @@
         return needsQuotes ? '"' + s.replace(/"/g, '""') + '"' : s;
       }
 
-      function normalizeString(value, key) {
+      function normalizeString(value, key, entry) {
+        if (key === '6ghz_power_modes') return formatPowerModesCsv(entry);
         if (key === 'antenna_type') return formatAntennaType(value);
         if (key === 'antenna_gain_dbi') return formatBandObject(value, 'gain');
         if (key === 'beamwidth') return formatBandObject(value, 'beam');
@@ -533,17 +589,17 @@
         return String(value);
       }
 
-      const keys = Object.keys(matches[0]).filter(key => !key.startsWith('_'));
+      const keys = Object.keys(matches[0]).filter(key => !key.startsWith('_') && key !== 'regulatory_6ghz' && key !== 'regulatory_6ghz_notes');
       const orderedKeys = [
-        ...primaryKeys.filter(k => keys.includes(k)),
+        ...primaryKeys.filter(k => k === '6ghz_power_modes' || keys.includes(k)),
         ...keys.filter(k => !primaryKeys.includes(k) && k !== 'msrp').sort()
       ];
 
       const headers = orderedKeys.map(k => escapeCsvValue(k));
       const rows = matches.map(entry => {
         return orderedKeys.map(k => {
-          const v = entry[k];
-          const s = normalizeString(v, k);
+          const v = k === '6ghz_power_modes' ? null : entry[k];
+          const s = normalizeString(v, k, entry);
           return escapeCsvValue(s);
         });
       });
