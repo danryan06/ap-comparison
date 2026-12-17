@@ -55,5 +55,7 @@ jobs:
         run: node .github/scripts/test-antenna-finder-link.js
       - name: Test Finder Wi-Fi filters
         run: node .github/scripts/test-wifi-filter.js
+      - name: Test 6 GHz power-mode helpers
+        run: node .github/scripts/test-power-modes.js
       - name: Test data validator rules
         run: node .github/scripts/test-validate-data.js

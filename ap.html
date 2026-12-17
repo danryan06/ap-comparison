@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=16" />
+  <link rel="stylesheet" href="style.css?v=17" />
   <script src="usage.js?v=1" data-site="ap" data-page="detail"></script>
   <script data-goatcounter="https://apcomparison.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -57,7 +57,7 @@
     </div>
   </dialog>
 
-  <script src="ap-format.js?v=9"></script>
+  <script src="ap-format.js?v=10"></script>
   <script src="fresh.js?v=4"></script>
   <script>
     const DATA_URL = 'ap_data.json';
@@ -185,24 +185,27 @@
       if (!currentEntry) return;
       
       const primaryKeys = [
-        'vendor','model','wifi_gen_radios','spatial_streams','min_poe_class',
+        'vendor','model','wifi_gen_radios','spatial_streams','power_modes_6ghz','min_poe_class',
         'recommended_poe','behavior_min_power','ethernet_ports_speed',
         'radios_iot_features','antenna_type','antenna_gain_dbi','beamwidth','form_factor','dimensions',
         'weight','antenna_connectors','operating_temp_range','operating_humidity','ingress_protection','datasheet_url'
       ];
       const keys = Object.keys(currentEntry);
       const orderedKeys = [
-        ...primaryKeys.filter(k => keys.includes(k)),
-        ...keys.filter(k => !primaryKeys.includes(k) && k !== 'msrp').sort()
+        ...primaryKeys.filter(k => k === 'power_modes_6ghz' || keys.includes(k)),
+        ...keys.filter(k => !primaryKeys.includes(k) && k !== 'msrp' && k !== 'regulatory_6ghz' && k !== 'regulatory_6ghz_notes').sort()
       ];
 
       // Build CSV header
-      const headers = orderedKeys.map(k => escapeCsvValue(k));
+      const headers = orderedKeys.map(k => escapeCsvValue(k === 'power_modes_6ghz' ? '6ghz_power_modes' : k));
       
       // Build CSV row
       const values = orderedKeys.map(k => {
-        const v = currentEntry[k];
         let s;
+        if (k === 'power_modes_6ghz') {
+          s = formatPowerModesCsv(currentEntry);
+        } else {
+        const v = currentEntry[k];
         if (k === 'antenna_type') {
           s = formatAntennaType(v);
         } else if (k === 'antenna_modes') {
@@ -217,6 +220,7 @@
           s = JSON.stringify(v);
         } else {
           s = normalizeString(v);
+        }
         }
         return escapeCsvValue(s);
       });
@@ -268,7 +272,7 @@
       end_of_support_date: 'End of Support Date',
       end_of_sale_url: 'End of Sale URL',
       manufacturer_suggested_replacement: 'Manufacturer Suggested Replacement',
-      regulatory_6ghz: 'FCC certified (6 GHz)',
+      regulatory_6ghz: '6 GHz power modes',
       regulatory_6ghz_notes: '6 GHz Regulatory Notes'
     };
 
@@ -938,167 +942,237 @@
           }
         ];
 
-        const REGULATOR_NOTE_HOSTS = [
-          'fcc.gov', 'apps.fcc.gov', 'ecfr.gov', 'ic.gc.ca', 'canada.ca', 'ised-isde.canada.ca'
-        ];
-        const isRegulatorNoteSource = (url) => {
-          try {
-            const host = new URL(url).hostname.toLowerCase();
-            return REGULATOR_NOTE_HOSTS.some(d => host === d || host.endsWith(`.${d}`));
-          } catch (e) {
-            return false;
-          }
-        };
-        const usGrantRowKey = (item, entries) => {
-          if (!Array.isArray(entries) || entries.length <= 1) return 'United States';
-          const fcc = item && item.fcc_id ? String(item.fcc_id) : '';
-          const variant = item && item.variant ? String(item.variant).trim() : '';
-          if (variant && fcc) return `United States (${variant}, ${fcc})`;
-          if (fcc) return `United States (${fcc})`;
-          return 'United States';
-        };
         const noteRowKey = (note, notes) => {
-          const kind = isRegulatorNoteSource(note && note.source_url) ? 'FCC note' : 'Vendor note';
+          const kind = isRegulatoryNoteSource(note && note.source_url) ? 'FCC note' : 'Vendor note';
           if (!Array.isArray(notes) || notes.length <= 1) return kind;
           const same = notes.filter(n => n && n.note &&
-            isRegulatorNoteSource(n.source_url) === isRegulatorNoteSource(note.source_url));
+            isRegulatoryNoteSource(n.source_url) === isRegulatoryNoteSource(note.source_url));
           if (same.length <= 1) return kind;
           const idx = same.indexOf(note) + 1;
           return `${kind} (${idx})`;
         };
 
-        const renderRegulatory6GHz = () => {
+        const POWER_MODE_EXPLAINER =
+          'LPI: low power indoor, no AFC needed. SP: standard power, higher power indoors or outdoors, requires an AFC service. Subordinate: an indoor device controlled by an LPI AP. These are FCC certifications; whether a mode is enabled also depends on the vendor\'s software.';
+
+        const appendPowerModePill = (parent, label, certified) => {
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.className = 'pm-pill' + (certified ? ' pm-pill-on' : ' pm-pill-off');
+          pill.setAttribute('aria-pressed', certified ? 'true' : 'false');
+          if (certified) {
+            const check = iconSvg(CHECK_ICON, 12);
+            check.classList.add('pm-pill-check');
+            pill.appendChild(check);
+          }
+          pill.appendChild(document.createTextNode(label));
+          parent.appendChild(pill);
+          return pill;
+        };
+
+        const renderPowerModesRow = (isLast) => {
           const reg = (entry.regulatory_6ghz && typeof entry.regulatory_6ghz === 'object')
             ? entry.regulatory_6ghz
             : null;
           const notes = Array.isArray(entry.regulatory_6ghz_notes) ? entry.regulatory_6ghz_notes : [];
-          const rows = [];
-          const pushCountry = (label, entries, keyFn) => {
-            if (!Array.isArray(entries) || !entries.length) return;
-            entries.forEach((item) => {
-              if (!item || typeof item !== 'object') return;
-              const key = keyFn ? keyFn(item, entries) : label;
-              rows.push({ key, item, country: label });
-            });
-          };
-          if (reg) {
-            pushCountry('United States', reg.us, usGrantRowKey);
-            pushCountry('Canada', reg.ca, (item, entries) =>
-              entries.length > 1 && item.ic_id ? `Canada (${item.ic_id})` : 'Canada');
-          }
-          // Notes-only (e.g. C-460E): show US placeholder when there are notes but no US classes.
-          const hasUsClasses = Array.isArray(reg && reg.us) && reg.us.length > 0;
-          if (!hasUsClasses && notes.length) {
-            rows.unshift({
-              key: 'United States',
-              item: { _notesOnly: true },
-              country: 'United States'
-            });
-          }
-          if (!rows.length && !notes.length) return;
+          const us = usGrantClasses(entry);
+          if (!us.length && !notes.length && !(reg && Array.isArray(reg.ca) && reg.ca.length)) return;
 
-          addSectionHeader(detailsEl, 'FCC certified (6 GHz)');
-          rows.forEach((row, index) => {
-            const isLast = index === rows.length - 1 && !notes.length;
-            const keyDiv = document.createElement('div');
-            keyDiv.className = 'key';
-            if (isLast) keyDiv.classList.add('last-field');
-            keyDiv.textContent = row.key;
-            const valDiv = document.createElement('div');
-            valDiv.className = 'val';
-            if (isLast) valDiv.classList.add('last-field');
+          const keyDiv = document.createElement('div');
+          keyDiv.className = 'key' + (isLast ? ' last-field' : '');
+          const labelWrap = document.createElement('span');
+          labelWrap.className = 'pm-label-wrap';
+          labelWrap.appendChild(document.createTextNode('6 GHz power modes'));
+          const infoBtn = document.createElement('button');
+          infoBtn.type = 'button';
+          infoBtn.className = 'pm-info-btn';
+          infoBtn.setAttribute('aria-label', 'About 6 GHz power modes');
+          infoBtn.setAttribute('title', POWER_MODE_EXPLAINER);
+          infoBtn.textContent = 'i';
+          labelWrap.appendChild(infoBtn);
+          keyDiv.appendChild(labelWrap);
 
-            if (row.item && row.item._notesOnly) {
-              valDiv.textContent = '6 GHz not certified (see note)';
-            } else if (row.country === 'United States') {
-              const label = formatRegulatory6GHzClasses(row.item.equipment_classes);
-              const codes = formatRegulatory6GHzClassCodes(row.item.equipment_classes);
-              const grantUrl = safeUrl(row.item.grant_url);
-              if (label && grantUrl) {
+          const valDiv = document.createElement('div');
+          valDiv.className = 'val' + (isLast ? ' last-field' : '');
+          const row = document.createElement('div');
+          row.className = 'pm-row';
+          const flyoutId = 'pm-flyout-' + apSlug(entry);
+          const triggers = [];
+
+          const marker = powerModeMarker(entry);
+          if (marker && marker.key === 'disabled') {
+            const markBtn = document.createElement('button');
+            markBtn.type = 'button';
+            markBtn.className = 'pm-marker pm-marker-danger';
+            markBtn.textContent = marker.label;
+            triggers.push(markBtn);
+            row.appendChild(markBtn);
+          } else {
+            const grants = us.length ? us : [null];
+            const multi = us.length > 1;
+            grants.forEach((grant) => {
+              const line = document.createElement('div');
+              line.className = 'pm-sku-line';
+              if (multi && grant) {
+                const sku = document.createElement('span');
+                sku.className = 'pm-sku-label';
+                sku.textContent = powerModeSkuLabel(grant) || grant.fcc_id || 'SKU';
+                line.appendChild(sku);
+              }
+              const pills = document.createElement('span');
+              pills.className = 'pm-pills';
+              if (!grant) {
+                // should not reach here for disabled
+              } else {
+                triggers.push(appendPowerModePill(pills, 'LPI', grantHasClass(grant, '6ID')));
+                triggers.push(appendPowerModePill(pills, 'SP', grantHasClass(grant, '6SD')));
+                if (grantHasClass(grant, '6PP')) {
+                  triggers.push(appendPowerModePill(pills, 'Subordinate', true));
+                }
+              }
+              line.appendChild(pills);
+              row.appendChild(line);
+            });
+            if (marker) {
+              const markBtn = document.createElement('button');
+              markBtn.type = 'button';
+              markBtn.className = 'pm-marker pm-marker-' + marker.style;
+              markBtn.textContent = marker.label;
+              triggers.push(markBtn);
+              row.appendChild(markBtn);
+            }
+          }
+
+          const flyout = document.createElement('div');
+          flyout.id = flyoutId;
+          flyout.className = 'pm-flyout';
+          flyout.hidden = true;
+          flyout.setAttribute('role', 'region');
+          flyout.setAttribute('aria-label', '6 GHz power mode details');
+
+          const fillFlyout = () => {
+            flyout.textContent = '';
+            if (marker && marker.explanation) {
+              const p = document.createElement('p');
+              p.className = 'pm-flyout-lead';
+              p.textContent = marker.explanation;
+              flyout.appendChild(p);
+            }
+            us.forEach((grant) => {
+              const block = document.createElement('div');
+              block.className = 'pm-flyout-grant';
+              const title = document.createElement('div');
+              title.className = 'pm-flyout-grant-title';
+              const sku = powerModeSkuLabel(grant);
+              title.textContent = sku
+                ? `${sku} · FCC ID ${grant.fcc_id || '—'}`
+                : `FCC ID ${grant.fcc_id || '—'}`;
+              block.appendChild(title);
+              const meta = document.createElement('div');
+              meta.className = 'pm-flyout-meta';
+              const grantUrl = safeUrl(grant.grant_url);
+              if (grantUrl) {
                 const link = document.createElement('a');
                 link.href = grantUrl;
                 link.target = '_blank';
                 link.rel = 'noopener noreferrer';
-                link.textContent = label;
-                link.title = codes || label;
-                link.style.color = 'var(--accent)';
-                link.style.textDecoration = 'underline';
-                valDiv.appendChild(link);
-              } else {
-                valDiv.textContent = label || 'not stated';
+                link.textContent = 'View grant';
+                meta.appendChild(link);
               }
-              if (codes && label) {
-                const codeSpan = document.createElement('span');
-                codeSpan.className = 'muted';
-                codeSpan.style.marginLeft = '0.4em';
-                codeSpan.style.fontSize = '0.9em';
-                codeSpan.textContent = `(${(row.item.equipment_classes || []).join(', ')})`;
-                codeSpan.title = codes;
-                valDiv.appendChild(codeSpan);
+              if (grant.checked) {
+                if (meta.childNodes.length) meta.appendChild(document.createTextNode(' · '));
+                meta.appendChild(document.createTextNode(`Checked ${grant.checked}`));
               }
-              if (row.item.evidence) {
-                const ev = document.createElement('span');
-                ev.className = 'muted';
-                ev.style.marginLeft = '0.4em';
-                ev.style.fontSize = '0.85em';
-                ev.textContent = row.item.evidence === 'exhibits_only'
-                  ? '· exhibits only'
-                  : '· grant notes';
-                ev.title = row.item.evidence === 'exhibits_only'
-                  ? 'Model named in exhibit titles/filenames only, not in grant application fields'
-                  : 'Model named in grant application Notes or grant comments';
-                valDiv.appendChild(ev);
+              block.appendChild(meta);
+              if (grant.evidence === 'exhibits_only') {
+                const ev = document.createElement('div');
+                ev.className = 'pm-flyout-evidence';
+                ev.textContent = 'Model named only in the grant\'s exhibits';
+                block.appendChild(ev);
               }
-              if (row.item.fcc_id) {
-                valDiv.appendChild(document.createTextNode(` · FCC ID ${row.item.fcc_id}`));
+              flyout.appendChild(block);
+            });
+            notes.forEach((note) => {
+              if (!note || !note.note) return;
+              const n = document.createElement('div');
+              n.className = 'pm-flyout-note';
+              const kind = document.createElement('strong');
+              kind.textContent = noteRowKey(note, notes) + ': ';
+              n.appendChild(kind);
+              n.appendChild(document.createTextNode(note.note));
+              const src = safeUrl(note.source_url);
+              if (src) {
+                n.appendChild(document.createTextNode(' '));
+                const link = document.createElement('a');
+                link.href = src;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.textContent = '(source)';
+                n.appendChild(link);
               }
-            } else {
-              const info = row.item.rel_6ghz_info || 'not stated';
-              const relUrl = safeUrl(row.item.rel_url);
+              flyout.appendChild(n);
+            });
+            const caItems = reg && Array.isArray(reg.ca) ? reg.ca : [];
+            caItems.forEach((ca) => {
+              const caBlock = document.createElement('div');
+              caBlock.className = 'pm-flyout-ca';
+              const line = document.createElement('div');
+              line.textContent = canadaSummaryLine(ca);
+              caBlock.appendChild(line);
+              const techs = Array.isArray(ca.ised_technologies) ? ca.ised_technologies.filter(Boolean) : [];
+              if (techs.length) {
+                const techLine = document.createElement('div');
+                techLine.textContent = 'ISED lists: ' + techs.join('; ');
+                caBlock.appendChild(techLine);
+              }
+              const idLine = document.createElement('div');
+              idLine.className = 'pm-flyout-meta';
+              if (ca.ic_id) idLine.appendChild(document.createTextNode(`IC ${ca.ic_id}`));
+              const relUrl = safeUrl(ca.rel_url);
               if (relUrl) {
+                if (idLine.childNodes.length) idLine.appendChild(document.createTextNode(' · '));
                 const link = document.createElement('a');
                 link.href = relUrl;
                 link.target = '_blank';
                 link.rel = 'noopener noreferrer';
-                link.textContent = info;
-                link.style.color = 'var(--accent)';
-                link.style.textDecoration = 'underline';
-                valDiv.appendChild(link);
-              } else {
-                valDiv.textContent = info;
+                link.textContent = 'ISED REL search';
+                idLine.appendChild(link);
               }
-              if (row.item.ic_id) {
-                valDiv.appendChild(document.createTextNode(` · IC ${row.item.ic_id}`));
+              caBlock.appendChild(idLine);
+              if (isedDiffersFromFcc(entry, ca)) {
+                const diff = document.createElement('div');
+                diff.className = 'pm-flyout-diff';
+                diff.textContent = "ISED's listing differs from the FCC grant";
+                caBlock.appendChild(diff);
               }
-            }
-            detailsEl.appendChild(keyDiv);
-            detailsEl.appendChild(valDiv);
+              flyout.appendChild(caBlock);
+            });
+          };
+
+          let open = false;
+          const setOpen = (next) => {
+            open = next;
+            flyout.hidden = !open;
+            triggers.forEach(t => t.setAttribute('aria-expanded', open ? 'true' : 'false'));
+            if (open) fillFlyout();
+          };
+          triggers.forEach((t) => {
+            t.setAttribute('aria-controls', flyoutId);
+            t.setAttribute('aria-expanded', 'false');
+            t.addEventListener('click', () => setOpen(!open));
+          });
+          infoBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            window.alert(POWER_MODE_EXPLAINER);
+          });
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && open) setOpen(false);
           });
 
-          notes.forEach((note, idx) => {
-            if (!note || !note.note) return;
-            const isLast = idx === notes.length - 1;
-            const keyDiv = document.createElement('div');
-            keyDiv.className = 'key';
-            if (isLast) keyDiv.classList.add('last-field');
-            keyDiv.textContent = noteRowKey(note, notes);
-            const valDiv = document.createElement('div');
-            valDiv.className = 'val';
-            if (isLast) valDiv.classList.add('last-field');
-            valDiv.appendChild(document.createTextNode(note.note));
-            const src = safeUrl(note.source_url);
-            if (src) {
-              valDiv.appendChild(document.createTextNode(' '));
-              const link = document.createElement('a');
-              link.href = src;
-              link.target = '_blank';
-              link.rel = 'noopener noreferrer';
-              link.textContent = '(source)';
-              valDiv.appendChild(link);
-            }
-            detailsEl.appendChild(keyDiv);
-            detailsEl.appendChild(valDiv);
-          });
+          valDiv.appendChild(row);
+          valDiv.appendChild(flyout);
+          detailsEl.appendChild(keyDiv);
+          detailsEl.appendChild(valDiv);
         };
 
         // Render sections
@@ -1138,8 +1212,12 @@
           if (rows.length > 0) {
             addSectionHeader(detailsEl, section.title);
             rows.forEach((row, index) => {
-              const isLast = index === rows.length - 1;
-              renderKV(row.key, row.value, isLast);
+              const isLastField = index === rows.length - 1;
+              const powerAfter = section.title === 'Basic Information' && row.key === 'wifi_gen_radios';
+              // Power modes sits under Wi-Fi Generation; it is last only when no later basic fields exist.
+              const powerIsLast = powerAfter && isLastField;
+              renderKV(row.key, row.value, powerAfter ? false : isLastField);
+              if (powerAfter) renderPowerModesRow(powerIsLast);
             });
           }
           if (section.title === 'Antenna Specifications' && rows.length > 0 && antennaFinderHref(entry)) {
@@ -1158,8 +1236,6 @@
             renderMounting(detailsEl, entry, mounts, mountImages);
           }
         });
-
-        renderRegulatory6GHz();
 
         // Render any remaining fields not in sections
         const allSectionFields = sections.flatMap(s => s.fields);

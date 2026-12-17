@@ -90,6 +90,163 @@ function formatRegulatory6GHzClassCodes(classes) {
     .join(', ');
 }
 
+const ISED_TECH_TO_FCC = {
+  'Low-power indoor access point': '6ID',
+  'Standard-power access point': '6SD',
+  'Indoor subordinate device': '6PP',
+  'Very low-power device': '6XD'
+};
+
+const REGULATOR_NOTE_HOSTS_FOR_FORMAT = [
+  'fcc.gov', 'apps.fcc.gov', 'ecfr.gov', 'ic.gc.ca', 'canada.ca', 'ised-isde.canada.ca'
+];
+
+function isRegulatoryNoteSource(url) {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return REGULATOR_NOTE_HOSTS_FOR_FORMAT.some(d => host === d || host.endsWith(`.${d}`));
+  } catch (e) {
+    return false;
+  }
+}
+
+function usGrantClasses(entry) {
+  const us = entry && entry.regulatory_6ghz && Array.isArray(entry.regulatory_6ghz.us)
+    ? entry.regulatory_6ghz.us
+    : [];
+  return us;
+}
+
+function grantHasClass(grant, code) {
+  const want = String(code || '').toUpperCase();
+  return Array.isArray(grant && grant.equipment_classes) &&
+    grant.equipment_classes.some(c => String(c || '').toUpperCase() === want);
+}
+
+function entryHasClass(entry, code) {
+  return usGrantClasses(entry).some(g => grantHasClass(g, code));
+}
+
+/** Short SKU label for multi-grant rows, e.g. "Indoor SKU". */
+function powerModeSkuLabel(grant) {
+  const v = grant && grant.variant ? String(grant.variant).trim() : '';
+  if (!v) return '';
+  const nice = v.charAt(0).toUpperCase() + v.slice(1);
+  return /sku$/i.test(nice) ? nice : `${nice} SKU`;
+}
+
+/**
+ * Status marker after pills (at most one), priority:
+ * disabled > external antennas SP only > vendor conflict.
+ */
+function powerModeMarker(entry) {
+  const notes = Array.isArray(entry && entry.regulatory_6ghz_notes) ? entry.regulatory_6ghz_notes : [];
+  const us = usGrantClasses(entry);
+  const noteText = notes.map(n => (n && n.note) || '').join('\n');
+
+  if (!us.length && notes.length) {
+    return {
+      key: 'disabled',
+      label: '6 GHz disabled in the US',
+      style: 'danger',
+      explanation: 'This model has no US 6 GHz equipment-class grant in the data; see the note for why.'
+    };
+  }
+
+  if (/external[- ]antenna/i.test(noteText)) {
+    return {
+      key: 'external_sp',
+      label: 'External antennas: SP only',
+      style: 'info',
+      explanation: 'External-antenna variants are shown without LPI because FCC rules require a permanently attached integrated antenna for low-power indoor operation.'
+    };
+  }
+
+  const vendorNotes = notes.filter(n => n && n.note && !isRegulatoryNoteSource(n.source_url));
+  if (vendorNotes.length) {
+    const vtext = vendorNotes.map(n => n.note).join('\n');
+    if (/conflict|lists .+ as supporting|documentation|vendor|datasheet|Table \d/i.test(vtext)) {
+      return {
+        key: 'vendor',
+        label: 'Vendor says otherwise',
+        style: 'warning',
+        explanation: 'A vendor document describes 6 GHz power modes differently from the FCC grant classes recorded here.'
+      };
+    }
+  }
+  return null;
+}
+
+function canadaRelListed(caItem) {
+  if (!caItem || typeof caItem !== 'object') return false;
+  const info = String(caItem.rel_6ghz_info || '');
+  return !/^Not listed for 6 GHz in Canada \(ISED\)$/i.test(info.trim());
+}
+
+function canadaSummaryLine(caItem) {
+  if (!caItem) return '';
+  return canadaRelListed(caItem)
+    ? 'Canada: 6 GHz certified (ISED)'
+    : 'Canada: not listed for 6 GHz (ISED)';
+}
+
+/** True when ISED Technology set does not match FCC classes (canonical types only). */
+function isedDiffersFromFcc(entry, caItem) {
+  const techs = Array.isArray(caItem && caItem.ised_technologies) ? caItem.ised_technologies : [];
+  if (!techs.length) return false;
+  const mapped = new Set();
+  let hasNonClass = false;
+  techs.forEach(t => {
+    const code = ISED_TECH_TO_FCC[t];
+    if (code) mapped.add(code);
+    else hasNonClass = true;
+  });
+  if (hasNonClass) return true;
+  const fcc = new Set();
+  usGrantClasses(entry).forEach(g => {
+    (g.equipment_classes || []).forEach(c => {
+      const u = String(c || '').toUpperCase();
+      if (u === '6ID' || u === '6SD' || u === '6PP' || u === '6XD') fcc.add(u);
+    });
+  });
+  if (!fcc.size) return mapped.size > 0;
+  if (mapped.size !== fcc.size) return true;
+  for (const c of mapped) if (!fcc.has(c)) return true;
+  return false;
+}
+
+/** CSV / compare plain text, e.g. "LPI; SP" or "Indoor SKU: LPI; SP | Outdoor SKU: SP". */
+function formatPowerModesCsv(entry) {
+  const marker = powerModeMarker(entry);
+  if (marker && marker.key === 'disabled') return marker.label;
+  const us = usGrantClasses(entry);
+  if (!us.length) return '';
+  const multi = us.length > 1;
+  const parts = us.map(grant => {
+    const modes = [];
+    if (grantHasClass(grant, '6ID')) modes.push('LPI');
+    if (grantHasClass(grant, '6SD')) modes.push('SP');
+    if (grantHasClass(grant, '6PP')) modes.push('Subordinate');
+    const body = modes.join('; ') || 'none';
+    if (!multi) return body;
+    const sku = powerModeSkuLabel(grant) || (grant.fcc_id || 'SKU');
+    return `${sku}: ${body}`;
+  });
+  return parts.join(' | ');
+}
+
+/** Finder filter: 'any' | 'sp' | 'lpi_only'. */
+function matchesPowerModeFilter(entry, filter) {
+  if (!filter || filter === 'any') return true;
+  const us = usGrantClasses(entry);
+  if (!us.length) return false;
+  const hasSp = entryHasClass(entry, '6SD');
+  const hasLpi = entryHasClass(entry, '6ID');
+  if (filter === 'sp') return hasSp;
+  if (filter === 'lpi_only') return hasLpi && !hasSp;
+  return true;
+}
+
 
 // min_poe_class -> 1 (802.3af), 2 (802.3at), 3 (802.3bt), 0 (none or not stated).
 function poeLevel(value) {
@@ -379,6 +536,18 @@ if (typeof module !== "undefined" && module.exports) {
     regulatory6GHzClassLabel,
     formatRegulatory6GHzClasses,
     formatRegulatory6GHzClassCodes,
+    ISED_TECH_TO_FCC,
+    isRegulatoryNoteSource,
+    usGrantClasses,
+    grantHasClass,
+    entryHasClass,
+    powerModeSkuLabel,
+    powerModeMarker,
+    canadaRelListed,
+    canadaSummaryLine,
+    isedDiffersFromFcc,
+    formatPowerModesCsv,
+    matchesPowerModeFilter,
     normalizeForSlug,
     safeUrl,
     DETAIL_BACK_STORAGE_KEY,

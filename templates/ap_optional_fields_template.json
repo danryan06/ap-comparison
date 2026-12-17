@@ -64,7 +64,8 @@
         "ic_id": "4675A-APIN0635",
         "rel_6ghz_info": "not stated",
         "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-        "checked": "2026-12-16"
+        "checked": "2026-12-16",
+        "ised_technologies": ["Low-power indoor access point"]
       }
     ]
   },

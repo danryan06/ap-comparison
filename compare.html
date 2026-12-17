@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=16" />
+  <link rel="stylesheet" href="style.css?v=17" />
   <script src="usage.js?v=1" data-site="ap" data-page="compare"></script>
   <script data-goatcounter="https://apcomparison.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -49,7 +49,7 @@
     </div>
   </div>
 
-  <script src="ap-format.js?v=8"></script>
+  <script src="ap-format.js?v=10"></script>
   <script>
     const DATA_URL = 'ap_data.json';
     const MOUNTS_URL = 'mounts.json';
@@ -93,6 +93,32 @@
 
       section('Radios');
       add('Wi-Fi generation & radios', plain('wifi_gen_radios'));
+      add('6 GHz power modes', entry => {
+        const marker = powerModeMarker(entry);
+        const us = usGrantClasses(entry);
+        if (marker && marker.key === 'disabled') {
+          return { html: true, text: `<span class="pm-compare"><span class="pm-compare-marker danger">${marker.label}</span></span>` };
+        }
+        if (!us.length) return '';
+        const multi = us.length > 1;
+        const chunks = us.map(grant => {
+          const pills = [];
+          const on = (code, label) => grantHasClass(grant, code)
+            ? `<span class="pm-pill pm-pill-on">${label}</span>`
+            : `<span class="pm-pill pm-pill-off">${label}</span>`;
+          pills.push(on('6ID', 'LPI'));
+          pills.push(on('6SD', 'SP'));
+          if (grantHasClass(grant, '6PP')) pills.push(`<span class="pm-pill pm-pill-on">Subordinate</span>`);
+          const sku = multi ? `<span class="pm-sku-label">${powerModeSkuLabel(grant) || grant.fcc_id || 'SKU'}</span>` : '';
+          return `${sku}${pills.join('')}`;
+        });
+        let markerHtml = '';
+        if (marker) {
+          const cls = marker.style === 'warning' ? 'warning' : (marker.style === 'danger' ? 'danger' : '');
+          markerHtml = `<span class="pm-compare-marker ${cls}">${marker.label}</span>`;
+        }
+        return { html: true, text: `<span class="pm-compare">${chunks.join(' ')}${markerHtml}</span>` };
+      });
       add('Spatial streams', plain('spatial_streams'));
       add('Radios & IoT features', entry => Array.isArray(entry.radios_iot_features) && !entry.radios_iot_features.length ? 'None' : joinList(entry.radios_iot_features));
 
@@ -143,17 +169,24 @@
       add('Suggested replacement', plain('manufacturer_suggested_replacement'), { optional: true });
 
       // Resolve values; drop rows no selected AP has, then sections left empty.
-      const resolved = rows.map(row => row.section ? row : {
-        ...row,
-        values: selected.map(entry => String(row.value(entry) || '').trim())
-      }).filter(row => row.section || row.values.some(Boolean));
+      const resolved = rows.map(row => {
+        if (row.section) return row;
+        const values = selected.map(entry => {
+          const raw = row.value(entry);
+          if (raw && typeof raw === 'object' && raw.html) {
+            return { html: true, text: String(raw.text || '').trim(), compareKey: String(raw.text || '').replace(/<[^>]+>/g, '').trim() };
+          }
+          return { html: false, text: String(raw || '').trim(), compareKey: String(raw || '').trim() };
+        });
+        return { ...row, values };
+      }).filter(row => row.section || row.values.some(v => v.text));
       return resolved.filter((row, index) => {
         if (!row.section) return true;
         const next = resolved[index + 1];
         return next && !next.section;
       }).map(row => row.section ? row : {
         ...row,
-        differs: new Set(row.values).size > 1
+        differs: new Set(row.values.map(v => v.compareKey)).size > 1
       });
     }
 
@@ -274,8 +307,10 @@
           tr.appendChild(th);
           row.values.forEach(value => {
             const td = document.createElement('td');
-            if (value) {
-              td.textContent = value;
+            const text = value && value.text;
+            if (text) {
+              if (value.html) td.innerHTML = value.text;
+              else td.textContent = value.text;
             } else if (row.optional) {
               // Optional fields an AP doesn't have stay blank, as on the AP page.
             } else {
@@ -313,7 +348,8 @@
       const lines = [];
       lines.push(['Field', ...currentSelected.map(e => `${e.vendor} ${e.model}`)].map(csvCell).join(','));
       currentRows.filter(row => !row.section).forEach(row => {
-        lines.push([row.label, ...row.values].map(csvCell).join(','));
+        const cells = row.values.map(v => (v && (v.compareKey != null ? v.compareKey : v.text)) || '');
+        lines.push([row.label, ...cells].map(csvCell).join(','));
       });
       const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);

@@ -297,6 +297,15 @@ function checkRegulatory6GHz(entry, idx) {
           !/(ised-isde\.canada\.ca|ic\.gc\.ca)/i.test(item.rel_url)) {
         err(`${at}.rel_url must be an ISED/Canada regulator URL.`);
       }
+      if (typeof item.rel_url === 'string' && /[?&]execution=/i.test(item.rel_url)) {
+        err(`${at}.rel_url must not be a session URL (execution=); use the REL search page.`);
+      }
+      if (item.ised_technologies != null) {
+        if (!Array.isArray(item.ised_technologies) || !item.ised_technologies.length ||
+            item.ised_technologies.some(t => typeof t !== 'string' || !t.trim())) {
+          err(`${at}.ised_technologies must be a non-empty array of strings when present.`);
+        }
+      }
     };
     if (reg.us != null) {
       if (!Array.isArray(reg.us) || !reg.us.length) err(`${name} regulatory_6ghz.us must be a non-empty array when present.`);
