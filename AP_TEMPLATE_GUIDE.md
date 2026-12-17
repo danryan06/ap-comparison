@@ -261,6 +261,9 @@ Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/
   - US entry: `{ "fcc_id", "equipment_classes", "grant_url", "checked", "evidence"? }`
     - `equipment_classes` copies FCC codes from the grant (e.g. `["6ID"]`, `["6SD"]`, or both). Map grant class descriptions using the FCC Equipment Class list (`6ID` = 15E 6 GHz Low Power Indoor Access Point; `6SD` = 15E 6 GHz Standard Power Access Point; `6PP` = 15E 6 GHz Subordinate Indoor Device, displayed as Subordinate (LPI)). Do not infer a missing class from absence.
     - For external-antenna variants that share a grant with an internal-antenna model, omit `6ID` from displayed `equipment_classes` (47 CFR 15.407(a)(10) requires a permanently attached integrated antenna for LPI) and quote the shared grant's full class list in `regulatory_6ghz_notes`.
+    - When a model has its own FCC ID, its grant classes stand as recorded: the FCC only issues `6ID` when that model's 6 GHz antennas are permanently attached. Only infer a model's classes from its antennas when it shares a grant with other models.
+    - For a shared grant, what decides LPI is whether the antennas used by the 6 GHz radio are permanently attached, not whether the model has external connectors for other bands (for example FAP-433G keeps `6ID`: its RP-SMA connectors are 2.4/5 GHz only).
+    - Read the notes on every grant under the FCC ID, not only the 6 GHz grants. A permissive change can add a model with bands disabled (for example "U-NII Bands 4-8 disabled via software"). If no later grant or exhibit covers that model for 6 GHz, record no US classes and quote the note. A later grant that does cover it (check the Multiple Model Declaration and test report exhibits) supersedes the note.
     - `grant_url` is an apps.fcc.gov URL that displays the grant. Never cite third-party mirrors.
     - `checked` is an ISO date (`YYYY-MM-DD`) when the grant was verified.
     - `evidence` (optional, for shared FCC IDs): `"grant_notes"` when the model is named in application Notes or grant comments; `"exhibits_only"` when it appears only in exhibit titles/filenames.
@@ -271,7 +274,8 @@ Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/
     - `rel_url` must be a stable ISED REL URL (ised-isde.canada.ca or sms-sgs.ic.gc.ca). Prefer the REL search page `https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments` — do not store session URLs with `execution=` parameters (they expire). The site shows the IC ID next to the link so readers can look the listing up.
     - `ised_technologies` (optional): distinct RSS-248 Emission Details **Technology** values from the REL (e.g. `["Low-power indoor access point"]`). Omit when there are no RSS248 rows.
   - Multiple IDs for one model (e.g. indoor and outdoor) are separate array entries.
-- **regulatory_6ghz_notes**: Optional array of `{ "note", "source_url" }` for vendor-hosted statements (for example external-antenna variants that run SP only). Source must be the vendor's own site.
+- **regulatory_6ghz_notes**: Optional array of `{ "note", "source_url" }`. A vendor note's source must be the vendor's own site; an FCC note's source is the grant (apps.fcc.gov) or the rule (ecfr.gov). Quote short, clean sentences, never FCC boilerplate (CC:, EP:, MO:, the drone and vehicle cautions).
+- **New 6 GHz APs**: every new AP with 6 GHz needs a `regulatory_6ghz` lookup before it's complete. When an AP is added without one, list it in the run summary as "needs FCC lookup" so the 6 GHz power modes row doesn't stay blank.
 
 ### End of Sale Information (Optional)
 

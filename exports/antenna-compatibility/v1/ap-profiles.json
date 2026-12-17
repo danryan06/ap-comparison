@@ -1,9 +1,9 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T16:25:25Z",
-  "source_revision": "79069fe4d4f5f85f5b8442fb264015c942c99061",
-  "profile_count": 87,
+  "generated_at": "2026-12-17T19:48:11Z",
+  "source_revision": "a3c8a191d55603e9a3a115388ffe7051d9d103ec",
+  "profile_count": 88,
   "profiles": [
     {
       "ap_id": "alcatel-lucent:ap1322",
@@ -7024,6 +7024,74 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
       "notes": "Datasheet: six N-type female connectors (four dual-band for client radios; two dual-band for the third radio)."
+    },
+    {
+      "ap_id": "juniper:ap66e",
+      "hardware_profile_id": "juniper:ap66e",
+      "vendor": "Juniper",
+      "model": "AP66E",
+      "display_name": "Juniper AP66E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap66e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "juniper-ap66e-datasheet",
+          "url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+          "title": "Juniper AP66E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
+      },
+      "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+      "notes": null
     },
     {
       "ap_id": "linksys:wrt54g",

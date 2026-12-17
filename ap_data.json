@@ -11672,6 +11672,44 @@
     ]
   },
   {
+    "vendor": "Juniper",
+    "model": "AP66E",
+    "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
+    "spatial_streams": "2x2 / 2x2 / 2x2",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated)",
+    "behavior_min_power": "802.3at (class not stated) is required; it is the only power option the installation guide lists, and the guide gives no reduced-power behavior.",
+    "ethernet_ports_speed": "1× 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
+    "antenna_type": [
+      "External"
+    ],
+    "form_factor": "Outdoor",
+    "radios_iot_features": [
+      "BLE",
+      "802.15.4 IoT radio",
+      "Tri-band scanning radio",
+      "GNSS (L1/L5)"
+    ],
+    "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+    "dimensions": "232 x 232 x 71 mm (9.13 x 9.13 x 2.80 in)",
+    "weight": "2.36 kg (5.20 lb)",
+    "antenna_connectors": "4× N-type (data radios)",
+    "operating_temp_range": "-40°C to 65°C without solar loading; -40°C to 55°C with solar loading",
+    "operating_humidity": "10% to 90% RH non-condensing",
+    "msrp": "unknown",
+    "in_box": [
+      {
+        "item": "Flush mount bracket for AP",
+        "part_number": "APOUTBR-FM2"
+      },
+      {
+        "item": "RJ45 cable gland",
+        "part_number": null
+      }
+    ],
+    "in_box_source": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf"
+  },
+  {
     "vendor": "Linksys",
     "model": "WRT54G",
     "wifi_gen_radios": "802.11g",

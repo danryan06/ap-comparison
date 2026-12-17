@@ -1264,6 +1264,27 @@ function buildProfiles(aps) {
     }));
   }
   {
+    const ap = findAp(aps, 'Juniper', 'AP66E');
+    profiles.push(baseProfile(ap, {
+      antenna_architecture: 'external_only',
+      antenna_configurations: [
+        config({
+          active_bands: ['2.4', '5', '6'],
+          external_interfaces: [
+            iface({
+              interface_id: 'wifi-n',
+              family: 'n',
+              connector_count: 4,
+              rf_path_count: 4,
+              path_groups: [],
+              source_ids: defaultSourceIds(ap)
+            })
+          ]
+        })
+      ]
+    }));
+  }
+  {
     const ap = findAp(aps, 'Juniper', 'AP36M');
     profiles.push(baseProfile(ap, {
       antenna_architecture: 'selectable',
