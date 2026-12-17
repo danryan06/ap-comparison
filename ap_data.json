@@ -9136,8 +9136,8 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "Grant note on FCC ID TVE-240602 may limit this filing: ms, including drones. Indoor use only. Class II Permissive Change: Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K. CC: This device is certified pursuant to two different Part 15 rules sections. EP: Output power is Effective Isotropic Radiated Power (EIRP) MO: This Multiple Input Multiple Output (MIMO) device was evaluated",
-        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602"
+        "note": "FCC grant TVE-240602 (11/01/2024 Class II permissive change): \"Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K.\"",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=lbjyuOxKTX38yd%2FhVgv4uA%3D%3D&fcc_id=TVE-240602"
       }
     ]
   },
@@ -9211,11 +9211,15 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant FCC ID TVE-240602 lists 6ID, 6SD (with internal-antenna FAP-241K).",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant FCC ID TVE-240602 Multiple Model Declaration lists FAP-243K as 6SD only (with internal-antenna FAP-241K as 6ID+6SD).",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
-        "note": "Grant note on FCC ID TVE-240602 may limit this filing: ms, including drones. Indoor use only. Class II Permissive Change: Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K. CC: This device is certified pursuant to two different Part 15 rules sections. EP: Output power is Effective Isotropic Radiated Power (EIRP) MO: This Multiple Input Multiple Output (MIMO) device was evaluated",
+        "note": "FCC grant TVE-240602 (11/01/2024 Class II permissive change): \"Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software.\"",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=lbjyuOxKTX38yd%2FhVgv4uA%3D%3D&fcc_id=TVE-240602"
+      },
+      {
+        "note": "FCC grant TVE-240602 (12/19/2025, 6SD): FAP-243K is covered — Multiple Model Declaration lists \"6GHz U-NII5/7 (6SD)\" for FAP-243K; Test Report B5-7 and AFC DUT exhibits name FAP-243K as the EUT.",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602"
       }
     ]
@@ -11100,6 +11104,10 @@
       ]
     },
     "regulatory_6ghz_notes": [
+      {
+        "note": "LPI applies only with the built-in antennas; with the optional external antennas it's SP only (FCC ID 2AHBN-AP36).",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36"
+      },
       {
         "note": "HPE Mist documentation: AP36M defaults to integrated directional antenna and Low Power Indoor; uses Standard Power when equipped with an external antenna.",
         "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
