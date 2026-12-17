@@ -221,6 +221,7 @@
   "juniper-ap64": "2026-12-17",
   "juniper-ap66": "2026-12-17",
   "juniper-ap66d": "2026-12-17",
+  "juniper-ap66e": "2026-12-17",
   "linksys-wrt54g": "2026-12-17",
   "ruckus-r850": "2026-12-17",
   "ubiquiti-e7": "2026-12-17",
@@ -380,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "pr": 142,
+   "title": "Add Juniper AP66E; guide rules for 6 GHz regulatory lookups"
+  },
+  {
+   "date": "2026-12-17",
    "pr": 141,
    "title": "Refine 6 GHz power-modes markers and Fortinet antenna notes"
   },
@@ -522,11 +528,6 @@
    "date": "2026-11-23",
    "pr": 116,
    "title": "Submit and edit forms: PoE class dropdown, Wi-Fi suggestions"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 115,
-   "title": "Browse on phones: one card per AP"
   }
  ]
 }
