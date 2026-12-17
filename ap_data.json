@@ -670,7 +670,7 @@
     "in_box_source": "https://www.arista.com/en/qsg-wap-c460e/wap-c460e-package-content",
     "regulatory_6ghz_notes": [
       {
-        "note": "FCC ID TOR-C460 Class II Permissive Change dated 09/23/2024: \"Adds a new model (C-460E) with external antennas. Disables U-NII Bands 2A, 2C and 5 \u2013 8 via software.\" U-NII-5 through 8 is the entire 6 GHz band. Later TOR-C460 grants reviewed on apps.fcc.gov (including 11/13/2024 6SD and 02/20/2025 6ID/6PP, the latter naming Model TOR-C460 for an alternative FEM) do not re-enable U-NII-5\u20138 for the C-460E. No 6 GHz equipment classes are recorded for C-460E.",
+        "note": "6 GHz disabled in the US (FCC grant TOR-C460, 09/23/2024)",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=zL3i5CbbIrDmsPEYDkc%2Bhg%3D%3D&fcc_id=TOR-C460"
       },
       {
@@ -2359,7 +2359,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -2498,7 +2498,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -2637,7 +2637,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0674579 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -2908,7 +2908,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID Q9DAPEX0765 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -5077,7 +5077,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=y5j5Cc68bdPBz%2BfEbdo2Iw%3D%3D&fcc_id=UDX-600216010",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "indoor"
         },
         {
           "fcc_id": "UDX-600216020",
@@ -5086,7 +5087,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=BBavZZHedhslBh7jd1L5Vw%3D%3D&fcc_id=UDX-600216020",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "outdoor"
         }
       ]
     }
@@ -5212,7 +5214,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "9164I/9166I shared"
         },
         {
           "fcc_id": "LDK-9160S2875",
@@ -5222,7 +5225,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=a6jfm4h3%2BHSIdaDBAFd58Q%3D%3D&fcc_id=LDK-9160S2875",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "9164I"
         }
       ]
     }
@@ -7465,7 +7469,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=y5j5Cc68bdPBz%2BfEbdo2Iw%3D%3D&fcc_id=UDX-600216010",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "indoor"
         },
         {
           "fcc_id": "UDX-600216020",
@@ -7474,7 +7479,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=BBavZZHedhslBh7jd1L5Vw%3D%3D&fcc_id=UDX-600216020",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "outdoor"
         }
       ]
     }
@@ -7649,7 +7655,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "9164I/9166I shared"
         },
         {
           "fcc_id": "LDK-9160S2875",
@@ -7659,7 +7666,8 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=a6jfm4h3%2BHSIdaDBAFd58Q%3D%3D&fcc_id=LDK-9160S2875",
           "checked": "2026-12-16",
-          "evidence": "grant_notes"
+          "evidence": "grant_notes",
+          "variant": "9164I"
         }
       ]
     }
@@ -8189,7 +8197,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP5022 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       }
     ]
@@ -8327,7 +8335,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP4020 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       }
     ]
@@ -8531,7 +8539,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID QXO-AP3000 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -10842,7 +10850,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP27 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -11213,7 +11221,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP45 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {
@@ -11405,7 +11413,7 @@
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "47 CFR 15.407(a)(10): Access points operating under the provisions of paragraphs (a)(5), (6), (7) and (9) of this section must employ a permanently attached integrated antenna. This external-antenna variant shares FCC ID 2AHBN-AP47 with an internal-antenna sibling. Shared grant equipment classes on apps.fcc.gov are 6ID, 6SD; 6ID is omitted from displayed classes because LPI APs must use a permanently attached integrated antenna. Remaining displayed class(es): 6SD.",
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant lists 6ID, 6SD.",
         "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
       },
       {

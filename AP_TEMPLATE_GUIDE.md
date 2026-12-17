@@ -264,6 +264,7 @@ Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/
     - `grant_url` is an apps.fcc.gov URL that displays the grant. Never cite third-party mirrors.
     - `checked` is an ISO date (`YYYY-MM-DD`) when the grant was verified.
     - `evidence` (optional, for shared FCC IDs): `"grant_notes"` when the model is named in application Notes or grant comments; `"exhibits_only"` when it appears only in exhibit titles/filenames.
+    - `variant` (optional): short SKU/placement label from the grant text when a model has more than one US grant (e.g. `"indoor"`, `"outdoor"`). The site shows `United States (indoor, UDX-…)`.
   - Site display prefixes US classes with `FCC certified:` (not "Supports"), because SP also depends on vendor software and AFC.
   - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked" }`
     - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim, or `"not stated"`.

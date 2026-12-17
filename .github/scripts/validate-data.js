@@ -273,6 +273,9 @@ function checkRegulatory6GHz(entry, idx) {
           err(`${at}.evidence must be "grant_notes" or "exhibits_only" when present.`);
         }
       }
+      if (item.variant != null && (typeof item.variant !== 'string' || !item.variant.trim())) {
+        err(`${at}.variant must be a non-empty string when present.`);
+      }
       if (typeof item.checked === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(item.checked)) {
         err(`${at}.checked must be YYYY-MM-DD.`);
       }

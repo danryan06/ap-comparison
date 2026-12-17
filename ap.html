@@ -938,28 +938,68 @@
           }
         ];
 
+        const REGULATOR_NOTE_HOSTS = [
+          'fcc.gov', 'apps.fcc.gov', 'ecfr.gov', 'ic.gc.ca', 'canada.ca', 'ised-isde.canada.ca'
+        ];
+        const isRegulatorNoteSource = (url) => {
+          try {
+            const host = new URL(url).hostname.toLowerCase();
+            return REGULATOR_NOTE_HOSTS.some(d => host === d || host.endsWith(`.${d}`));
+          } catch (e) {
+            return false;
+          }
+        };
+        const usGrantRowKey = (item, entries) => {
+          if (!Array.isArray(entries) || entries.length <= 1) return 'United States';
+          const fcc = item && item.fcc_id ? String(item.fcc_id) : '';
+          const variant = item && item.variant ? String(item.variant).trim() : '';
+          if (variant && fcc) return `United States (${variant}, ${fcc})`;
+          if (fcc) return `United States (${fcc})`;
+          return 'United States';
+        };
+        const noteRowKey = (note, notes) => {
+          const kind = isRegulatorNoteSource(note && note.source_url) ? 'FCC note' : 'Vendor note';
+          if (!Array.isArray(notes) || notes.length <= 1) return kind;
+          const same = notes.filter(n => n && n.note &&
+            isRegulatorNoteSource(n.source_url) === isRegulatorNoteSource(note.source_url));
+          if (same.length <= 1) return kind;
+          const idx = same.indexOf(note) + 1;
+          return `${kind} (${idx})`;
+        };
+
         const renderRegulatory6GHz = () => {
-          const reg = entry.regulatory_6ghz;
-          if (!reg || typeof reg !== 'object') return;
+          const reg = (entry.regulatory_6ghz && typeof entry.regulatory_6ghz === 'object')
+            ? entry.regulatory_6ghz
+            : null;
+          const notes = Array.isArray(entry.regulatory_6ghz_notes) ? entry.regulatory_6ghz_notes : [];
           const rows = [];
-          const pushCountry = (label, entries) => {
+          const pushCountry = (label, entries, keyFn) => {
             if (!Array.isArray(entries) || !entries.length) return;
-            entries.forEach((item, idx) => {
+            entries.forEach((item) => {
               if (!item || typeof item !== 'object') return;
-              const key = entries.length > 1 ? `${label} (${idx + 1})` : label;
+              const key = keyFn ? keyFn(item, entries) : label;
               rows.push({ key, item, country: label });
             });
           };
-          pushCountry('United States', reg.us);
-          pushCountry('Canada', reg.ca);
-          if (!rows.length && !(Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length)) {
-            return;
+          if (reg) {
+            pushCountry('United States', reg.us, usGrantRowKey);
+            pushCountry('Canada', reg.ca, (item, entries) =>
+              entries.length > 1 && item.ic_id ? `Canada (${item.ic_id})` : 'Canada');
           }
+          // Notes-only (e.g. C-460E): show US placeholder when there are notes but no US classes.
+          const hasUsClasses = Array.isArray(reg && reg.us) && reg.us.length > 0;
+          if (!hasUsClasses && notes.length) {
+            rows.unshift({
+              key: 'United States',
+              item: { _notesOnly: true },
+              country: 'United States'
+            });
+          }
+          if (!rows.length && !notes.length) return;
+
           addSectionHeader(detailsEl, 'FCC certified (6 GHz)');
           rows.forEach((row, index) => {
-            const isLast =
-              index === rows.length - 1 &&
-              !(Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length);
+            const isLast = index === rows.length - 1 && !notes.length;
             const keyDiv = document.createElement('div');
             keyDiv.className = 'key';
             if (isLast) keyDiv.classList.add('last-field');
@@ -968,7 +1008,9 @@
             valDiv.className = 'val';
             if (isLast) valDiv.classList.add('last-field');
 
-            if (row.country === 'United States') {
+            if (row.item && row.item._notesOnly) {
+              valDiv.textContent = '6 GHz not certified (see note)';
+            } else if (row.country === 'United States') {
               const label = formatRegulatory6GHzClasses(row.item.equipment_classes);
               const codes = formatRegulatory6GHzClassCodes(row.item.equipment_classes);
               const grantUrl = safeUrl(row.item.grant_url);
@@ -1033,34 +1075,30 @@
             detailsEl.appendChild(valDiv);
           });
 
-          if (Array.isArray(entry.regulatory_6ghz_notes) && entry.regulatory_6ghz_notes.length) {
-            entry.regulatory_6ghz_notes.forEach((note, idx) => {
-              if (!note || !note.note) return;
-              const isLast = idx === entry.regulatory_6ghz_notes.length - 1;
-              const keyDiv = document.createElement('div');
-              keyDiv.className = 'key';
-              if (isLast) keyDiv.classList.add('last-field');
-              keyDiv.textContent = entry.regulatory_6ghz_notes.length > 1
-                ? `Vendor note (${idx + 1})`
-                : 'Vendor note';
-              const valDiv = document.createElement('div');
-              valDiv.className = 'val';
-              if (isLast) valDiv.classList.add('last-field');
-              valDiv.appendChild(document.createTextNode(note.note));
-              const src = safeUrl(note.source_url);
-              if (src) {
-                valDiv.appendChild(document.createTextNode(' '));
-                const link = document.createElement('a');
-                link.href = src;
-                link.target = '_blank';
-                link.rel = 'noopener noreferrer';
-                link.textContent = '(source)';
-                valDiv.appendChild(link);
-              }
-              detailsEl.appendChild(keyDiv);
-              detailsEl.appendChild(valDiv);
-            });
-          }
+          notes.forEach((note, idx) => {
+            if (!note || !note.note) return;
+            const isLast = idx === notes.length - 1;
+            const keyDiv = document.createElement('div');
+            keyDiv.className = 'key';
+            if (isLast) keyDiv.classList.add('last-field');
+            keyDiv.textContent = noteRowKey(note, notes);
+            const valDiv = document.createElement('div');
+            valDiv.className = 'val';
+            if (isLast) valDiv.classList.add('last-field');
+            valDiv.appendChild(document.createTextNode(note.note));
+            const src = safeUrl(note.source_url);
+            if (src) {
+              valDiv.appendChild(document.createTextNode(' '));
+              const link = document.createElement('a');
+              link.href = src;
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer';
+              link.textContent = '(source)';
+              valDiv.appendChild(link);
+            }
+            detailsEl.appendChild(keyDiv);
+            detailsEl.appendChild(valDiv);
+          });
         };
 
         // Render sections
