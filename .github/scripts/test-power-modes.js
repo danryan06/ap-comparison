@@ -49,7 +49,7 @@ check('disabled marker for notes-only', () => {
   assert.strictEqual(m.key, 'disabled');
 });
 
-check('external antenna marker', () => {
+check('external antenna marker from note', () => {
   const m = fmt.powerModeMarker({
     regulatory_6ghz: { us: [{ equipment_classes: ['6SD'] }] },
     regulatory_6ghz_notes: [{
@@ -58,6 +58,31 @@ check('external antenna marker', () => {
     }]
   });
   assert.strictEqual(m.key, 'external_sp');
+});
+
+check('external antenna marker from connectors + SP-only', () => {
+  const m = fmt.powerModeMarker({
+    antenna_type: ['External'],
+    antenna_connectors: '4× RP-SMA (2× 2.4/5 GHz, 2× 6 GHz)',
+    regulatory_6ghz: { us: [{ equipment_classes: ['6SD'] }] }
+  });
+  assert.strictEqual(m.key, 'external_sp');
+});
+
+check('no external marker when 6 GHz permanently attached', () => {
+  const m = fmt.powerModeMarker({
+    antenna_type: ['External'],
+    antenna_connectors: '2× RP-SMA (2.4/5 GHz) + 2× permanently attached 6 GHz antennas',
+    regulatory_6ghz: { us: [{ equipment_classes: ['6SD'] }] }
+  });
+  assert.strictEqual(m, null);
+});
+
+check('hasRemovable6GHzAntennas tri-band permanent false', () => {
+  assert.strictEqual(fmt.hasRemovable6GHzAntennas({
+    antenna_type: ['External'],
+    antenna_connectors: '4× RP-SMA (dual-band) + 4 external permanently attached tri-band antennas'
+  }), false);
 });
 
 check('vendor conflict marker', () => {

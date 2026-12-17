@@ -9201,16 +9201,19 @@
         {
           "fcc_id": "TVE-240602",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
           "evidence": "grant_notes"
         }
       ]
     },
     "regulatory_6ghz_notes": [
+      {
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant FCC ID TVE-240602 lists 6ID, 6SD (with internal-antenna FAP-241K).",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
       {
         "note": "Grant note on FCC ID TVE-240602 may limit this filing: ms, including drones. Indoor use only. Class II Permissive Change: Adds a new model series (FAP-243K) with additional Wi-Fi antenna types and having U-NII Bands 4-8 disabled via software. Adds U-NII Bands 2A and 2C to model series FAP-241K and FAP-243K. CC: This device is certified pursuant to two different Part 15 rules sections. EP: Output power is Effective Isotropic Radiated Power (EIRP) MO: This Multiple Input Multiple Output (MIMO) device was evaluated",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YO%2BPXPWxjmU%2FF02xmiIO3A%3D%3D&fcc_id=TVE-240602"
@@ -9538,6 +9541,10 @@
     },
     "regulatory_6ghz_notes": [
       {
+        "note": "FAP-433G keeps LPI (6ID): its 6 GHz antennas are the four external permanently attached tri-band antennas. The four RP-SMA connectors are dual-band (not the 6 GHz LPI path). LPI requires permanently attached antennas on the 6 GHz radio (47 CFR 15.407(a)(10)).",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
+      {
         "note": "Model FAP-433G is recorded under shared FCC ID TVE-3918T05646. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=dQGKQFp46Zxvq9cYwrFDcg%3D%3D&fcc_id=TVE-3918T05646"
       }
@@ -9666,15 +9673,20 @@
         {
           "fcc_id": "TVE-512178E8741",
           "equipment_classes": [
-            "6ID",
             "6SD"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=abLbdEtnfM48umxQJ8H5yA%3D%3D&fcc_id=TVE-512178E8741",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
           "evidence": "grant_notes"
         }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "External-antenna model: LPI not shown; FCC rules require an integrated antenna for LPI (47 CFR 15.407(a)(10)). Shared grant FCC ID TVE-512178E8741 lists 6ID, 6SD (with internal-antenna FAP-441K).",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      }
+    ]
   },
   {
     "vendor": "Fortinet",
@@ -10088,6 +10100,10 @@
       ]
     },
     "regulatory_6ghz_notes": [
+      {
+        "note": "FAP-233G keeps LPI (6ID): its 6 GHz antennas are non-detachable 2.4/5/6 GHz dipoles (permanently attached). Detachable SMA connectors on this model are for 2.4/5 GHz only. LPI requires permanently attached antennas on the 6 GHz radio (47 CFR 15.407(a)(10)).",
+        "source_url": "https://www.ecfr.gov/current/title-47/section-15.407"
+      },
       {
         "note": "Model FAP-233G is recorded under shared FCC ID TVE-3518T01236. It is not named in the application Notes field or grant-comment text reviewed on apps.fcc.gov; evidence is exhibit titles/filenames only (weaker than grant_notes).",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OhBbNaxE0QQPZkGz%2BqCH3A%3D%3D&fcc_id=TVE-3518T01236"

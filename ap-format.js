@@ -135,6 +135,36 @@ function powerModeSkuLabel(grant) {
   return /sku$/i.test(nice) ? nice : `${nice} SKU`;
 }
 
+/** True when every US grant is 6SD without 6ID. */
+function entryIsSpOnly(entry) {
+  const us = usGrantClasses(entry);
+  if (!us.length) return false;
+  return us.every(g => grantHasClass(g, '6SD') && !grantHasClass(g, '6ID'));
+}
+
+/**
+ * Removable/connectorized 6 GHz antennas (not permanently attached).
+ * LPI requires permanently attached antennas on the 6 GHz radio (47 CFR 15.407(a)(10)).
+ */
+function hasRemovable6GHzAntennas(entry) {
+  const conn = String((entry && entry.antenna_connectors) || '');
+  if (!conn.trim()) return false;
+  // Explicit permanently attached / non-detachable 6 GHz (or tri-band that covers 6 GHz)
+  if (/permanently attached\s+6\s*GHz|6\s*GHz[^.;]*permanently attached|permanently attached tri-?band|non-detachable[^.;]*6\s*GHz|6\s*GHz[^.;]*non-detachable/i.test(conn)) {
+    return false;
+  }
+  // Named 6 GHz on RF connectors / pluggable ports
+  if (/6\s*GHz/i.test(conn) && (/(?:RP-)?SMA|N-type|N-Type|DART|pluggable|connector|\d[\s-]*pin/i.test(conn))) {
+    return true;
+  }
+  // External AP with RF connectors and no permanent-6GHz carve-out (e.g. outdoor N-type sets)
+  const types = antennaTypes(entry && entry.antenna_type);
+  if (types.includes('External') && /(?:RP-)?SMA|N-type|N-Type|DART/i.test(conn) && !/^None\b/i.test(conn.trim())) {
+    return true;
+  }
+  return false;
+}
+
 /**
  * Status marker after pills (at most one), priority:
  * disabled > external antennas SP only > vendor conflict.
@@ -153,7 +183,8 @@ function powerModeMarker(entry) {
     };
   }
 
-  if (/external[- ]antenna/i.test(noteText)) {
+  const externalFromNote = /external[- ]antenna/i.test(noteText);
+  if (entryIsSpOnly(entry) && (hasRemovable6GHzAntennas(entry) || externalFromNote)) {
     return {
       key: 'external_sp',
       label: 'External antennas: SP only',
@@ -542,6 +573,8 @@ if (typeof module !== "undefined" && module.exports) {
     grantHasClass,
     entryHasClass,
     powerModeSkuLabel,
+    entryIsSpOnly,
+    hasRemovable6GHzAntennas,
     powerModeMarker,
     canadaRelListed,
     canadaSummaryLine,
