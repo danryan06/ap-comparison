@@ -2,7 +2,7 @@
   "schema_name": "apcomparison.external-antenna-profiles-source",
   "schema_version": "1.0.0",
   "description": "Maintainer-authored RF interface profiles for external-capable APs. Public consumers must use exports/antenna-compatibility/v1/ap-profiles.json.",
-  "profile_count": 87,
+  "profile_count": 88,
   "profiles": [
     {
       "ap_id": "alcatel-lucent:ap1322",
@@ -7626,6 +7626,82 @@
       "completeness": {
         "status": "complete",
         "missing": []
+      }
+    },
+    {
+      "ap_id": "juniper:ap66e",
+      "hardware_profile_id": "juniper:ap66e",
+      "vendor": "Juniper",
+      "model": "AP66E",
+      "display_name": "Juniper AP66E",
+      "status": "active",
+      "supported_bands": [
+        "2.4",
+        "5",
+        "6"
+      ],
+      "antenna_architecture": "external_only",
+      "antenna_configurations": [
+        {
+          "configuration_id": "default",
+          "label": "Default operation",
+          "is_default": true,
+          "active_bands": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "integrated_antenna_groups": [],
+          "external_interfaces": [
+            {
+              "interface_id": "wifi-n",
+              "purpose": "client_radio",
+              "requirement": "required",
+              "attachment": "bulkhead",
+              "connector": {
+                "family": "n",
+                "variant": null,
+                "gender": null,
+                "orientation": null
+              },
+              "connector_count": 4,
+              "rf_path_count": 4,
+              "path_groups": [],
+              "included_accessory_ids": [],
+              "capabilities": [],
+              "restrictions": [],
+              "source_ids": [
+                "juniper-ap66e-datasheet"
+              ]
+            }
+          ]
+        }
+      ],
+      "rf_sources": [
+        {
+          "source_id": "juniper-ap66e-datasheet",
+          "url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+          "title": "Juniper AP66E datasheet",
+          "document_revision": null,
+          "locator": null
+        }
+      ],
+      "catalog_refs": {
+        "vendor": "Juniper",
+        "model": "AP66E",
+        "antenna_type": [
+          "External"
+        ],
+        "antenna_connectors": "4× N-type (data radios)",
+        "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf"
+      },
+      "notes": null,
+      "completeness": {
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
+        ]
       }
     },
     {
