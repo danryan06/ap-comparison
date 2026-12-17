@@ -3812,9 +3812,9 @@
     "model": "X7-35X",
     "wifi_gen_radios": "Wi-Fi 7 (2.4/5/6)",
     "spatial_streams": "2x2 / 2x2 / 2x2",
-    "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3at (Class 4)",
-    "behavior_min_power": "On 802.3at (Class 4), Cambium lists 25.5 W max power consumption and 10.6 W typical with the BLE/802.15.4 radio enabled. The datasheet names 802.3at as the only PoE input and lists no reduced-function mode.",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3at (class not stated)",
+    "behavior_min_power": "On 802.3at (class not stated), Cambium lists 25.5 W max power consumption and 10.6 W typical with the BLE/802.15.4 radio enabled. The datasheet names 802.3at as the only PoE input and lists no reduced-function mode.",
     "ethernet_ports_speed": "1\u00d7 100M/1/2.5 GbE (mGig) PoE in",
     "antenna_type": [
       "Internal"
@@ -3826,10 +3826,16 @@
     ],
     "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/3cb22f998e5e9e60/original/X7-35X-Wi-Fi-7-Indoor-Access-Point.pdf",
     "image_url": "images/cambium/cambium-X7-35X.png",
-    "dimensions": "209.6 x 209.6 x 45 mm",
-    "weight": "935 g",
+    "dimensions": "209.6 x 209.6 x 45 mm (8.25 x 8.25 x 1.77 in)",
+    "weight": "935 g (2.06 lb)",
     "antenna_connectors": "None (internal antennas)",
+    "antenna_gain_dbi": {
+      "2.4": 5,
+      "5": 6,
+      "6": 6
+    },
     "operating_temp_range": "0\u00b0C to 50\u00b0C operating; -20\u00b0C to 70\u00b0C storage",
+    "operating_humidity": "95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3972,9 +3978,9 @@
     "model": "XE3-4",
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "2x2 / 4x4 / 2x2",
-    "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3bt",
-    "behavior_min_power": "On 802.3at (Class 4), the AP runs with USB and Bluetooth disabled (25.5 W). On 802.3bt, the AP draws up to 32 W. Typical draw is 22 W with USB disabled.",
+    "min_poe_class": "802.3at (class not stated)",
+    "recommended_poe": "802.3bt (class not stated)",
+    "behavior_min_power": "On 802.3at (class not stated), the AP runs with USB and Bluetooth disabled (25.5 W). On 802.3bt (class not stated), the AP draws up to 32 W. Typical draw is 22 W with USB disabled.",
     "ethernet_ports_speed": "1\u00d7 10M/100M/1/2.5 GbE (PoE in) + 1\u00d7 10M/100M/1 GbE (downlink)",
     "antenna_type": [
       "Internal"
@@ -3985,17 +3991,18 @@
     ],
     "datasheet_url": "https://brandcentral.cambiumnetworks.com/asset/646e2b2a-1615-4a43-8bd8-acdd82eb1abb/XE3-4-Wi-Fi-6-6E-Access-Point-Data-Sheet.pdf",
     "image_url": "images/cambium/cambium-XE3-4.png",
-    "dimensions": "215 x 215 x 42 mm",
+    "dimensions": "215 x 215 x 42 mm (8.46 x 8.46 x 1.65 in) without bracket",
     "weight": "900 g (1.98 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0C to 50\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
+    "antenna_gain_dbi": {
+      "2.4": 4.85,
+      "5": 6.12,
+      "6": 6.29
+    },
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "95% RH non-condensing",
     "msrp": "unknown",
-    "in_box": [
-      {
-        "item": "locking bracket",
-        "part_number": null
-      }
-    ],
+    "in_box": [],
     "in_box_source": "https://brandcentral.cambiumnetworks.com/asset/646e2b2a-1615-4a43-8bd8-acdd82eb1abb/XE3-4-Wi-Fi-6-6E-Access-Point-Data-Sheet.pdf",
     "regulatory_6ghz": {
       "us": [
@@ -4190,9 +4197,9 @@
     "model": "XV2-2X",
     "wifi_gen_radios": "Wi-Fi 6 (2.4/5)",
     "spatial_streams": "2x2 / 2x2",
-    "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3at (Class 4)",
-    "behavior_min_power": "On 802.3at (Class 4), max power is 21 W (11 W typical with USB disabled). On 802.3af (15.4 W), Cambium lists operation with reduced function settings but doesn't say which functions are reduced.",
+    "min_poe_class": "802.3af (class not stated)",
+    "recommended_poe": "802.3at (class not stated)",
+    "behavior_min_power": "On 802.3af (class not stated), Cambium lists 15.4 W operation with reduced function settings but doesn't say which functions are reduced. On 802.3at (class not stated), max power is 21 W (11 W typical with USB disabled).",
     "ethernet_ports_speed": "1\u00d7 10M/100M/1/2.5 GbE (mGig) PoE in",
     "antenna_type": [
       "Internal"
@@ -4201,17 +4208,13 @@
     "radios_iot_features": [],
     "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/3aa1d0726fa7f3/original/XV2-2-Wi-Fi-6-Access-Point-Data-Sheet.pdf",
     "image_url": "images/cambium/cambium-XV2-2X.png",
-    "dimensions": "195 x 195 x 41.4 mm",
-    "weight": "800 g",
+    "dimensions": "195 x 195 x 41.4 mm (7.67 x 7.67 x 1.63 in)",
+    "weight": "800 g (1.76 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0C to 50\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "95% RH non-condensing",
     "msrp": "unknown",
-    "in_box": [
-      {
-        "item": "locking bracket",
-        "part_number": null
-      }
-    ],
+    "in_box": [],
     "in_box_source": "https://brandcentral.cambiumnetworks.com/m/3aa1d0726fa7f3/original/XV2-2-Wi-Fi-6-Access-Point-Data-Sheet.pdf"
   },
   {
@@ -4319,10 +4322,6 @@
     "antenna_gain_dbi": {
       "2.4": 11,
       "5": 13.5
-    },
-    "beamwidth": {
-      "2.4": "90\u00b0 @ -3dB; 120\u00b0 @ -6dB; 2\u00b0 downtilt",
-      "5": "90\u00b0 @ -3dB; 120\u00b0 @ -6dB; 2\u00b0 downtilt"
     },
     "form_factor": "Outdoor",
     "hardened": true,
@@ -5144,7 +5143,7 @@
     "image_url": "images/cisco/cisco-9163e.png",
     "dimensions": "245 x 245 x 63.5 mm (9.64 x 9.64 x 2.5 in)",
     "weight": "1.5 kg (3.3 lb)",
-    "antenna_connectors": "4\u00d7 N-Type, 1\u00d7 SMA (GNSS)",
+    "antenna_connectors": "4\u00d7 N-type, 1\u00d7 SMA (GNSS)",
     "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to 149\u00b0F) operating without solar derating; -40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) with solar derating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
     "msrp": "unknown",
     "in_box": [
@@ -5264,7 +5263,7 @@
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "4x4 / 4x4 / 4x4",
     "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3bt or DC for full operation with USB",
+    "recommended_poe": "802.3bt (class not stated), Cisco UPOE, or DC for full operation with USB",
     "behavior_min_power": "On 802.3at (Class 4), radios remain 4x4 with USB disabled. On 802.3af, all radios are off and the AP is for configuration staging only. On 802.3bt or DC, all radios operate 4x4 on 2.4/5/6 GHz with USB enabled.",
     "ethernet_ports_speed": "1\u00d7 100M/1/2.5/5 GbE mGig (RJ45)",
     "antenna_type": [
@@ -5275,11 +5274,27 @@
       "5": "70\u00b0 x 70\u00b0",
       "6": "60\u00b0 x 60\u00b0"
     },
+    "antenna_modes": [
+      {
+        "mode": "XOR radio in 5 GHz",
+        "antenna_gain_dbi": {
+          "5": 8
+        },
+        "beamwidth": {
+          "5": "60\u00b0 x 60\u00b0"
+        }
+      }
+    ],
     "form_factor": "Indoor",
     "dimensions": "241.3 x 241.3 x 57.9 mm (9.5 x 9.5 x 2.28 in)",
     "weight": "1.59 kg (3.50 lb)",
-    "antenna_connectors": "None (integrated directional antennas)",
-    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
+    "antenna_connectors": "None (internal directional antennas)",
+    "antenna_gain_dbi": {
+      "2.4": 6,
+      "5": 6,
+      "6": 8
+    },
+    "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9166-series-access-points/catalyst-9166-series-access-points-ds.html",
     "radios_iot_features": [
       "BLE",
@@ -5316,21 +5331,26 @@
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "4x4 / 4x4 / 4x4",
     "min_poe_class": "802.3at (Class 4)",
-    "recommended_poe": "802.3bt / UPOE+",
+    "recommended_poe": "802.3bt (class not stated), Cisco UPOE, or DC for full operation with USB",
     "behavior_min_power": "On 802.3at (Class 4), all three radios run 4x4 at 5 Gbps link speed with USB disabled (25.5 W max). On 802.3af, all radios are off and the AP is for configuration staging only (1 Gbps, 14.0 W max). 802.3bt (UPOE) or DC power adds USB at 4.5 W (30.5 W max on PoE).",
     "ethernet_ports_speed": "1\u00d7 100M/1/2.5/5 GbE mGig (RJ45)",
     "antenna_type": [
       "Internal"
     ],
     "form_factor": "Indoor",
-    "dimensions": "241 x 241 x 56.9 mm",
-    "weight": "1.60 kg",
+    "dimensions": "241.3 x 241.3 x 56.9 mm (9.5 x 9.5 x 2.2 in)",
+    "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0C to 50\u00b0C operating; -30\u00b0C to 70\u00b0C storage",
+    "antenna_gain_dbi": {
+      "2.4": 3,
+      "5": 5,
+      "6": 4
+    },
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
     "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9166-series-access-points/catalyst-9166-series-access-points-ds.html",
     "radios_iot_features": [
-      "BLE",
-      "802.15.4 IoT radio"
+      "BLE 5.1",
+      "Environmental sensors (TVOC/temperature/humidity)"
     ],
     "msrp": "unknown",
     "image_url": "images/cisco/cisco-9166i.png",
@@ -5369,10 +5389,10 @@
     "model": "IW9167E",
     "wifi_gen_radios": "Wi-Fi 6E (2.4/5/6)",
     "spatial_streams": "4x4 / 4x4 / 4x4",
-    "min_poe_class": "802.3at (Class 4)",
+    "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3bt / UPOE+",
-    "behavior_min_power": "On 802.3at (Class 4), all Wi-Fi radios can operate at 2\u00d72 and Ethernet ports are restricted to 1Gbps.",
-    "ethernet_ports_speed": "1\u00d7 10M/100M/1/2.5/5 GbE mGig (RJ45), 1\u00d7 1/10 GbE (SFP+)",
+    "behavior_min_power": "On 802.3at (class not stated) PoE+, all three radios run 2x2, the RJ45 port runs at 1 Gbps and the SFP is limited to 1G, at 25 W maximum. On 802.3bt (UPOE) or 24 to 48 VDC, all radios run 4x4 with a 5 Gbps RJ45 link and full SFP/SFP+, at 48 W maximum.",
+    "ethernet_ports_speed": "1\u00d7 100M/1/2.5/5 GbE (RJ45/M12 X-code, PoE+ in, 802.3at/bt, UPOE) + 1\u00d7 SFP (copper 100M/1/10 GbE or fiber 1/10 GbE)",
     "antenna_type": [
       "External"
     ],
@@ -5389,7 +5409,7 @@
     "dimensions": "292 x 267 x 71 mm",
     "weight": "4.2 kg",
     "antenna_connectors": "8\u00d7 N-type (Wi-Fi) + 1\u00d7 TNC (GNSS)",
-    "operating_temp_range": "-50\u00b0C to +75\u00b0C operating; -40\u00b0C to 85\u00b0C storage",
+    "operating_temp_range": "-40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) operating with solar load and still air; -50\u00b0C to +75\u00b0C (-58\u00b0F to +167\u00b0F) extended (DC powered) without solar loading; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage",
     "msrp": "unknown",
     "in_box": [
       {
@@ -5441,7 +5461,7 @@
     "min_poe_class": "802.3at (Class 4)",
     "recommended_poe": "802.3bt (Class 6)",
     "behavior_min_power": "On 802.3at (Class 4) PoE+, the AP reduces all radios to 2x2 operation, disables USB, and limits Ethernet link speed to 2.5 GbE. On 802.3af, radios are disabled (staging only, 13.95W max).",
-    "ethernet_ports_speed": "2\u00d7 100M/1/2.5/5/10 GbE mGig (RJ-45)",
+    "ethernet_ports_speed": "2\u00d7 100M/1/2.5/5/10 GbE mGig (RJ45)",
     "antenna_type": [
       "Internal"
     ],
@@ -5625,7 +5645,7 @@
     "min_poe_class": "802.3af (Class 3)",
     "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
     "behavior_min_power": "On 802.3af (Class 3) PoE the AP operates in reduced-power modes with radios limited to up to 2x2, the uplink limited to 1 GbE, and the USB port disabled. On 802.3at (Class 4) PoE+ it supports 4x4 operation on both radios with a 2.5 GbE uplink and USB enabled.",
-    "ethernet_ports_speed": "1\u00d7 1/2.5 GbE (RJ45, mGig)",
+    "ethernet_ports_speed": "1\u00d7 100M/1/2.5 GbE (RJ45, mGig)",
     "antenna_type": [
       "Internal"
     ],
@@ -5657,7 +5677,7 @@
     "min_poe_class": "802.3af (Class 3)",
     "recommended_poe": "802.3at (Class 4) PoE+ for full performance",
     "behavior_min_power": "On 802.3af (Class 3) PoE the AP operates in reduced-power modes with radios limited to up to 2x2, the uplink limited to 1 GbE, and the USB port disabled. On 802.3at (Class 4) PoE+ it supports 4x4 operation on both radios with a 2.5 GbE uplink and USB enabled.",
-    "ethernet_ports_speed": "1\u00d7 1/2.5 GbE (RJ45, mGig)",
+    "ethernet_ports_speed": "1\u00d7 100M/1/2.5 GbE (RJ45, mGig)",
     "antenna_type": [
       "External"
     ],
