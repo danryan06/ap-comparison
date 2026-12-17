@@ -209,14 +209,14 @@ Every other field is optional. `image_url` is optional because some APs have no 
   - `"1.0 kg (2.2 lb)"` or `"500 g"`
   - If only imperial is documented, leave it and flag the entry. Do not invent a metric conversion.
 
-- **operating_temp_range**: Temperature only. Humidity, IP, and NEMA text belong in the fields below.
+- **operating_temp_range**: Temperature only. Put the unit on both ends of each range: `"0°C to 50°C (32°F to 122°F)"`, not `"0° to 50°C"`. Humidity, IP, and NEMA text belong in the fields below.
   - Celsius first when both units are documented: `"0°C to 50°C (32°F to 122°F) operating"`.
   - Keep storage ranges and solar-load qualifiers.
   - Use an ASCII hyphen for negative temperatures, not the Unicode minus sign.
   - Do not add the word `"operating"` when the source string does not use it.
   - Example: `"0°C to 50°C operating"` or `"-40°C to +65°C operating; -40°C to +70°C storage"`.
 
-- **operating_humidity**: Optional. The vendor's stated humidity string. Omit the field when the vendor does not document humidity. The detail and compare views show it as **Operating Humidity** only when it is present.
+- **operating_humidity**: Optional. The vendor's humidity figures in one format: `"5% to 95% RH non-condensing"` (a range), `"95% RH non-condensing"` or `"Up to 95% RH non-condensing"` (a single value). Write `RH`, use `to` (not a dash), spell `non-condensing` with a hyphen and no parentheses, and keep any vendor qualifier after it (for example `internal` or `(operating and storage)`). Do not add `non-condensing` when the vendor doesn't say it. Omit the field when the vendor does not document humidity. The detail and compare views show it as **Operating Humidity** only when it is present.
   - Format: `"X% to Y% RH non-condensing"`, with the word `"to"` and a percent sign on both numbers.
   - Example: `"5% to 95% RH non-condensing"`.
 

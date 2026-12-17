@@ -223,7 +223,7 @@
     "weight": "1.1 kg (2.43 lb)",
     "antenna_connectors": "None (internal omni-directional antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (32\u00b0F to 113\u00b0F) operating; -25\u00b0C to 70\u00b0C (-13\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "5% to 90% non-condensing",
+    "operating_humidity": "5% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -295,7 +295,7 @@
     "weight": "1.2 kg (2.6 lb) with external antennas",
     "antenna_connectors": "External antenna connectors (count and type not stated); two 2.4GHz/5GHz dual band external antennas ship in the box",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -25\u00b0C to 70\u00b0C (-13\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "5% to 90% non-condensing",
+    "operating_humidity": "5% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -361,7 +361,7 @@
     "weight": "1.6 kg (3.5 lb) without mounting bracket; 1.8 kg (4.0 lb) with mounting bracket",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -25\u00b0C to 70\u00b0C (-13\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "5% to 90% non-condensing",
+    "operating_humidity": "5% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -406,7 +406,7 @@
     "weight": "1.5 kg (3.3 lb) with mounting bracket",
     "antenna_connectors": "None (internal omnidirectional antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -25\u00b0C to 70\u00b0C (-13\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -965,7 +965,7 @@
     "weight": "2 kg (4.4 lb)",
     "antenna_connectors": "None (internal directional antennas, switchable beamwidth)",
     "operating_temp_range": "0\u00b0C ~ +45\u00b0C (+32\u00b0F ~ +113\u00b0F) operating; -40\u00b0C ~ +70\u00b0C (-40\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -1007,7 +1007,7 @@
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C ~ +40\u00b0C (+32\u00b0F ~ +104\u00b0F) operating; -40\u00b0C ~ +70\u00b0C (-40\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -1037,7 +1037,7 @@
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C ~ +40\u00b0C (+32\u00b0F ~ +104\u00b0F) operating; -25\u00b0C ~ +70\u00b0C (-40\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -1063,7 +1063,7 @@
     "weight": "1 kg (2.2 lb)",
     "antenna_connectors": "6\u00d7 RP-SMA female",
     "operating_temp_range": "0\u00b0C ~ +40\u00b0C (+32\u00b0F ~ +104\u00b0F) operating; -25\u00b0C ~ +70\u00b0C (-13\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -1094,7 +1094,7 @@
     "weight": "1.2 kg (2.6 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-20\u00b0C ~ +65\u00b0C (-4\u00b0F ~ +104\u00b0F) operating; -25\u00b0C ~ +70\u00b0C (-40\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -1121,7 +1121,7 @@
     "weight": "1.4 kg (3.1 lb)",
     "antenna_connectors": "6\u00d7 N-type",
     "operating_temp_range": "-20\u00b0C ~ +65\u00b0C (-4\u00b0F ~ +149\u00b0F) operating; -25\u00b0C ~ +70\u00b0C (-13\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -1148,7 +1148,7 @@
     "weight": "0.5 kg (1.1 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C ~ +40\u00b0C (+32\u00b0F ~ +104\u00b0F) operating; -25\u00b0C ~ +70\u00b0C (-13\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 2, 2026",
     "end_of_sale_date": "December 31, 2026 or till stocks last",
@@ -1181,7 +1181,7 @@
     "weight": "1.390 kg (3 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C ~ +40\u00b0C (+32\u00b0F ~ +104\u00b0F) operating; -40\u00b0C ~ +70\u00b0C (-40\u00b0F ~ +158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -2968,7 +2968,7 @@
     "weight": "290 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% non-condensing",
+    "operating_humidity": "5% to 93% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -2998,7 +2998,7 @@
     "weight": "360 g (excluding mount bracket)",
     "antenna_connectors": "None (integrated semi-directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% non-condensing",
+    "operating_humidity": "5% to 93% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -3025,7 +3025,7 @@
     "weight": "255 g without mount bracket; 270 g with mount bracket",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "in_box": [
       {
@@ -3059,7 +3059,7 @@
     "weight": "320 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "in_box": [
       {
@@ -3092,7 +3092,7 @@
     "weight": "not stated",
     "antenna_connectors": "4\u00d7 RP-SMA female (A0-A3, dual band 2.4/5 GHz)",
     "operating_temp_range": "0\u00b0C to +50\u00b0C (+32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% noncondensing",
+    "operating_humidity": "5% to 93% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -3122,7 +3122,7 @@
     "weight": "1270 g (44.8 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +50\u00b0C (+32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% noncondensing",
+    "operating_humidity": "5% to 93% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -3162,7 +3162,7 @@
     "weight": "1570 g (55.4 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +50\u00b0C (+32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% noncondensing",
+    "operating_humidity": "5% to 93% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -3193,7 +3193,7 @@
     "weight": "1.03 kg (2.27 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to +131\u00b0F) operating with full solar loading; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing internal",
+    "operating_humidity": "5% to 95% RH non-condensing internal",
     "ingress_protection": "IP66/67",
     "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
     "environmental_certifications": [
@@ -3236,7 +3236,7 @@
     "weight": "1.09 kg (2.4 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to +131\u00b0F) operating with full solar loading; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing internal",
+    "operating_humidity": "5% to 95% RH non-condensing internal",
     "ingress_protection": "IP66/67",
     "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
     "environmental_certifications": [
@@ -3275,7 +3275,7 @@
     "weight": "2.5 kg (5.6 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to +65\u00b0C (-40\u00b0F to +149\u00b0F) operating with full solar loading; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% non-condensing internal",
+    "operating_humidity": "5% to 93% RH non-condensing internal",
     "ingress_protection": "IP66/67",
     "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
     "environmental_certifications": [
@@ -3318,7 +3318,7 @@
     "weight": "2.1 kg (4.6 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-40\u00b0C to +65\u00b0C (-40\u00b0F to +149\u00b0F) operating with full solar loading; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 93% non-condensing internal",
+    "operating_humidity": "5% to 93% RH non-condensing internal",
     "ingress_protection": "IP66/67",
     "hazloc_certification": "Class 1 Division 2; ATEX Zone 2",
     "environmental_certifications": [
@@ -3358,7 +3358,7 @@
     "weight": "5.24 kg (11.5 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40C to +65C (-40F to +149F) operating with full solar loading; -40C to +70C (-40F to +158F) storage and transportation",
-    "operating_humidity": "5% to 93% noncondensing internal",
+    "operating_humidity": "5% to 93% RH non-condensing internal",
     "ingress_protection": "IP66",
     "hazloc_certification": "Class 1 Div 2; ATEX Zone 2; IECEx",
     "environmental_certifications": [
@@ -3409,7 +3409,7 @@
     "weight": "4.51 kg (9.9 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-40C to +65C (-40F to +149F) operating with full solar loading; -40C to +70C (-40F to +158F) storage and transportation",
-    "operating_humidity": "5% to 93% noncondensing internal",
+    "operating_humidity": "5% to 93% RH non-condensing internal",
     "ingress_protection": "IP66",
     "hazloc_certification": "Class 1 Div 2; ATEX Zone 2; IECEx",
     "environmental_certifications": [
@@ -3456,7 +3456,7 @@
     "weight": "500 g",
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3501,7 +3501,7 @@
     "weight": "900 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "in_box": [
       {
@@ -3547,7 +3547,7 @@
     "weight": "not stated",
     "antenna_connectors": "4\u00d7 RP-SMA female (A0-A1 for 2.4 GHz and 5 GHz, B0-B1 for 6 GHz)",
     "operating_temp_range": "0\u00b0C to +50\u00b0C (+32\u00b0F to +122\u00b0F) operating; -25\u00b0C to +55\u00b0C (-13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3586,7 +3586,7 @@
     "weight": "not stated",
     "antenna_connectors": "8\u00d7 RP-SMA female (A0-A3 for 2.4 GHz and 5 GHz, B0-B3 for 6 GHz)",
     "operating_temp_range": "0\u00b0C to +50\u00b0C (+32\u00b0F to +122\u00b0F) operating; -25\u00b0C to +55\u00b0C (-13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3625,7 +3625,7 @@
     "weight": "4.2 kg (9.3 lb)",
     "antenna_connectors": "6\u00d7 N-type female (2\u00d7 dual-band 2.4/5 GHz, 2\u00d7 6 GHz, 1\u00d7 2.4 GHz IoT, 1\u00d7 GPS/GNSS)",
     "operating_temp_range": "-40\u00b0C to +70\u00b0C (-40\u00b0F to 158\u00b0F) operating, no solar loading; -40\u00b0C to +65\u00b0C (-40\u00b0F to 149\u00b0F) with solar loading; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 100% noncondensing internal",
+    "operating_humidity": "5% to 100% RH non-condensing internal",
     "ingress_protection": "IP66/67",
     "msrp": "unknown",
     "in_box": [
@@ -3681,7 +3681,7 @@
     "weight": "280 g (0.62 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3735,7 +3735,7 @@
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3785,7 +3785,7 @@
     "weight": "471 g (1.04 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -3868,7 +3868,7 @@
       "802.15.4 IoT radio"
     ],
     "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/654a4fcce3817f9d/original/Cambium_Networks_data_sheet_WiFi-7_X7-53X_AP.pdf",
-    "image_url": "images/cambium/cambium-XE7-53X.png",
+    "image_url": "images/cambium/cambium-X7-53X.png",
     "dimensions": "240 x 240 x 50 mm",
     "weight": "1600 g",
     "antenna_connectors": "None (internal antennas)",
@@ -3898,7 +3898,7 @@
       "802.15.4 IoT radio"
     ],
     "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/231adaa96aac6a99/original/Cambium_Networks_data_sheet_WiFi-7_X7-55X_AP.pdf",
-    "image_url": "images/cambium/cambium-XE7-55X.png",
+    "image_url": "images/cambium/cambium-X7-55X.png",
     "dimensions": "240 x 240 x 50 mm (9.45 x 9.45 x 1.97 in)",
     "weight": "1600 g (3.52 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -4627,7 +4627,7 @@
     "weight": "1.47 kg (3.26 lb)",
     "antenna_connectors": "1\u00d7 8-port Smart Antenna (DART-8) connector",
     "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -5782,8 +5782,8 @@
     "dimensions": "22 x 22 x 4.93 cm (8.70 x 8.70 x 1.94 in) without mounting bracket and mounting features; 22 x 22 x 5.56 cm (8.70 x 8.70 x 2.19 in) without mounting bracket",
     "weight": "1.4 kg (3.02 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0 to 50\u00b0C (32\u00b0 to 122\u00b0F) operating; -30\u00b0 to 70\u00b0C (-22\u00b0 to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% (noncondensing)",
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "October 30, 2020",
     "end_of_sale_date": "April 30, 2021",
@@ -5810,8 +5810,8 @@
     "dimensions": "21.6 x 21.6 x 5.1 cm (8.5 x 8.05 x 2.0 in), without mounting brackets",
     "weight": "1.36 kg (3 lb)",
     "antenna_connectors": "RP-TNC antenna ports (count not stated; Self-Identifiable Antenna support on one RP-TNC port) + Smart antenna connector (DART); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz) with the AIR-ANT2513P4M-N= antenna",
-    "operating_temp_range": "-20\u00b0 to 50\u00b0C (-4\u00b0 to 122\u00b0F) operating; -30\u00b0 to 70\u00b0C (-22\u00b0 to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% (noncondensing)",
+    "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "March 30, 2026",
     "end_of_sale_date": "July 10, 2026",
@@ -5844,8 +5844,8 @@
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "-40\u00b0 to 65\u00b0C (-40\u00b0 to 149\u00b0F) with no solar loading; -40\u00b0 to 55\u00b0C (-40\u00b0 to 131\u00b0F) with solar loading; -40\u00b0 to 85\u00b0C (-40\u00b0 to 185\u00b0F) storage",
-    "operating_humidity": "0% to 100% (condensing)",
+    "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to 149\u00b0F) with no solar loading; -40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) with solar loading; -40\u00b0C to 85\u00b0C (-40\u00b0F to 185\u00b0F) storage",
+    "operating_humidity": "0% to 100% RH condensing",
     "ingress_protection": "IP66/IP67 (IEC 60529)",
     "environmental_certifications": [
       "MIL-STD-810E, Method 514.4"
@@ -5883,8 +5883,8 @@
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "2.9 kg (6.5 lb)",
     "antenna_connectors": "None (internal directional antennas)",
-    "operating_temp_range": "-40\u00b0 to 65\u00b0C (-40\u00b0 to 149\u00b0F) with no solar loading; -40\u00b0 to 55\u00b0C (-40\u00b0 to 131\u00b0F) with solar loading; -40\u00b0 to 85\u00b0C (-40\u00b0 to 185\u00b0F) storage",
-    "operating_humidity": "0% to 100% (condensing)",
+    "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to 149\u00b0F) with no solar loading; -40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) with solar loading; -40\u00b0C to 85\u00b0C (-40\u00b0F to 185\u00b0F) storage",
+    "operating_humidity": "0% to 100% RH condensing",
     "ingress_protection": "IP66/IP67 (IEC 60529)",
     "environmental_certifications": [
       "MIL-STD-810E, Method 514.4"
@@ -5914,8 +5914,8 @@
     "dimensions": "25.9 x 23.3 x 8.1 cm (10.2 x 9.2 x 3.2 in), without mounting brackets",
     "weight": "3.1 kg (7 lb)",
     "antenna_connectors": "External antenna connectors (type and count not stated); certified for antenna gains up to 13 dBi (2.4 GHz and 5 GHz); supports Self-Identifiable Antennas",
-    "operating_temp_range": "-40\u00b0 to 65\u00b0C (-40\u00b0 to 149\u00b0F) with no solar loading; -40\u00b0 to 55\u00b0C (-40\u00b0 to 131\u00b0F) with solar loading; -40\u00b0 to 85\u00b0C (-40\u00b0 to 185\u00b0F) storage",
-    "operating_humidity": "0% to 100% (condensing)",
+    "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to 149\u00b0F) with no solar loading; -40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) with solar loading; -40\u00b0C to 85\u00b0C (-40\u00b0F to 185\u00b0F) storage",
+    "operating_humidity": "0% to 100% RH condensing",
     "ingress_protection": "IP66/IP67 (IEC 60529)",
     "environmental_certifications": [
       "MIL-STD-810E, Method 514.4"
@@ -5950,8 +5950,8 @@
     "dimensions": "25.1 x 25.1 x 5.6 cm (9.9 x 9.9 x 2.2 in), without mounting brackets",
     "weight": "1.65 kg (3.6 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0 to 50\u00b0C (32\u00b0 to 122\u00b0F) operating; -30\u00b0 to 70\u00b0C (-22\u00b0 to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% (noncondensing)",
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -5993,8 +5993,8 @@
     "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in), without mounting brackets",
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0 to 50\u00b0C (32\u00b0 to 122\u00b0F) operating; -30\u00b0 to 70\u00b0C (-22\u00b0 to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% (noncondensing)",
+    "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -6035,8 +6035,8 @@
     "dimensions": "15.2 x 12.4 x 4.3 cm (6.0 x 4.9 x 1.7 in)",
     "weight": "0.75 kg (1.7 lb)",
     "antenna_connectors": "4\u00d7 RP-SMA + 1\u00d7 SMA (GNSS)",
-    "operating_temp_range": "-40\u00b0 to +70\u00b0C (-40\u00b0 to +158\u00b0F) operating with still air; -40\u00b0 to +85\u00b0C (-40\u00b0 to +185\u00b0F) storage",
-    "operating_humidity": "5% to 95% (noncondensing)",
+    "operating_temp_range": "-40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) operating with still air; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP30",
     "environmental_certifications": [
       "IEC 60068-2-1 (Cold)",
@@ -6106,8 +6106,8 @@
     "dimensions": "18.3 x 9.1 x 18.0 cm (7.2 x 3.6 x 7.1 in)",
     "weight": "2.0 kg (4.4 lb)",
     "antenna_connectors": "Internal directional antenna (15 dBi, 4900-5925 MHz) or 2\u00d7 N-type external + 1\u00d7 TNC (GNSS)",
-    "operating_temp_range": "-40\u00b0 to +60\u00b0C (-40\u00b0 to +140\u00b0F) operating with solar load and still air; -50\u00b0 to +75\u00b0C (-58\u00b0 to +167\u00b0F) extended (DC powered) without solar loading; -40\u00b0 to +85\u00b0C (-40\u00b0 to +185\u00b0F) storage",
-    "operating_humidity": "0% to 95% (non-condensing)",
+    "operating_temp_range": "-40\u00b0C to +60\u00b0C (-40\u00b0F to +140\u00b0F) operating with solar load and still air; -50\u00b0C to +75\u00b0C (-58\u00b0F to +167\u00b0F) extended (DC powered) without solar loading; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP66 and IP67 (EN/IEC 60529); UL50E Type 4X",
     "environmental_certifications": [
       "IEC 60068-2-1 (Cold)",
@@ -6162,8 +6162,8 @@
     "dimensions": "29.2 x 26.7 x 7.6 cm (11.5 x 10.5 x 3.0 in)",
     "weight": "3.6 kg (8 lb)",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "-40\u00b0 to +55\u00b0C (-40\u00b0 to +131\u00b0F) operating with solar load and still air; -50\u00b0 to +65\u00b0C (-58\u00b0 to +149\u00b0F) extended (DC powered) without solar loading; -40\u00b0 to +85\u00b0C (-40\u00b0 to +185\u00b0F) storage",
-    "operating_humidity": "0% to 100% (condensing)",
+    "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to +131\u00b0F) operating with solar load and still air; -50\u00b0C to +65\u00b0C (-58\u00b0F to +149\u00b0F) extended (DC powered) without solar loading; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage",
+    "operating_humidity": "0% to 100% RH condensing",
     "ingress_protection": "IP67 (EN 60529); UL50E Type 4X",
     "msrp": "unknown",
     "regulatory_6ghz": {
@@ -6203,8 +6203,8 @@
     "dimensions": "29.2 x 26.7 x 7.1 cm (11.5 x 10.5 x 2.8 in)",
     "weight": "4.3 kg (9.4 lb)",
     "antenna_connectors": "8\u00d7 N-type + 1\u00d7 TNC (GNSS)",
-    "operating_temp_range": "-40\u00b0 to +70\u00b0C (-40\u00b0 to +158\u00b0F) operating with solar load and still air; -50\u00b0 to +75\u00b0C (-58\u00b0 to +167\u00b0F) extended (DC powered) without solar loading; -40\u00b0 to +85\u00b0C (-40\u00b0 to +185\u00b0F) storage",
-    "operating_humidity": "0% to 100% (condensing)",
+    "operating_temp_range": "-40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) operating with solar load and still air; -50\u00b0C to +75\u00b0C (-58\u00b0F to +167\u00b0F) extended (DC powered) without solar loading; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage",
+    "operating_humidity": "0% to 100% RH condensing",
     "ingress_protection": "IP66 and IP67 (EN/IEC 60529)",
     "hazloc_certification": "Class I Division 2 (C1D2); Zone 2/Zone 22 (ec+ic+tc); IECEx; ATEX; UKEx",
     "environmental_certifications": [
@@ -7047,7 +7047,7 @@
     "weight": "1.47 kg (3.26 lb)",
     "antenna_connectors": "1\u00d7 8-port Smart Antenna (DART-8) connector",
     "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -7630,7 +7630,7 @@
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -7683,7 +7683,7 @@
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -7755,7 +7755,7 @@
     "weight": "1.60 kg (3.54 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -7822,7 +7822,7 @@
     "weight": "1.59 kg (3.50 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -30\u00b0C to 70\u00b0C (-22\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -7873,7 +7873,7 @@
     "weight": "272 g (9.6 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 40\u00b0C (32\u00b0F to 104\u00b0F) operating",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -7898,7 +7898,7 @@
     "weight": "1.5 kg",
     "antenna_connectors": "External antenna connectors (count and type not stated); compatible antennas: MA-ANT-20/25/27 and AIR-ANT2513P4M-N=; antennas not included",
     "operating_temp_range": "-40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) operating and storage",
-    "operating_humidity": "5% to 95% non-condensing (operating and storage)",
+    "operating_humidity": "5% to 95% RH non-condensing (operating and storage)",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -7928,7 +7928,7 @@
     "weight": "1 kg (35.27 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C - 40\u00b0C (32\u00b0F - 104\u00b0F) operating",
-    "operating_humidity": "5% to 95%",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "April 7, 2022",
     "end_of_sale_date": "April 7, 2022",
@@ -7962,7 +7962,7 @@
     "weight": "800 g (28.22 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C - 40\u00b0C (32\u00b0F - 104\u00b0F) operating",
-    "operating_humidity": "5% to 95%",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "January 27, 2021",
     "end_of_sale_date": "July 21, 2021",
@@ -10594,7 +10594,7 @@
     "weight": "3.6 kg (7.9 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 360\u00b0 scan range)",
     "operating_temp_range": "-40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage; below -20\u00b0C, up to 20 min. for min internal operating temp of -20\u00b0C",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "regulatory_6ghz": {
@@ -10639,7 +10639,7 @@
     "weight": "4.0 kg (8.8 lb)",
     "antenna_connectors": "None (internal directional reconfigurable antennas; 70\u00b0 scan range)",
     "operating_temp_range": "-40\u00b0C to 55\u00b0C (-40\u00b0F to 131\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage; below -20\u00b0C, up to 20 min. for min internal operating temp of -20\u00b0C",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "regulatory_6ghz": {
@@ -12213,7 +12213,7 @@
     "weight": "505 g (1.1 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 40\u00b0 C (-22 to 104\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -12285,7 +12285,7 @@
     "weight": "1.2 kg (2.6 lb); 1.33 kg (2.9 lb) with mount",
     "antenna_connectors": "Directional internal antenna; external omni antenna option (connector type and count not stated)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IPX6 / IP67 (With cable-gland door kit)",
     "msrp": "unknown",
     "in_box": [
@@ -12346,7 +12346,7 @@
     "weight": "680 g (1.5 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 50\u00b0 C (-22 to 122\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12404,7 +12404,7 @@
     "weight": "448 g (15.8 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 50\u00b0 C (-22 to 122\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12456,7 +12456,7 @@
     "weight": "1.2 kg (2.6 lb)",
     "antenna_connectors": "2\u00d7 RP-SMA (two external omni antennas); one directional internal antenna",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IPX6",
     "msrp": "unknown",
     "in_box": [
@@ -12499,7 +12499,7 @@
     "weight": "313 g (11 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IPX6 (Installed with the outdoor mount)",
     "msrp": "unknown",
     "in_box": [
@@ -12535,7 +12535,7 @@
     "weight": "960 g (2.1 lb); 1.1 kg (2.4 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12592,7 +12592,7 @@
     "weight": "580 g (1.3 lb); 720 g (1.6 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP54",
     "msrp": "unknown",
     "in_box": [
@@ -12627,7 +12627,7 @@
     "weight": "800 g (1.8 lb); 930 g (2.1 lb) with mount",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP54",
     "msrp": "unknown",
     "in_box": [
@@ -12662,7 +12662,7 @@
     "weight": "338 g (11.9 oz); 413 g (14.6 oz) with mount",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12696,7 +12696,7 @@
     "weight": "300 g (10.6 oz); 315 g (11.1 oz) with mount",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12730,7 +12730,7 @@
     "weight": "460 g (1 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -12764,7 +12764,7 @@
     "weight": "400 g (14.1 oz)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IPX5",
     "msrp": "unknown",
     "in_box": [
@@ -12799,7 +12799,7 @@
     "weight": "819 g (1.8 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30 to 60\u00b0 C (-22 to 140\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IPX6",
     "msrp": "unknown",
     "in_box": [
@@ -12874,7 +12874,7 @@
     "weight": "577 g (1.3 lb) device; ball mount 163 g (5.8 oz); reflector antenna set 500 g (1.1 lb); omni antenna set 52 g (1.8 oz)",
     "antenna_connectors": "Directional internal antenna (built-in, with optional wide or narrow reflectors); external omni antenna option (connector type and count not stated)",
     "operating_temp_range": "-40 to 70\u00b0 C (-40 to 158\u00b0 F) ambient operating",
-    "operating_humidity": "5% to 95% noncondensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -12941,7 +12941,7 @@
     "weight": "0.47 kg (1.04 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13001,7 +13001,7 @@
     "weight": "1.33 kg (main unit)",
     "antenna_connectors": "External omnidirectional antennas (connector type not stated) and internal directional antennas",
     "operating_temp_range": "-30 to 70\u00b0C (-22 to 158\u00b0F) operating; -40 to 70\u00b0C (-40 to 158\u00b0F) storage",
-    "operating_humidity": "10 to 90% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP66",
     "msrp": "unknown",
     "in_box": [
@@ -13049,7 +13049,7 @@
     "weight": "0.48 kg (1.06 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13114,7 +13114,7 @@
     "weight": "511 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13158,7 +13158,7 @@
     "weight": "437 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13203,7 +13203,7 @@
     "weight": "0.9 kg (1.984 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201345\u00b0C (-22\u00b0F\u2013113\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201395% non-condensing",
+    "operating_humidity": "10% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13268,7 +13268,7 @@
     "weight": "1384.6 g (net)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13327,7 +13327,7 @@
     "weight": "0.73 kg (1.61 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13388,7 +13388,7 @@
     "weight": "0.72 kg (1.59 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201345\u00b0C (-22\u00b0F\u2013113\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201395% non-condensing",
+    "operating_humidity": "10% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13450,7 +13450,7 @@
     "weight": "0.41 kg (0.9 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13500,7 +13500,7 @@
     "weight": "0.34 kg (0.75 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13552,7 +13552,7 @@
     "weight": "1.41 kg (3.11 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -13619,7 +13619,7 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13661,7 +13661,7 @@
     "weight": "694.6 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13711,7 +13711,7 @@
     "weight": "0.68 kg (1.5 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13751,7 +13751,7 @@
     "weight": "0.68 kg (1.5 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13795,7 +13795,7 @@
     "weight": "738 g (V2); 880 g (V1)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13849,7 +13849,7 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13889,7 +13889,7 @@
     "weight": "0.38 kg (0.838 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13939,7 +13939,7 @@
     "weight": "0.38 kg (0.838 lb) main unit",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -13987,7 +13987,7 @@
     "weight": "0.38 kg (0.838 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14039,7 +14039,7 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14077,7 +14077,7 @@
     "weight": "0.29 kg (0.63 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14121,7 +14121,7 @@
     "weight": "185.9 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14169,7 +14169,7 @@
     "weight": "0.22 kg (0.49 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14219,7 +14219,7 @@
     "weight": "2.7 kg (5.95 lb)",
     "antenna_connectors": "4\u00d7 external dual-band omni antennas (connector type not stated)",
     "operating_temp_range": "-40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14276,7 +14276,7 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14333,7 +14333,7 @@
     "weight": "1.4 kg (3.08 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14392,7 +14392,7 @@
     "weight": "1.4 kg (3.08 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14447,7 +14447,7 @@
     "weight": "0.85 kg (1.87 lb)",
     "antenna_connectors": "2\u00d7 external dual-band omni antennas, detachable (connector type not stated)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14504,7 +14504,7 @@
     "weight": "789 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14553,7 +14553,7 @@
     "weight": "0.81 kg (1.79 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -14614,7 +14614,7 @@
     "weight": "0.5 kg (excluding mounting base)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14662,7 +14662,7 @@
     "weight": "492 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14710,7 +14710,7 @@
     "weight": "350 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14754,7 +14754,7 @@
     "weight": "320 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -14800,7 +14800,7 @@
     "weight": "1.41 kg (3.11 lb)",
     "antenna_connectors": "External omnidirectional antennas (connector type not stated)",
     "operating_temp_range": "-30\u00b0C\u201370\u00b0C (-22\u00b0F\u2013158\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP66 for Wall Mount; IP65 for Pole Mount",
     "msrp": "unknown",
     "in_box": [
@@ -14857,7 +14857,7 @@
     "weight": "not stated",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10%\u201390% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 3, 2024",
     "end_of_sale_date": "December 3, 2024",
@@ -14901,7 +14901,7 @@
     "weight": "694.6 g",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C\u201340\u00b0C (32\u00b0F\u2013104\u00b0F) operating; -40\u00b0C\u201370\u00b0C (-40\u00b0F\u2013158\u00b0F) storage",
-    "operating_humidity": "10\u201390% RH non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 5, 2024",
     "end_of_sale_date": "January 5, 2025",
@@ -14968,7 +14968,7 @@
     "weight": "1.4 kg (3.09 lb)",
     "antenna_connectors": "2\u00d7 external omnidirectional antennas on 2.4/5 GHz (connector type not stated); internal omnidirectional (6 GHz) and internal directional antennas",
     "operating_temp_range": "-30\u00b0C to +70\u00b0C (-22\u00b0F to +158\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP68",
     "msrp": "unknown",
     "in_box": [
@@ -15234,7 +15234,7 @@
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (-32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -15272,7 +15272,7 @@
     "weight": "1950 g (4.3 lb)",
     "antenna_connectors": "8\u00d7 RP-SMA female (4\u00d7 2.4/5 GHz, 4\u00d7 5/6 GHz)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (-32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -15312,7 +15312,7 @@
     "weight": "760 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (-32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -15351,7 +15351,7 @@
     "weight": "560 g (1.23 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -15388,7 +15388,7 @@
     "weight": "1020 g (2.25 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -15430,7 +15430,7 @@
     "weight": "1012 g (2.23 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_date": "July 31, 2026",
     "end_of_sale_url": "https://www.al-enterprise.com/en/products/wlan/omniaccess-stellar-access-point-1411",
@@ -15464,7 +15464,7 @@
     "weight": "2370 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -15503,7 +15503,7 @@
     "weight": "574 g (1.26 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -15532,7 +15532,7 @@
     "weight": "320 g (0.71 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -15569,7 +15569,7 @@
     "weight": "582 g (1.28 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_date": "June 30, 2026",
     "end_of_sale_url": "https://www.al-enterprise.com/en/products/wlan/omniaccess-stellar-access-point-1311",
@@ -15603,7 +15603,7 @@
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (-32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_date": "July 31, 2026",
     "end_of_sale_url": "https://www.al-enterprise.com/en/products/wlan/omniaccess-stellar-access-point-1320",
@@ -15633,7 +15633,7 @@
     "weight": "751 g (1.66 lb)",
     "antenna_connectors": "4\u00d7 RP-SMA female (ANT0-ANT1 dual-band, ANT2-ANT3 5 GHz)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (-32\u00b0F to +122\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_date": "July 31, 2026",
     "end_of_sale_url": "https://www.al-enterprise.com/en/products/wlan/omniaccess-stellar-access-point-1320",
@@ -15666,7 +15666,7 @@
     "weight": "985 g (2.17 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -15697,7 +15697,7 @@
     "weight": "2372 g (5.23 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 45\u00b0C (-32\u00b0F to +113\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "5% to 95% non-condensing",
+    "operating_humidity": "5% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -15727,7 +15727,7 @@
     "weight": "2500 g (5.51 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to +149\u00b0F) operating; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage and transportation",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -15761,7 +15761,7 @@
     "weight": "2500 g (5.51 lb)",
     "antenna_connectors": "None (internal directional antennas)",
     "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to +149\u00b0F) operating; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage and transportation",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -15787,7 +15787,7 @@
     "weight": "2684 g (5.91 lb)",
     "antenna_connectors": "6\u00d7 N-type female (ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz), integrated 6KA lightning protection",
     "operating_temp_range": "-40\u00b0C to 65\u00b0C (-40\u00b0F to +149\u00b0F) operating; -40\u00b0C to +85\u00b0C (-40\u00b0F to +185\u00b0F) storage and transportation",
-    "operating_humidity": "10% to 90% non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown"
   },
@@ -16640,7 +16640,7 @@
     "weight": "1.53 kg (3.37 lb)",
     "antenna_connectors": "None (internal BeamFlex+ adaptive and omni antennas)",
     "operating_temp_range": "-0C (32F) to 50\u00b0C (122\u00b0F) operating",
-    "operating_humidity": "Up to 95%, non-condensing",
+    "operating_humidity": "Up to 95% RH non-condensing",
     "environmental_certifications": [
       "EN 50121-1 Railway EMC",
       "EN 50121-4 Railway Immunity",
@@ -16741,8 +16741,8 @@
     "dimensions": "150 x 100 x 40 mm (5.9 x 3.9 x 1 in)",
     "weight": "0.6 kg (1.3 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0 to 40\u00b0C (internal antenna)",
-    "operating_humidity": "10% to 90% maximum relative humidity, noncondensing",
+    "operating_temp_range": "0\u00b0C to 40\u00b0C (internal antenna)",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -16771,8 +16771,8 @@
     "dimensions": "202 x 202 x 44 mm (7.95 x 7.95 x 1.73 in)",
     "weight": "0.98 kg (2.16 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "0\u00b0 to 40\u00b0C (internal antenna)",
-    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "operating_temp_range": "0\u00b0C to 40\u00b0C (internal antenna)",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -16811,7 +16811,7 @@
     "weight": "463 g (1.02 lb)",
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
-    "operating_humidity": "5% to 95% (relative humidity)",
+    "operating_humidity": "5% to 95% RH",
     "msrp": "unknown",
     "regulatory_6ghz": {
       "us": [
@@ -16862,7 +16862,7 @@
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0 to 40\u00b0 C (internal antenna)",
-    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -16902,7 +16902,7 @@
     "weight": "1.39 kg (3.06 lb) excluding mount and accessories",
     "antenna_connectors": "6\u00d7 RP-SMA male (four dual-band for client radios; two dual-band for third radio)",
     "operating_temp_range": "-20\u00b0 to 50\u00b0 C (external antenna)",
-    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
@@ -16945,7 +16945,7 @@
     "weight": "3.4 kg (7.5 lb) excluding mount and accessories",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0 to 55\u00b0 C with solar loading; -40\u00b0 to 65\u00b0 C without solar loading",
-    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP67 / NEMA 4 compliant",
     "hazloc_certification": "Class 1, Division 2 for hazardous locations",
     "environmental_certifications": [
@@ -16990,7 +16990,7 @@
     "weight": "3.9 kg (8.6 lb) excluding mount and accessories",
     "antenna_connectors": "6\u00d7 N-type female (four dual-band for client radios; two dual-band for the third radio)",
     "operating_temp_range": "-40\u00b0 to 55\u00b0 C with solar loading; -40\u00b0 to 65\u00b0 C without solar loading",
-    "operating_humidity": "10% to 90% maximum relative humidity, non-condensing",
+    "operating_humidity": "10% to 90% RH non-condensing",
     "ingress_protection": "IP67 / NEMA 4 compliant",
     "hazloc_certification": "Class 1, Division 2 for hazardous locations",
     "environmental_certifications": [
@@ -17681,7 +17681,7 @@
     "weight": "1.45 kg (3.2 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C (-40\u00b0F to 140\u00b0F) operating with solar load; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "environmental_certifications": [
       "IEC 60068-2-52",
@@ -17730,7 +17730,7 @@
     "weight": "0.4 kg (0.9 lb)",
     "antenna_connectors": "4\u00d7 RP-SMA (external omnidirectional 2.4/5 GHz dual band antennas)",
     "operating_temp_range": "0\u00b0C to 40\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "10% to 95% non-condensing",
+    "operating_humidity": "10% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "April 28, 2025",
     "end_of_sale_date": "October 28, 2025",
@@ -17866,7 +17866,7 @@
     "weight": "estimate 1.0 kg (2.2 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) without solar load; -40\u00b0C to 60\u00b0C (-40\u00b0F to 140\u00b0F) including solar load; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "environmental_certifications": [
       "IEC60721-3-4, Class 4M3",
@@ -17905,7 +17905,7 @@
     "weight": "estimate 1.0 kg (2.2 lb)",
     "antenna_connectors": "5\u00d7 N-type",
     "operating_temp_range": "-40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) without solar load; -40\u00b0C to 60\u00b0C (-40\u00b0F to 140\u00b0F) including solar load; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "environmental_certifications": [
       "IEC60721-3-4, Class 4M3",
@@ -17955,7 +17955,7 @@
     "weight": "0.9 kg (2 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0 to 40\u00b0C operating; -40 to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_date": "February 15, 2026",
     "end_of_support_date": "February 15, 2031",
@@ -17990,7 +17990,7 @@
     "weight": "1.7 kg (3.7 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C (-40\u00b0F to 140\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "environmental_certifications": [
       "IEC60721-3-4, Class 4M3",
@@ -18031,7 +18031,7 @@
     "weight": "1.8 kg (3.9 lb)",
     "antenna_connectors": "8\u00d7 N-type + 1\u00d7 N-type for BLE",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C (-40\u00b0F to 140\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "environmental_certifications": [
       "IEC60721-3-4, Class 4M3",
@@ -18087,7 +18087,7 @@
     "weight": "1.8 kg (3.9 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
@@ -18135,7 +18135,7 @@
     "weight": "1.8 kg (4 lb)",
     "antenna_connectors": "None (internal 60\u00b0 sector antennas)",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
@@ -18183,7 +18183,7 @@
     "weight": "1.8 kg (4 lb)",
     "antenna_connectors": "None (internal 120\u00b0 sector antennas)",
     "operating_temp_range": "-40\u00b0C to 60\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "June 9, 2026",
@@ -18228,7 +18228,7 @@
     "weight": "1.45 kg (3.4 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
     "end_of_sale_date": "January 15, 2025",
@@ -18259,7 +18259,7 @@
     "weight": "1.56 kg (3.45 lb)",
     "antenna_connectors": "8\u00d7 RP-SMA + 1\u00d7 RP-SMA for BLE",
     "operating_temp_range": "-20\u00b0C to 55\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown"
   },
   {
@@ -18285,7 +18285,7 @@
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "-0\u00b0C to 40\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "10% to 95%",
+    "operating_humidity": "10% to 95% RH",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "October 17, 2025",
     "end_of_sale_date": "December 15, 2025",
@@ -18323,7 +18323,7 @@
     "weight": "1.27 kg (2.8 lb)",
     "antenna_connectors": "4\u00d7 RP-SMA (2.4 GHz/5 GHz) + 4\u00d7 RP-SMA (5 GHz)",
     "operating_temp_range": "-20\u00b0C to 55\u00b0C operating; -40\u00b0C to 70\u00b0C storage",
-    "operating_humidity": "10% to 95%",
+    "operating_humidity": "10% to 95% RH",
     "msrp": "unknown",
     "in_box": [
       {
@@ -18358,7 +18358,7 @@
     "weight": "3.21 lb",
     "antenna_connectors": "None (internal antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (32\u00b0F to 104\u00b0F) at 6000 ft; 0\u00b0C to +45\u00b0C (32\u00b0F to 113\u00b0F) at sea level; -40\u00b0C to +70\u00b0C (-40\u00b0F to 158\u00b0F) storage and transportation",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "July 15, 2024",
     "end_of_sale_date": "January 15, 2025",
@@ -18416,7 +18416,7 @@
     "weight": "4.08 kg (8.99 lb)",
     "antenna_connectors": "None (internal antennas: eight Wi-Fi, one BLE)",
     "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to +131\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
@@ -18447,7 +18447,7 @@
     "weight": "4.77 kg (10.5 lb)",
     "antenna_connectors": "None (two software selectable internal 30 degree and 70 degree directional antennas)",
     "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to +131\u00b0F) operating; -40\u00b0C to +70\u00b0C (-40\u00b0F to +158\u00b0F) storage and transportation",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "ingress_protection": "IP67",
     "msrp": "unknown",
     "end_of_sale_announcement_date": "February 15, 2024",
@@ -18515,7 +18515,7 @@
     "weight": "0.64 kg (1.41 lb)",
     "antenna_connectors": "None (internal omnidirectional antennas)",
     "operating_temp_range": "0\u00b0C to 50\u00b0C (32\u00b0F to 122\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "supplemental_sources": [
       {
@@ -18566,7 +18566,7 @@
     "weight": "0.65 kg (1.44 lb)",
     "antenna_connectors": "2\u00d7 RP-SMA (2.4/5 GHz; ships with 2\u00d7 ML-2452-APA2-02) + 2\u00d7 integral external antennas (5 GHz-Low/6 GHz)",
     "operating_temp_range": "-20\u00b0C to 50\u00b0C (-4\u00b0F to 122\u00b0F) operating; -40\u00b0C to 70\u00b0C (-40\u00b0F to 158\u00b0F) storage",
-    "operating_humidity": "0% to 95% non-condensing",
+    "operating_humidity": "0% to 95% RH non-condensing",
     "msrp": "unknown",
     "in_box": [
       {
