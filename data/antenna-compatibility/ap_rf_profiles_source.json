@@ -3538,7 +3538,7 @@
         "antenna_type": [
           "External"
         ],
-        "antenna_connectors": "4× N-Type, 1× SMA (GNSS)",
+        "antenna_connectors": "4× N-type, 1× SMA (GNSS)",
         "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html"
       },
       "notes": "Path groups from CW9163E installation guide port markings (ANT C/D 2.4&5, ANT A/B 6 GHz).",
