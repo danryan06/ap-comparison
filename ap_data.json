@@ -13147,10 +13147,11 @@
           "fcc_id": "2BH7FEAP787",
           "equipment_classes": [
             "6ID",
-            "6SD"
+            "6SD",
+            "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=0aEnuZ3UGGvei9EUfU2e%2BA%3D%3D&fcc_id=2BH7FEAP787",
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         }
       ]
     }
@@ -13331,10 +13332,11 @@
           "fcc_id": "2BCGWEAP772V2",
           "equipment_classes": [
             "6ID",
-            "6SD"
+            "6SD",
+            "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=ZEZcFG9XrL6v55Ww1sWKaw%3D%3D&fcc_id=2BCGWEAP772V2",
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         }
       ]
     }
@@ -18530,16 +18532,17 @@
           "fcc_id": "QXO-AP3020X",
           "equipment_classes": [
             "6ID",
-            "6SD"
+            "6SD",
+            "6PP"
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=PM8I%2FeZDv2IfFVKnlm%2FRYA%3D%3D&fcc_id=QXO-AP3020X",
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         }
       ]
     },
     "regulatory_6ghz_notes": [
       {
-        "note": "FCC ID QXO-AP3020X grants (6ID and 6SD, both dated 10/12/2026) state the device \"operates with specific antennas in MIMO configurations as described in this filing\" but do not list antenna model numbers or internal vs external on the grant page itself. Which antennas the 6ID class covers is only in the filing exhibits, not the grant text.",
+        "note": "FCC ID QXO-AP3020X grants (6ID, 6SD, and 6PP, dated 10/12/2026) state the device \"operates with specific antennas in MIMO configurations as described in this filing\" but do not list antenna model numbers or internal vs external on the grant page itself. Which antennas the 6ID class covers is only in the filing exhibits, not the grant text.",
         "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=PM8I%2FeZDv2IfFVKnlm%2FRYA%3D%3D&fcc_id=QXO-AP3020X"
       }
     ]
