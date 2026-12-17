@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "pr": 140,
+   "title": "Formatting cleanup: humidity, temperature, Cambium image names"
+  },
+  {
+   "date": "2026-12-17",
    "pr": 139,
    "title": "QA fixes: Cambium and Cisco (2026-12-17 run)"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 114,
    "title": "Finder: PoE available, fastest Ethernet port, environment filters"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 113,
-   "title": "Compare: one aligned table instead of separate cards"
   }
  ]
 }
