@@ -267,7 +267,7 @@ Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/
     - `variant` (optional): short SKU/placement label from the grant text when a model has more than one US grant (e.g. `"indoor"`, `"outdoor"`). The site shows `United States (indoor, UDX-…)`.
   - Site display prefixes US classes with `FCC certified:` (not "Supports"), because SP also depends on vendor software and AFC.
   - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked" }`
-    - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim, or `"not stated"`.
+    - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim. When the IC ID is on REL but has no RSS-248 (6 GHz) emission rows, use `"Not listed for 6 GHz in Canada (ISED)"`.
     - `rel_url` is an ised-isde.canada.ca (or sms-sgs.ic.gc.ca) URL.
   - Multiple IDs for one model (e.g. indoor and outdoor) are separate array entries.
 - **regulatory_6ghz_notes**: Optional array of `{ "note", "source_url" }` for vendor-hosted statements (for example external-antenna variants that run SP only). Source must be the vendor's own site.
