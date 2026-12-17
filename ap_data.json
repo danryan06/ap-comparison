@@ -1807,8 +1807,11 @@
         {
           "ic_id": "4675A-APIN0615",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e4s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -1860,8 +1863,11 @@
         {
           "ic_id": "4675A-APIN0635",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e5s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -1913,8 +1919,11 @@
         {
           "ic_id": "4675A-APIN0655",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e6s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -1965,8 +1974,11 @@
         {
           "ic_id": "4675A-APIN0725",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e7s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Low-power client device"
+          ]
         }
       ]
     }
@@ -2014,7 +2026,7 @@
         {
           "ic_id": "4675A-APIN0734",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e8s6&index=0",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17"
         }
       ]
@@ -2068,8 +2080,11 @@
         {
           "ic_id": "4675A-APIN0735",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20136415 MHz; 5985\u20136385 MHz; 6025\u20136345 MHz; 6105\u20136105 MHz; 6115\u20137095 MHz; 6125\u20137085 MHz; 6145\u20137025 MHz; 6185\u20136985 MHz; 6265\u20136265 MHz; 6265\u20136905 MHz; 6425\u20136745 MHz; 5965\u20136405 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e9s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -2120,8 +2135,11 @@
         {
           "ic_id": "4675A-APIN0745",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e10s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
         }
       ]
     }
@@ -2169,7 +2187,7 @@
         {
           "ic_id": "4675A-APIN0754",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e11s5&index=0",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17"
         }
       ]
@@ -2223,8 +2241,11 @@
         {
           "ic_id": "4675A-APIN0755",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz; 6105\u20136745 MHz; 6265\u20136905 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e12s7&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -2701,8 +2722,11 @@
         {
           "ic_id": "4675A-APIN0763",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e13s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
         }
       ]
     }
@@ -3674,8 +3698,11 @@
         {
           "ic_id": "4675A-APINH721",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20137095 MHz; 5965\u20137085 MHz; 5985\u20137025 MHz; 6025\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e12s5&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -6023,7 +6050,7 @@
         {
           "ic_id": "2461A-IW9165E",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e13s5&index=0",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17"
         }
       ]
@@ -11699,8 +11726,13 @@
         {
           "ic_id": "6545A-E7",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20136415 MHz; 5965\u20136405 MHz; 5985\u20136385 MHz; 6025\u20136325 MHz; 6265\u20136265 MHz; 6435\u20136515 MHz; 6445\u20136485 MHz; 6465\u20136465 MHz; 6505\u20136505 MHz; 6505\u20136825 MHz; 6525\u20136885 MHz; 6535\u20136875 MHz; 6545\u20136865 MHz; 6585\u20136585 MHz; 6895\u20137115 MHz; 6905\u20136905 MHz; 6925\u20137085 MHz; 6945\u20137025 MHz; 6985\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e11s5&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Indoor subordinate device",
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -11752,8 +11784,11 @@
         {
           "ic_id": "6545A-E7CP",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20136415 MHz; 6265\u20136265 MHz; 6545\u20136865 MHz; 6585\u20136585 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e9s5&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -11803,8 +11838,11 @@
         {
           "ic_id": "6545A-U6EPIW",
           "rel_6ghz_info": "RSS248 frequency rows: 6185\u20136325 MHz; 6505\u20136505 MHz; 6505\u20136825 MHz; 6985\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e6s7&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -11911,7 +11949,7 @@
         {
           "ic_id": "6545A-U7PRO",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e5s8&index=0",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17"
         }
       ]
@@ -11960,9 +11998,12 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROW",
-          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e3s7",
-          "checked": "2026-12-17"
+          "rel_6ghz_info": "RSS248 frequency rows: 6265\u20136265 MHz; 6505\u20136505 MHz; 6585\u20136585 MHz; 6905\u20136905 MHz (REL does not state LPI/SP class)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -12011,8 +12052,12 @@
         {
           "ic_id": "6545A-U7PROX",
           "rel_6ghz_info": "RSS248 frequency rows: 6265\u20136265 MHz; 6435\u20136515 MHz; 6505\u20136505 MHz; 6585\u20136585 MHz; 6905\u20136905 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e2s5&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -12060,9 +12105,13 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROXS",
-          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e3s4",
-          "checked": "2026-12-17"
+          "rel_6ghz_info": "RSS248 frequency rows: 5985\u20136385 MHz; 6265\u20136265 MHz; 6505\u20136505 MHz; 6585\u20136585 MHz; 6905\u20136905 MHz; 6945\u20137025 MHz; 6985\u20136985 MHz (REL does not state LPI/SP class)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "ised_technologies": [
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -12109,9 +12158,12 @@
       "ca": [
         {
           "ic_id": "6545A-E7AD",
-          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e8s5",
-          "checked": "2026-12-17"
+          "rel_6ghz_info": "RSS248 frequency rows: 5965\u20136405 MHz; 6265\u20136265 MHz; 6625\u20136865 MHz; 6745\u20136745 MHz (REL does not state LPI/SP class)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -12159,8 +12211,12 @@
         {
           "ic_id": "6545A-U7PROXW",
           "rel_6ghz_info": "RSS248 frequency rows: 5955\u20136415 MHz; 6025\u20136325 MHz; 6265\u20136265 MHz; 6465\u20136465 MHz; 6505\u20136505 MHz; 6505\u20136825 MHz; 6525\u20136885 MHz; 6585\u20136585 MHz; 6895\u20137115 MHz; 6905\u20136905 MHz; 6985\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e2s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -12234,8 +12290,11 @@
         {
           "ic_id": "6545A-U7PROO",
           "rel_6ghz_info": "RSS248 frequency rows: 6265\u20136265 MHz; 6585\u20136585 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e10s7&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -12292,8 +12351,11 @@
         {
           "ic_id": "6545A-U7PROM",
           "rel_6ghz_info": "RSS248 frequency rows: 6025\u20136325 MHz; 6265\u20136265 MHz; 6505\u20136505 MHz; 6585\u20136585 MHz; 6905\u20136905 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e4s6&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -12477,8 +12539,11 @@
         {
           "ic_id": "6545A-U6EP",
           "rel_6ghz_info": "RSS248 frequency rows: 6185\u20136325 MHz; 6505\u20136505 MHz; 6505\u20136825 MHz; 6985\u20136985 MHz (REL does not state LPI/SP class)",
-          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?execution=e7s5&index=0",
-          "checked": "2026-12-16"
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-16",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }

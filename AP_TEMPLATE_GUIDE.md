@@ -266,9 +266,10 @@ Store what the regulator's grant lists for 6 GHz operation. Do not store an LPI/
     - `evidence` (optional, for shared FCC IDs): `"grant_notes"` when the model is named in application Notes or grant comments; `"exhibits_only"` when it appears only in exhibit titles/filenames.
     - `variant` (optional): short SKU/placement label from the grant text when a model has more than one US grant (e.g. `"indoor"`, `"outdoor"`). The site shows `United States (indoor, UDX-…)`.
   - Site display prefixes US classes with `FCC certified:` (not "Supports"), because SP also depends on vendor software and AFC.
-  - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked" }`
+  - Canada entry: `{ "ic_id", "rel_6ghz_info", "rel_url", "checked", "ised_technologies"? }`
     - `rel_6ghz_info` is what the ISED Radio Equipment List shows for 6 GHz, verbatim. When the IC ID is on REL but has no RSS-248 (6 GHz) emission rows, use `"Not listed for 6 GHz in Canada (ISED)"`.
-    - `rel_url` is an ised-isde.canada.ca (or sms-sgs.ic.gc.ca) URL.
+    - `rel_url` must be a stable ISED REL URL (ised-isde.canada.ca or sms-sgs.ic.gc.ca). Prefer the REL search page `https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments` — do not store session URLs with `execution=` parameters (they expire). The site shows the IC ID next to the link so readers can look the listing up.
+    - `ised_technologies` (optional): distinct RSS-248 Emission Details **Technology** values from the REL (e.g. `["Low-power indoor access point"]`). Omit when there are no RSS248 rows.
   - Multiple IDs for one model (e.g. indoor and outdoor) are separate array entries.
 - **regulatory_6ghz_notes**: Optional array of `{ "note", "source_url" }` for vendor-hosted statements (for example external-antenna variants that run SP only). Source must be the vendor's own site.
 
