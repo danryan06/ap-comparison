@@ -209,6 +209,24 @@
       "confirmed": true
     },
     {
+      "ap": "juniper-ap66",
+      "field": "operating_temp_range",
+      "type": "temperature",
+      "vendor_text": "-40°C to +55°C (-40°F to 140°F) with solar loading",
+      "url": "https://www.hpe.com/psnow/doc/a50014092enw",
+      "note": "HPE prints the Fahrenheit equivalent of +55°C as 140°F (it is 131°F); the AP66 datasheet (a50014092ENW, Rev. 3) prints \"AP66, AP66D: –40°C ~ +55°C (–40°F to 140°F) with solar loading\".",
+      "confirmed": true
+    },
+    {
+      "ap": "juniper-ap66d",
+      "field": "operating_temp_range",
+      "type": "temperature",
+      "vendor_text": "-40°C to +55°C (-40°F to 140°F) with solar loading",
+      "url": "https://www.hpe.com/psnow/doc/a50014092enw",
+      "note": "HPE prints the Fahrenheit equivalent of +55°C as 140°F (it is 131°F); the AP66 datasheet (a50014092ENW, Rev. 3) prints \"AP66, AP66D: –40°C ~ +55°C (–40°F to 140°F) with solar loading\".",
+      "confirmed": true
+    },
+    {
       "ap": "juniper-ap-723h",
       "field": "operating_temp_range",
       "type": "temperature",
