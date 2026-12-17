@@ -11472,7 +11472,7 @@
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "802.3at (class not stated) is required for Wi-Fi client service, which provides full functionality. On 802.3af, all radios are disabled and the AP connects to the cloud only.",
-    "ethernet_ports_speed": "1× 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
+    "ethernet_ports_speed": "1\u00d7 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
     "antenna_type": [
       "Internal"
     ],
@@ -11494,7 +11494,7 @@
     "dimensions": "232 x 232 x 71 mm",
     "weight": "2.0 kg",
     "antenna_connectors": "None (internal antennas)",
-    "operating_temp_range": "-40°C to +55°C (-40°F to 140°F) with solar loading",
+    "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to 140\u00b0F) with solar loading",
     "msrp": "$2,485",
     "in_box": [
       {
@@ -11535,7 +11535,7 @@
     "min_poe_class": "802.3at (class not stated)",
     "recommended_poe": "802.3at (class not stated)",
     "behavior_min_power": "802.3at (class not stated) is required for Wi-Fi client service, which provides full functionality. On 802.3af, all radios are disabled and the AP connects to the cloud only.",
-    "ethernet_ports_speed": "1× 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
+    "ethernet_ports_speed": "1\u00d7 100M/1/2.5/5/10 GbE (RJ45, PoE-in on Eth0)",
     "antenna_type": [
       "Directional"
     ],
@@ -11543,8 +11543,8 @@
       "2.4": 6
     },
     "beamwidth": {
-      "5": "90° x 90°, 90° x 30°, 30° x 30°",
-      "6": "90° x 90°, 90° x 30°, 30° x 30°"
+      "5": "90\u00b0 x 90\u00b0, 90\u00b0 x 30\u00b0, 30\u00b0 x 30\u00b0",
+      "6": "90\u00b0 x 90\u00b0, 90\u00b0 x 30\u00b0, 30\u00b0 x 30\u00b0"
     },
     "form_factor": "Outdoor",
     "radios_iot_features": [
@@ -11559,7 +11559,7 @@
     "dimensions": "232 x 232 x 88 mm",
     "weight": "2.1 kg",
     "antenna_connectors": "None (internal antennas: 2.4 GHz fixed omnidirectional; 5 GHz and 6 GHz configurable directional)",
-    "operating_temp_range": "-40°C to +55°C (-40°F to 140°F) with solar loading",
+    "operating_temp_range": "-40\u00b0C to +55\u00b0C (-40\u00b0F to 140\u00b0F) with solar loading",
     "msrp": "$2,685",
     "in_box": [
       {
@@ -16717,7 +16717,26 @@
     "antenna_connectors": "None (integrated directional antennas)",
     "operating_temp_range": "0\u00b0C to +40\u00b0C (+32\u00b0F to +104\u00b0F) operating; -25\u00b0C to +55\u00b0C (+13\u00b0F to +131\u00b0F) storage",
     "operating_humidity": "5% to 95% (relative humidity)",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "regulatory_6ghz": {
+      "us": [
+        {
+          "fcc_id": "Q9DAPINH723725",
+          "equipment_classes": [
+            "6ID"
+          ],
+          "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725",
+          "checked": "2026-12-16",
+          "evidence": "exhibits_only"
+        }
+      ]
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Dual-platform AP (Aruba Central or Mist); same hardware and FCC grant as Aruba AP-723H.",
+        "source_url": "https://www.hpe.com/psnow/doc/a50014767enw"
+      }
+    ]
   },
   {
     "vendor": "Juniper",
