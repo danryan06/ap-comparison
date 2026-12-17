@@ -380,6 +380,11 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "pr": 139,
+   "title": "QA fixes: Cambium and Cisco (2026-12-17 run)"
+  },
+  {
+   "date": "2026-12-17",
    "pr": 136,
    "title": "Add FCC/ISED 6 GHz regulatory grant facts"
   },
@@ -522,11 +527,6 @@
    "date": "2026-11-23",
    "pr": 113,
    "title": "Compare: one aligned table instead of separate cards"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 112,
-   "title": "Show Behavior at Min Power by default; source note on AP pages"
   }
  ]
 }
