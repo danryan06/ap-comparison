@@ -178,8 +178,8 @@
     }
     function renderSmartChips() {
       // Chips come from search-core.js, the same on all three sites.
-      SmartSearch.renderChips(document.getElementById('search-understood'), smart.parsed, (start, end) => {
-        currentQuery = SmartSearch.removeSpan(currentQuery, start, end);
+      SmartSearch.renderChips(document.getElementById('search-understood'), smart.parsed, (start, end, also) => {
+        currentQuery = SmartSearch.removeSpan(currentQuery, start, end, also);
         const searchEl = document.getElementById('search');
         if (searchEl) searchEl.value = currentQuery;
         renderTable();
