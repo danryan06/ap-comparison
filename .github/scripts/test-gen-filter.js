@@ -40,7 +40,7 @@ function block(start) {
   throw new Error(`unbalanced block after ${start}`);
 }
 
-const pageScript = html.match(/<script src="ap-format\.js[^"]*"><\/script>\s*(?:<script src="smart-search\.js[^"]*"><\/script>\s*)?<script>/);
+const pageScript = html.match(/<script src="ap-format\.js[^"]*"><\/script>\s*(?:<script src="search-core\.js[^"]*"><\/script>\s*)?(?:<script src="smart-search\.js[^"]*"><\/script>\s*)?<script>/);
 const formatSrc = fs.readFileSync(path.join(root, 'ap-format.js'), 'utf8');
 function sandbox(search) {
   const ctx = {

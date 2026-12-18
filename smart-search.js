@@ -1,11 +1,15 @@
-// Plain-language search for the AP table, e.g. "outdoor Wi-Fi 7 Aruba with external antennas".
-// Runs entirely in the browser: no server, no AI. parseApQuery() turns the text into criteria
-// (vendor, generation, form factor, antenna, 6 GHz, power mode, PoE, port speed, streams, IoT,
-// hardened) and model words; words it can't place are reported back so the page can say what it ignored.
-// Depends on ap-format.js (wifiGeneration, has6GHz, poeLevel, fastestPortGbps, entryHasClass,
-// antennaMatches); in Node pass those helpers in via the `fmt` argument.
+// Plain-language search for the AP table: the AP rules, e.g. "outdoor Wi-Fi 7 Aruba with external
+// antennas". Runs entirely in the browser: no server, no AI. The parsing, model matching and chips
+// come from search-core.js (SearchCore), the same file on the switch and antenna sites; this file
+// says which phrases mean what for APs (vendor, generation, form factor, antenna, 6 GHz, power
+// mode, PoE, port speed, streams, IoT, hardened) and how an AP is tested against them.
+// Load order on the page: ap-format.js, search-core.js, smart-search.js. Depends on ap-format.js
+// (wifiGeneration, has6GHz, poeLevel, fastestPortGbps, entryHasClass, antennaMatches); in Node
+// pass those helpers in via the `fmt` argument.
 
 (function (root) {
+  const core = () => root.SearchCore || (typeof require === 'function' ? require('./search-core.js') : null);
+
   // Aliases people type, mapped to vendor names in ap_data.json. Only vendors present in the
   // data are used, so a vendor that leaves the data drops out of the parser too.
   const VENDOR_ALIASES = {
@@ -63,7 +67,6 @@
     'over than like is are be can will should would must please it its one something ghz band bands'
   ).split(/\s+/));
 
-  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
   // Each rule finds phrases in the (lower-cased) query and returns a criterion. Rules run in
   // order and each match is blanked out, so later rules never re-read the same words.
@@ -80,7 +83,7 @@
     aliases.sort((x, y) => y[0].length - x[0].length);
     const vendorRe = new RegExp(
       '(?:\\b(not|no|non|except|excluding|exclude|without)[\\s-]+)?\\b(' +
-      aliases.map(([a]) => esc(a).replace(/\\-|\s/g, '[\\s-]?')).join('|') + ')\\b', 'g');
+      aliases.map(([a]) => core().reEsc(a).replace(/\\-|\s/g, '[\\s-]?')).join('|') + ')\\b', 'g');
     const aliasLookup = new Map(aliases.map(([a, v]) => [a.replace(/[\s-]/g, ''), v]));
 
     return [
@@ -131,87 +134,22 @@
     ];
   }
 
-  const normModel = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  // "AP-7XX" -> a pattern that starts at a word boundary, lets a space or hyphen sit between any
-  // two characters, and turns each trailing x into one digit (* into any digits).
-  function family(raw) {
-    const m = String(raw).toLowerCase().replace(/[\s-]/g, '').match(/^([a-z]*\d[a-z0-9]*?)(x+|\*)$/);
-    if (!m) return null;
-    const head = m[1].split('').map(c => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\\s-]?');
-    // Each x is exactly one digit (AP-5XX is AP-505, not AP5020); * is any number of digits.
-    const tail = m[2] === '*' ? '[\\s-]?\\d*' : m[2].split('').map(() => '[\\s-]?\\d').join('') + '(?!\\d)';
-    const bare = /^c(?=9\d)/.test(m[1]) ? '|' + m[1].slice(1).split('').join('[\\s-]?') + tail : '';
-    return new RegExp('(?<![a-z0-9])(?:' + head + tail + bare + ')', 'i');
-  }
+  // Names a word can narrow to. "Catalyst 9136I" is also known as "C9136I".
+  const apNames = e => {
+    const m = String(e.model || '').match(/^Catalyst\s+(9\d{3}\w*)/i);
+    return m ? [e.model, 'C' + m[1]] : [e.model];
+  };
 
-  // A number on its own matches a run of digits in the model ("735" finds AP-735 but not
-  // X7-35X); anything else matches the model with punctuation and spaces removed.
-  const modelHas = (model, term) => term instanceof RegExp ? term.test(String(model || ''))
-    : /^\d+$/.test(term)
-    ? (String(model || '').match(/\d+/g) || []).some(run => run.includes(term))
-    : normModel(model).includes(term);
-
-  // text -> { criteria: [{kind, value, label, start, end}], models: [{term, start, end}],
-  //           ignored: [{text, start, end}], recognized: bool }
+  // text -> { criteria: [{kind, value, label, start, end}], models: [{term, label, start, end}],
+  //           ignored: [{text, start, end}], recognized } (see search-core.js)
   function parseApQuery(text, catalog) {
-    const original = String(text || '');
-    const lower = original.toLowerCase().replace(/[\u2010-\u2015]/g, '-');
-    let work = lower;
-    const criteria = [];
-    const vendors = [...new Set((catalog || []).map(e => e.vendor).filter(Boolean))];
-    buildRules(vendors).forEach(rule => {
-      rule.re.lastIndex = 0;
-      let m;
-      const hits = [];
-      while ((m = rule.re.exec(work))) {
-        if (!m[0]) { rule.re.lastIndex++; continue; }
-        const c = rule.make(m);
-        if (c) hits.push(Object.assign(c, { start: m.index, end: m.index + m[0].length }));
-      }
-      hits.forEach(c => {
-        work = work.slice(0, c.start) + ' '.repeat(c.end - c.start) + work.slice(c.end);
-        if (c.kind !== 'noop') criteria.push(c);
-      });
-    });
-
+    const cat = catalog || [];
+    const vendors = [...new Set(cat.map(e => e.vendor).filter(Boolean))];
+    const modelNames = cat.flatMap(apNames);
+    // Whole words of model names without digits ("nano", "lite", "pro") also count as model words.
     const modelWords = new Set();
-    (catalog || []).forEach(e => String(e.model || '').toLowerCase().split(/[^a-z0-9]+/).forEach(w => w && modelWords.add(w)));
-    const modelNames = (catalog || []).map(e => e.model);
-
-    const models = [];
-    const ignored = [];
-    const wordRe = /[a-z0-9][a-z0-9.+*\-\/]*/g;
-    let w;
-    while ((w = wordRe.exec(work))) {
-      const raw = w[0].replace(/[.\-\/]+$/, '');
-      const span = { start: w.index, end: w.index + raw.length };
-      if (!raw || STOPWORDS.has(raw)) continue;
-      // A word with a digit that appears in a model name, written with or without punctuation
-      // ("735", "AP735", "ap-735", "u7"), or a whole word of a model name ("nano", "lite"),
-      // narrows by model. "C9136I" also finds "Catalyst 9136I". Decimals like "5.4" are
-      // version numbers, not models. Anything else is reported as not used.
-      const n = normModel(raw);
-      const tries = /\.|\*/.test(raw) ? [] : [n, n.replace(/^c(?=9\d{3})/, '')];
-      const term = tries.find(t => t && /\d/.test(t) && modelNames.some(m => modelHas(m, t))) ||
-        (modelWords.has(raw) ? n : '');
-      const typed = original.slice(span.start, span.end);
-      if (term) {
-        models.push(Object.assign({ term, label: `Model contains "${typed}"` }, span));
-        continue;
-      }
-      // Family wildcards: trailing x's or * after a digit, e.g. "AP-7XX", "CW917X", "9xxx", "AP7*".
-      // Each x is one digit; * is any digits. Tried only when the literal text matches no model,
-      // so a real model ending in X (AP3020X) still means that model.
-      const wild = family(raw);
-      if (wild && modelNames.some(m => wild.test(m))) {
-        models.push(Object.assign({ term: wild, label: `Model family "${typed}"` }, span));
-        continue;
-      }
-      ignored.push(Object.assign({ text: original.slice(span.start, span.end) }, span));
-    }
-    criteria.sort((a, b) => a.start - b.start);
-    // Model words count too, so "AP735" finds "AP-735" (the old substring search can't).
-    return { criteria, models, ignored, recognized: criteria.length > 0 || models.length > 0 };
+    cat.forEach(e => String(e.model || '').toLowerCase().split(/[^a-z0-9]+/).forEach(w => w && !/\d/.test(w) && modelWords.add(w)));
+    return core().parseQuery(text, { rules: buildRules(vendors), stopwords: STOPWORDS, modelNames, modelWords, skuNames: modelNames });
   }
 
   function countPorts(value) {
@@ -245,7 +183,7 @@
     const sfp = by('sfp').length > 0;
     const poebt = by('poebt').length > 0;
     const dual = by('dualport').length > 0;
-    const terms = parsed.models.map(m => m.term);
+    const models = core().modelMatcher(parsed.models);
 
     return entry => {
       if (vendorsIn.size && !vendorsIn.has(entry.vendor)) return false;
@@ -269,26 +207,13 @@
         const text = [].concat(entry.radios_iot_features || []).join(' ');
         if (!iot.every(re => re.test(text))) return false;
       }
-      if (terms.length) {
-        // Model words all have to match ("U7 Pro"); families are alternatives ("AP-7XX or CW917X").
-        const words = terms.filter(t => !(t instanceof RegExp));
-        const families = terms.filter(t => t instanceof RegExp);
-        if (!words.every(t => modelHas(entry.model, t))) return false;
-        if (families.length && !families.some(t => modelHas(entry.model, t))) return false;
-      }
+      if (parsed.models.length && !models(apNames(entry))) return false;
       return true;
     };
   }
 
-  // Remove the words behind one chip from the query, e.g. when its x is clicked.
-  function removeSpan(text, start, end) {
-    return (text.slice(0, start) + ' ' + text.slice(end))
-      .replace(/\s{2,}/g, ' ')
-      .replace(/^\s*(?:,|and|or|with)\s+/i, '')
-      .trim();
-  }
-
-  const api = { parseApQuery, buildMatcher, removeSpan, countPorts, maxStreams, VENDOR_ALIASES };
+  const api = { parseApQuery, buildMatcher, countPorts, maxStreams, VENDOR_ALIASES,
+    removeSpan: (...a) => core().removeSpan(...a), renderChips: (...a) => core().renderSearchChips(...a) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SmartSearch = api;
 })(typeof window !== 'undefined' ? window : globalThis);
