@@ -306,6 +306,11 @@ function checkRegulatory6GHz(entry, idx) {
           err(`${at}.ised_technologies must be a non-empty array of strings when present.`);
         }
       }
+      if (item.evidence != null) {
+        if (item.evidence !== 'direct' && item.evidence !== 'shared_hardware') {
+          err(`${at}.evidence must be "direct" or "shared_hardware" when present.`);
+        }
+      }
     };
     if (reg.us != null) {
       if (!Array.isArray(reg.us) || !reg.us.length) err(`${name} regulatory_6ghz.us must be a non-empty array when present.`);

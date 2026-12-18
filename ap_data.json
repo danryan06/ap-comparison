@@ -339,6 +339,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=tshg2BUpv2gT%2By%2FACjNUIA%3D%3D&fcc_id=RSL-TQ7403",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "3336D-TQ7403",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -407,7 +419,21 @@
     "antenna_connectors": "None (internal omnidirectional antennas)",
     "operating_temp_range": "0°C to 50°C (32°F to 122°F) operating; -25°C to 70°C (-13°F to 158°F) storage",
     "operating_humidity": "5% to 95% RH non-condensing",
-    "msrp": "unknown"
+    "msrp": "unknown",
+    "regulatory_6ghz": {
+      "ca": [
+        {
+          "ic_id": "3336D-TQ7413R",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
+      ]
+    }
   },
   {
     "vendor": "Arista",
@@ -450,6 +476,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=jkBfarIld9W5T7sWpH5J5A%3D%3D&fcc_id=TOR-C330",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C330",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -495,6 +533,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Wd52TGl6nk2izyipclSEMw%3D%3D&fcc_id=TOR-C360",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C360",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
+        }
       ]
     }
   },
@@ -535,6 +585,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=rFgzrTkO5lADDlsRS5xupw%3D%3D&fcc_id=TOR-C400",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C400",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -582,6 +644,20 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=qr%2FgunlS7P9JSL3QwvQiWQ%3D%3D&fcc_id=TOR-C430",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C430",
+          "rel_6ghz_info": "Indoor subordinate device; Low-power indoor access point; Low-power client device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Indoor subordinate device",
+            "Low-power indoor access point",
+            "Low-power client device"
+          ]
         }
       ]
     }
@@ -632,6 +708,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C460",
+          "rel_6ghz_info": "Low-power client device; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power client device",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -677,7 +767,23 @@
         "note": "Arista C-460E datasheet still markets Standard Power / AFC for 6 GHz; that conflicts with the TOR-C460 permissive-change grant note above.",
         "source_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460E-Datasheet.pdf"
       }
-    ]
+    ],
+    "regulatory_6ghz": {
+      "ca": [
+        {
+          "ic_id": "8252A-C460",
+          "rel_6ghz_info": "Low-power client device; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power client device",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
+        }
+      ]
+    }
   },
   {
     "vendor": "Arista",
@@ -728,6 +834,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-O405",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -762,6 +880,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=45Jjj1sAfdCGP8%2BKWIEV2Q%3D%3D&fcc_id=TOR-O405",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-O405",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     },
@@ -826,6 +956,15 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-O435",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     }
   },
@@ -883,6 +1022,15 @@
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-O435",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -925,6 +1073,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=M15iFzGuKGnoy46wl6Kc9A%3D%3D&fcc_id=TOR-W318",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-W318",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -976,6 +1136,19 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Y8eDSRN8q10RYLVI8ld2iw%3D%3D&fcc_id=TOR-C460D",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "8252A-C460D",
+          "rel_6ghz_info": "Low-power client device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power client device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -1806,9 +1979,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0615",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Radio Local Area Network",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Radio Local Area Network"
           ]
@@ -1862,9 +2036,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0635",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Radio Local Area Network",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Radio Local Area Network"
           ]
@@ -1918,9 +2093,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0655",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Radio Local Area Network",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Radio Local Area Network"
           ]
@@ -1973,9 +2149,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0725",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power client device",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power client device"
           ]
@@ -2027,7 +2204,8 @@
           "ic_id": "4675A-APIN0734",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-17"
+          "checked": "2026-12-18",
+          "evidence": "direct"
         }
       ]
     }
@@ -2079,9 +2257,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0735",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–6415 MHz; 5985–6385 MHz; 6025–6345 MHz; 6105–6105 MHz; 6115–7095 MHz; 6125–7085 MHz; 6145–7025 MHz; 6185–6985 MHz; 6265–6265 MHz; 6265–6905 MHz; 6425–6745 MHz; 5965–6405 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power indoor access point"
           ]
@@ -2134,9 +2313,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0745",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device"
           ]
@@ -2188,7 +2368,8 @@
           "ic_id": "4675A-APIN0754",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-17"
+          "checked": "2026-12-18",
+          "evidence": "direct"
         }
       ]
     }
@@ -2240,9 +2421,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0755",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz; 6105–6745 MHz; 6265–6905 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power indoor access point"
           ]
@@ -2304,6 +2486,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=P12L0NnUbjvt6AEKDyMTJg%3D%3D&fcc_id=Q9DAPEX0674579",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0674579",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     },
@@ -2444,6 +2638,18 @@
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0674579",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -2583,6 +2789,18 @@
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0674579",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -2721,9 +2939,10 @@
       "ca": [
         {
           "ic_id": "4675A-APIN0763",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device"
           ]
@@ -2805,6 +3024,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1RmzkFDncVH2UQ8Ff3a0DQ%3D%3D&fcc_id=Q9DAPEX0764",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0764",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -2862,6 +3093,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o%2B2%2F3LmbNEkxNg1sCghdww%3D%3D&fcc_id=Q9DAPEX0765",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0765",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -2927,6 +3170,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o%2B2%2F3LmbNEkxNg1sCghdww%3D%3D&fcc_id=Q9DAPEX0765",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0765",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     },
@@ -3468,6 +3723,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=3ihl6ArsCwlpchgCCC%2B2lQ%3D%3D&fcc_id=Q9DAPINH605",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APINH605",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -3559,6 +3826,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=QT5gqO0gFuDuIPkXtNxOBg%3D%3D&fcc_id=Q9DAPIN0634",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APIN0634",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -3597,6 +3876,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=c2XwFz9U5Gdv0aiSp5rrOg%3D%3D&fcc_id=Q9DAPIN0654",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APIN0654",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -3650,6 +3941,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APEX0674579",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -3697,9 +4000,10 @@
       "ca": [
         {
           "ic_id": "4675A-APINH721",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–7095 MHz; 5965–7085 MHz; 5985–7025 MHz; 6025–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power indoor access point"
           ]
@@ -3747,6 +4051,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APINH723725",
+          "rel_6ghz_info": "Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
         }
       ]
     },
@@ -3798,6 +4114,18 @@
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APINH723725",
+          "rel_6ghz_info": "Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -3846,6 +4174,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OmMidAgtjEQ%2FQr1DCqMG3Q%3D%3D&fcc_id=Z8H89FT0085",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "109W-0085",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -3915,6 +4255,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=l9plX61VaKtUQM885g0m1Q%3D%3D&fcc_id=Z8H89FT0086",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "109W-0086",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -3970,6 +4322,15 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=QAl%2F4VaijeQXfVFDKosg2w%3D%3D&fcc_id=Z8H89FT0090",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "109W-0090",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     }
   },
@@ -4013,6 +4374,15 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=BNdwhfGSzkTMjoW3XJ8XNQ%3D%3D&fcc_id=Z8H-89FT0067",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "109W-0067",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
         }
       ]
     }
@@ -4263,6 +4633,15 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=0v4Dgz3BjLc2q0IYYcNHwQ%3D%3D&fcc_id=Z8H89FT0072",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "109W-0072",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     }
   },
@@ -4402,6 +4781,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600219010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
+        }
       ]
     }
   },
@@ -4476,6 +4869,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600215010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
+        }
       ]
     }
   },
@@ -4532,6 +4939,20 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=tjFOeweXNOHsrSjU3agMsQ%3D%3D&fcc_id=UDX-600214010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600214010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -4599,6 +5020,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600218010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -4658,6 +5093,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IFYE9RcggCoy6Y7tLW%2FBsg%3D%3D&fcc_id=UDX-600218020",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600218020",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -4728,6 +5175,19 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600201010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -4791,6 +5251,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600201010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -4876,6 +5349,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -4949,6 +5434,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vaiHg1oOQkbo9G1AjGcfnw%3D%3D&fcc_id=UDX-CW9177E",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -5028,6 +5525,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -5116,6 +5625,18 @@
           "evidence": "grant_notes",
           "variant": "outdoor"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600216010",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -5189,6 +5710,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600191010",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -5254,8 +5787,27 @@
           "evidence": "grant_notes",
           "variant": "9164I"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2578",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-18",
+          "evidence": "shared_hardware",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Same hardware and FCC ID as the Meraki CW9164I; ISED lists it under the CW9164I name.",
+        "source_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments"
+      }
+    ]
   },
   {
     "vendor": "Cisco",
@@ -5322,8 +5874,27 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2579",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-18",
+          "evidence": "shared_hardware",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Same hardware and FCC ID as the Meraki CW9166D1; ISED lists it under the CW9166D1 name.",
+        "source_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments"
+      }
+    ]
   },
   {
     "vendor": "Cisco",
@@ -5381,8 +5952,27 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2578",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-18",
+          "evidence": "shared_hardware",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Same hardware and FCC ID as the Meraki CW9166I; ISED lists it under the CW9166I name.",
+        "source_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments"
+      }
+    ]
   },
   {
     "vendor": "Cisco",
@@ -5450,6 +6040,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461A-IW9167EH",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -5500,6 +6102,20 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=ogtcxzp0%2F4b%2FH4XAh%2B%2BjcA%3D%3D&fcc_id=UDX-600200010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600200010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -6009,8 +6625,27 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600155010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-18",
+          "evidence": "shared_hardware",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
-    }
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Same hardware and FCC ID as the Meraki CW9162I; ISED lists it under the CW9162I name.",
+        "source_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments"
+      }
+    ]
   },
   {
     "vendor": "Cisco",
@@ -6071,7 +6706,8 @@
           "ic_id": "2461A-IW9165E",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-17"
+          "checked": "2026-12-18",
+          "evidence": "direct"
         }
       ]
     }
@@ -6131,6 +6767,15 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R%2BScx7q8p48RnOAD36dGcQ%3D%3D&fcc_id=LDKIW9165DH",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461A-IW9165DH",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     }
   },
@@ -6175,6 +6820,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=OVelDM2wIwGlgM%2F7Vpg2ew%3D%3D&fcc_id=LDKIW9167IH",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461A-IW9167IH",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -6585,6 +7242,15 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=YmP49KYhU78G4JC2f97huw%3D%3D&fcc_id=UDX-600104010",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600104010",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
+        }
       ]
     }
   },
@@ -6759,6 +7425,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600191010",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -6819,6 +7497,20 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=m%2FjtnL2%2F7GgfRZcP4wyjHQ%3D%3D&fcc_id=UDX-600219010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600219010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
         }
       ]
     }
@@ -6890,6 +7582,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600215010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
+        }
       ]
     }
   },
@@ -6952,6 +7658,20 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=tjFOeweXNOHsrSjU3agMsQ%3D%3D&fcc_id=UDX-600214010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600214010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -7019,6 +7739,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600218010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -7078,6 +7812,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IFYE9RcggCoy6Y7tLW%2FBsg%3D%3D&fcc_id=UDX-600218020",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600218020",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -7139,6 +7885,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600201010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -7204,6 +7963,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=C9Au356rklL2%2Flz7NfLtlg%3D%3D&fcc_id=UDX-600201010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600201010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -7289,6 +8061,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -7362,6 +8146,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=vaiHg1oOQkbo9G1AjGcfnw%3D%3D&fcc_id=UDX-CW9177E",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -7441,6 +8237,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=o9CtrB5NQAOYxtprTWF5%2Bg%3D%3D&fcc_id=UDX-CW9177I",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-CW9177",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -7529,6 +8337,18 @@
           "evidence": "grant_notes",
           "variant": "outdoor"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600216010",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -7600,6 +8420,20 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600200010",
+          "rel_6ghz_info": "Standard-power access point; Indoor subordinate device; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Indoor subordinate device",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -7651,6 +8485,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=eO%2BTlGbnU2hGyB%2FLmhLi%2FQ%3D%3D&fcc_id=UDX-600155010",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "6961A-600155010",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -7716,6 +8563,19 @@
           "evidence": "grant_notes",
           "variant": "9164I"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2578",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -7775,6 +8635,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=G2R9DIWqmzTGH4ZAoxmmww%3D%3D&fcc_id=LDK-9160S2578",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2578",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -7843,6 +8716,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=cKv8NhoRljX77Fr61ioeOA%3D%3D&fcc_id=LDK-9160S2579",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "2461N-9160S2579",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -8029,6 +8915,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=uzLPIGtYWILARmREknRIXA%3D%3D&fcc_id=QXO-AP5020",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5020",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -8097,6 +8995,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=JZvMyq2ff9jnsR7F5pZ2yw%3D%3D&fcc_id=QXO-AP5022",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5022",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -8172,6 +9082,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5022",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -8239,6 +9161,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=JZvMyq2ff9jnsR7F5pZ2yw%3D%3D&fcc_id=QXO-AP5022",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5022",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     },
@@ -8310,6 +9244,19 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4020",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -8378,6 +9325,19 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4020",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -8445,6 +9405,15 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Vly2geIUOeAEPeI5aZ8u7g%3D%3D&fcc_id=QXO-AP4020FX",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4020FX",
+          "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct"
         }
       ]
     }
@@ -8544,6 +9513,19 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3000",
+          "rel_6ghz_info": "Standard-power access point; Low-power client device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power client device"
+          ]
+        }
       ]
     }
   },
@@ -8581,6 +9563,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=NeQG1Xvd60WtmId6OebsuA%3D%3D&fcc_id=QXO-AP3000",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3000",
+          "rel_6ghz_info": "Standard-power access point; Low-power client device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power client device"
+          ]
         }
       ]
     },
@@ -8721,6 +9716,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=xXsKs7hc5EQnpCRfIDokRQ%3D%3D&fcc_id=QXO-AP3020W",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3020W",
+          "rel_6ghz_info": "Low-power indoor access point; Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -8783,6 +9791,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=N4EjMMZjdt905Zve7PEjhg%3D%3D&fcc_id=QXO-AP4000",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4000",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -10738,6 +11758,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=klCjueAhS%2F2Lsy5csSo88w%3D%3D&fcc_id=2AHBN-AP17",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP17",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -10790,6 +11822,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=ABH5dsSEaqb5Me2bMfZ8sg%3D%3D&fcc_id=2AHBN-AP24",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP24",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     },
@@ -10858,6 +11902,19 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP27",
+          "rel_6ghz_info": "Low-power indoor access point; Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -10912,6 +11969,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=LPXRYNjKXQeGq3IIXSybBw%3D%3D&fcc_id=2AHBN-AP27",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP27",
+          "rel_6ghz_info": "Low-power indoor access point; Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
         }
       ]
     },
@@ -10976,6 +12046,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=MV%2Fk7G5h%2BrC5RIlRXOetdw%3D%3D&fcc_id=2AHBN-AP34",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP34",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -11032,6 +12114,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP36",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -11100,6 +12194,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=R0S9ni1OH0EhP2wWv3poEw%3D%3D&fcc_id=2AHBN-AP36",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP36",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     },
@@ -11173,6 +12279,18 @@
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP36",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -11234,6 +12352,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP45",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -11287,6 +12417,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=advuM70e6jZcvBT4a8Po%2BQ%3D%3D&fcc_id=2AHBN-AP45",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP45",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     },
@@ -11360,6 +12502,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP47",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -11423,6 +12577,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP47",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -11479,6 +12645,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=DXRtCHvjEdnN8M38tkzeCQ%3D%3D&fcc_id=2AHBN-AP47",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP47",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     },
@@ -11540,6 +12718,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=xMQyVKHFDjq3CGwDiKPmBw%3D%3D&fcc_id=2AHBN-AP64",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP64",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -11596,6 +12786,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=mr9lEMX1jELk2M%2FU8K5TXA%3D%3D&fcc_id=2AHBN-AP66",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP66",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     },
@@ -11662,6 +12864,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "22068-AP66",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -11707,7 +12921,42 @@
         "part_number": null
       }
     ],
-    "in_box_source": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf"
+    "in_box_source": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+    "regulatory_6ghz": {
+      "ca": [
+        {
+          "ic_id": "22068-AP66",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
+      ],
+      "us": [
+        {
+          "fcc_id": "2AHBN-AP66",
+          "equipment_classes": [
+            "6SD"
+          ],
+          "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=sr9ZCkXeZke6eoCTSr9JPg%3D%3D&fcc_id=2AHBN-AP66",
+          "checked": "2026-12-18",
+          "evidence": "grant_notes"
+        }
+      ]
+    },
+    "regulatory_6ghz_notes": [
+      {
+        "note": "Class II permissive changes on FCC ID 2AHBN-AP66 dated 06/26/2026 and 10/22/2026 name AP66E; the 10/22/2026 grant is Equipment Class 15E 6 GHz Standard Power Access Point (6SD) and adds Wi-Fi external patch antennas for this model.",
+        "source_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=sr9ZCkXeZke6eoCTSr9JPg%3D%3D&fcc_id=2AHBN-AP66"
+      },
+      {
+        "note": "HPE Mist documentation Table 3 lists AP66/D/E as supporting both LPI and SP; FCC grants reviewed for shared ID 2AHBN-AP66 show 6SD only on opened grants.",
+        "source_url": "https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/concept/6-ghz-standard-power.html"
+      }
+    ]
   },
   {
     "vendor": "Linksys",
@@ -11807,9 +13056,10 @@
       "ca": [
         {
           "ic_id": "6545A-E7",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–6415 MHz; 5965–6405 MHz; 5985–6385 MHz; 6025–6325 MHz; 6265–6265 MHz; 6435–6515 MHz; 6445–6485 MHz; 6465–6465 MHz; 6505–6505 MHz; 6505–6825 MHz; 6525–6885 MHz; 6535–6875 MHz; 6545–6865 MHz; 6585–6585 MHz; 6895–7115 MHz; 6905–6905 MHz; 6925–7085 MHz; 6945–7025 MHz; 6985–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device; Low-power indoor access point; Standard-power access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device",
             "Low-power indoor access point",
@@ -11865,9 +13115,10 @@
       "ca": [
         {
           "ic_id": "6545A-E7CP",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–6415 MHz; 6265–6265 MHz; 6545–6865 MHz; 6585–6585 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Standard-power access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Standard-power access point"
           ]
@@ -11919,9 +13170,10 @@
       "ca": [
         {
           "ic_id": "6545A-U6EPIW",
-          "rel_6ghz_info": "RSS248 frequency rows: 6185–6325 MHz; 6505–6505 MHz; 6505–6825 MHz; 6985–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Radio Local Area Network",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Radio Local Area Network"
           ]
@@ -12032,7 +13284,8 @@
           "ic_id": "6545A-U7PRO",
           "rel_6ghz_info": "Not listed for 6 GHz in Canada (ISED)",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-17"
+          "checked": "2026-12-18",
+          "evidence": "direct"
         }
       ]
     }
@@ -12080,9 +13333,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROW",
-          "rel_6ghz_info": "RSS248 frequency rows: 6265–6265 MHz; 6505–6505 MHz; 6585–6585 MHz; 6905–6905 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power indoor access point"
           ]
@@ -12133,9 +13387,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROX",
-          "rel_6ghz_info": "RSS248 frequency rows: 6265–6265 MHz; 6435–6515 MHz; 6505–6505 MHz; 6585–6585 MHz; 6905–6905 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device; Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device",
             "Low-power indoor access point"
@@ -12187,9 +13442,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROXS",
-          "rel_6ghz_info": "RSS248 frequency rows: 5985–6385 MHz; 6265–6265 MHz; 6505–6505 MHz; 6585–6585 MHz; 6905–6905 MHz; 6945–7025 MHz; 6985–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device; Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device",
             "Low-power indoor access point"
@@ -12240,9 +13496,10 @@
       "ca": [
         {
           "ic_id": "6545A-E7AD",
-          "rel_6ghz_info": "RSS248 frequency rows: 5965–6405 MHz; 6265–6265 MHz; 6625–6865 MHz; 6745–6745 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Standard-power access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
           "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Standard-power access point"
           ]
@@ -12292,9 +13549,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROXW",
-          "rel_6ghz_info": "RSS248 frequency rows: 5955–6415 MHz; 6025–6325 MHz; 6265–6265 MHz; 6465–6465 MHz; 6505–6505 MHz; 6505–6825 MHz; 6525–6885 MHz; 6585–6585 MHz; 6895–7115 MHz; 6905–6905 MHz; 6985–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Indoor subordinate device; Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Indoor subordinate device",
             "Low-power indoor access point"
@@ -12371,9 +13629,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROO",
-          "rel_6ghz_info": "RSS248 frequency rows: 6265–6265 MHz; 6585–6585 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Standard-power access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Standard-power access point"
           ]
@@ -12432,9 +13691,10 @@
       "ca": [
         {
           "ic_id": "6545A-U7PROM",
-          "rel_6ghz_info": "RSS248 frequency rows: 6025–6325 MHz; 6265–6265 MHz; 6505–6505 MHz; 6585–6585 MHz; 6905–6905 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Low-power indoor access point",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Low-power indoor access point"
           ]
@@ -12620,9 +13880,10 @@
       "ca": [
         {
           "ic_id": "6545A-U6EP",
-          "rel_6ghz_info": "RSS248 frequency rows: 6185–6325 MHz; 6505–6505 MHz; 6505–6825 MHz; 6985–6985 MHz (REL does not state LPI/SP class)",
+          "rel_6ghz_info": "Radio Local Area Network",
           "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
-          "checked": "2026-12-16",
+          "checked": "2026-12-17",
+          "evidence": "direct",
           "ised_technologies": [
             "Radio Local Area Network"
           ]
@@ -13359,6 +14620,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=mrRv6u%2F3WBQOrp49skuxQw%3D%3D&fcc_id=2AXJ4EAP783",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "26583-EAP783",
+          "rel_6ghz_info": "Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
+        }
       ]
     }
   },
@@ -13419,6 +14692,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=CE0K1CXN5R1JRxOT6LXIEA%3D%3D&fcc_id=2BH7FEAP773V2",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "26583-EAP770",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -15945,6 +17230,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Oi7qB2GPcwKBp9LaZ766dg%3D%3D&fcc_id=S9GH670",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-H670",
+          "rel_6ghz_info": "Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
+        }
       ]
     }
   },
@@ -16077,6 +17375,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=WBlr%2BClKYjXsyLGHw%2B5Dhw%3D%3D&fcc_id=S9GR560",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-R560",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
+        }
       ]
     }
   },
@@ -16121,6 +17431,19 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Ovk%2FHuLCVA%2FYPdqkSG%2BfMQ%3D%3D&fcc_id=S9GR575",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-R575",
+          "rel_6ghz_info": "Low-power indoor access point; Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Indoor subordinate device"
+          ]
         }
       ]
     }
@@ -16234,6 +17557,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=Zdo0uPaB5ZD8Ojnq%2BewKkA%3D%3D&fcc_id=S9GR670",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-R670",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -16278,6 +17614,19 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=J5Bwb116jyfHPgqopRCSEw%3D%3D&fcc_id=S9GR770",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-R770",
+          "rel_6ghz_info": "Standard-power access point; Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point",
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
@@ -16357,6 +17706,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=wMN79AG7npU0xY6VvKGwYg%3D%3D&fcc_id=S9GR760",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-R760",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
         }
       ]
     }
@@ -16624,6 +17985,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IJ1IdivfG9joYgtXXadIpw%3D%3D&fcc_id=S9GT670",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-T670",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -16674,6 +18047,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=XO%2BmNZ3id%2BStlBNFG5FQ2Q%3D%3D&fcc_id=S9GT670SN",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "5912A-T670SN",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -16885,6 +18270,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=1K85%2FRm5FSFM5QOsuLTJwQ%3D%3D&fcc_id=Q9DAPINH723725",
           "checked": "2026-12-16",
           "evidence": "exhibits_only"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4675A-APINH723725",
+          "rel_6ghz_info": "Indoor subordinate device",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Indoor subordinate device"
+          ]
         }
       ]
     },
@@ -17262,6 +18659,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4060",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -17337,6 +18746,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP4060",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -17396,6 +18817,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=9trotJAg4ec%2ByxDNoljJpg%3D%3D&fcc_id=QXO-AP5010",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5010",
+          "rel_6ghz_info": "Radio Local Area Network",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Radio Local Area Network"
+          ]
+        }
       ]
     }
   },
@@ -17454,6 +18887,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=7iHcwVK596dTvmbPdHOFzg%3D%3D&fcc_id=QXO-AP5050",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5050",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -17536,6 +18981,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5050",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -17607,6 +19064,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=M6R%2BfsIatHQ0llZazwYr5A%3D%3D&fcc_id=QXO-AP5060",
           "checked": "2026-12-16",
           "evidence": "grant_notes"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5060",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -17692,6 +19161,18 @@
           "checked": "2026-12-16",
           "evidence": "grant_notes"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP5060",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -17766,6 +19247,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=xcsfCNWTlgPaZni%2BnTYAXg%3D%3D&fcc_id=QXO-AP3060",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3060",
+          "rel_6ghz_info": "Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Standard-power access point"
+          ]
         }
       ]
     }
@@ -18601,6 +20094,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=3Dw8DnnMGCMs8sbdl9NqiQ%3D%3D&fcc_id=QXO-AP3020",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3020",
+          "rel_6ghz_info": "Low-power indoor access point; Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
+        }
       ]
     }
   },
@@ -18685,6 +20191,19 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=PM8I%2FeZDv2IfFVKnlm%2FRYA%3D%3D&fcc_id=QXO-AP3020X",
           "checked": "2026-12-17"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "4141B-AP3020",
+          "rel_6ghz_info": "Low-power indoor access point; Standard-power access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point",
+            "Standard-power access point"
+          ]
+        }
       ]
     },
     "regulatory_6ghz_notes": [
@@ -18733,6 +20252,18 @@
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=IsyArTiSXMX9l41UijKyTg%3D%3D&fcc_id=2AVVV-A1",
           "checked": "2026-12-16"
         }
+      ],
+      "ca": [
+        {
+          "ic_id": "27998-A1",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
+        }
       ]
     }
   },
@@ -18769,6 +20300,18 @@
           ],
           "grant_url": "https://apps.fcc.gov/oetcf/tcb/reports/Tcb731GrantForm.cfm?mode=COPY&RequestTimeout=500&tcb_code=&application_id=iumoYNGcp8cgB1kxQsTs9w%3D%3D&fcc_id=2AVVV-A2",
           "checked": "2026-12-16"
+        }
+      ],
+      "ca": [
+        {
+          "ic_id": "27998-A2",
+          "rel_6ghz_info": "Low-power indoor access point",
+          "rel_url": "https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments",
+          "checked": "2026-12-17",
+          "evidence": "direct",
+          "ised_technologies": [
+            "Low-power indoor access point"
+          ]
         }
       ]
     }
