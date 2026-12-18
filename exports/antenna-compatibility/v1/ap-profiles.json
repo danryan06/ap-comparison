@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:17:49Z",
-  "source_revision": "ead38beda55fdaee102efbeb30f8ab43b2b52727",
+  "generated_at": "2026-12-18T22:23:11Z",
+  "source_revision": "938487a3e66f3ca9ab163a8a4452f829356d306e",
   "profile_count": 88,
   "profiles": [
     {
