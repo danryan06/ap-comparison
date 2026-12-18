@@ -381,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "pr": 144,
+   "title": "6 GHz power modes: show only held modes"
+  },
+  {
+   "date": "2026-12-17",
    "pr": 143,
    "title": "Add Canada ISED data for confirmed APs and AP66E US grant"
   },
@@ -523,11 +528,6 @@
    "date": "2026-11-23",
    "pr": 109,
    "title": "Shrink oversized product images and the favicon"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 108,
-   "title": "Run validators on submission PRs"
   }
  ]
 }
