@@ -57,7 +57,7 @@
     </div>
   </dialog>
 
-  <script src="ap-format.js?v=11"></script>
+  <script src="ap-format.js?v=12"></script>
   <script src="fresh.js?v=4"></script>
   <script>
     const DATA_URL = 'ap_data.json';
@@ -1119,11 +1119,18 @@
               const line = document.createElement('div');
               line.textContent = canadaSummaryLine(ca);
               caBlock.appendChild(line);
-              const techs = Array.isArray(ca.ised_technologies) ? ca.ised_technologies.filter(Boolean) : [];
+              const techs = effectiveIsedTechnologies(entry, ca, data);
               if (techs.length) {
                 const techLine = document.createElement('div');
                 techLine.textContent = 'ISED lists: ' + techs.join('; ');
                 caBlock.appendChild(techLine);
+              }
+              const peers = sharedCertOtherModelNames(entry, ca, data);
+              if (peers.length) {
+                const shareLine = document.createElement('div');
+                shareLine.textContent =
+                  'ISED lists these types for the whole certification (' + peers.join(', ') + ')';
+                caBlock.appendChild(shareLine);
               }
               const idLine = document.createElement('div');
               idLine.className = 'pm-flyout-meta';
@@ -1139,7 +1146,7 @@
                 idLine.appendChild(link);
               }
               caBlock.appendChild(idLine);
-              if (isedDiffersFromFcc(entry, ca)) {
+              if (isedDiffersFromFcc(entry, ca, data)) {
                 const diff = document.createElement('div');
                 diff.className = 'pm-flyout-diff';
                 diff.textContent = "ISED's listing differs from the FCC grant";

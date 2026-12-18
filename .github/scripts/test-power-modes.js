@@ -115,10 +115,18 @@ check('Canada summary lines', () => {
     fmt.canadaSummaryLine({ rel_6ghz_info: 'RSS248 frequency rows: 5955–7095 MHz' }),
     'Canada: 6 GHz certified (ISED)'
   );
+  assert.strictEqual(
+    fmt.canadaSummaryLine({
+      rel_6ghz_info: 'Radio Local Area Network',
+      ised_technologies: ['Radio Local Area Network']
+    }),
+    'Canada: 6 GHz certified (ISED); power class not stated'
+  );
 });
 
-check('ISED differs from FCC', () => {
+check('ISED differs from FCC — real LPI/SP conflicts only', () => {
   const entry = { regulatory_6ghz: { us: [{ equipment_classes: ['6ID'] }] } };
+  // Subordinate-only vs FCC LPI is a real conflict (ISED lacks LPI).
   assert.strictEqual(
     fmt.isedDiffersFromFcc(entry, { ised_technologies: ['Indoor subordinate device'] }),
     true
@@ -127,6 +135,67 @@ check('ISED differs from FCC', () => {
     fmt.isedDiffersFromFcc(entry, { ised_technologies: ['Low-power indoor access point'] }),
     false
   );
+  // Non-class only → no conflict warning (generic summary instead).
+  assert.strictEqual(
+    fmt.isedDiffersFromFcc(
+      { regulatory_6ghz: { us: [{ equipment_classes: ['6ID', '6PP'] }] } },
+      { ised_technologies: ['Radio Local Area Network'] }
+    ),
+    false
+  );
+  // ISED omits Subordinate only → no warning.
+  assert.strictEqual(
+    fmt.isedDiffersFromFcc(
+      { regulatory_6ghz: { us: [{ equipment_classes: ['6ID', '6SD', '6PP'] }] } },
+      { ised_technologies: ['Standard-power access point', 'Low-power indoor access point'] }
+    ),
+    false
+  );
+  // Quiet SP underrepresentation (ISED has LPI, FCC has LPI+SP) → no warning.
+  assert.strictEqual(
+    fmt.isedDiffersFromFcc(
+      { regulatory_6ghz: { us: [{ equipment_classes: ['6ID', '6SD'] }] } },
+      { ised_technologies: ['Low-power indoor access point'] }
+    ),
+    false
+  );
+});
+
+check('shared-cert external variants strip LPI', () => {
+  const catalog = [
+    {
+      vendor: 'Juniper',
+      model: 'AP27',
+      regulatory_6ghz: {
+        us: [{ equipment_classes: ['6ID', '6SD'] }],
+        ca: [{
+          ic_id: '22068-AP27',
+          ised_technologies: ['Low-power indoor access point', 'Standard-power access point']
+        }]
+      }
+    },
+    {
+      vendor: 'Juniper',
+      model: 'AP27E',
+      antenna_type: ['External'],
+      antenna_connectors: '4× RP-SMA (2× 2.4/5 GHz, 2× 6 GHz)',
+      regulatory_6ghz: {
+        us: [{ equipment_classes: ['6SD'] }],
+        ca: [{
+          ic_id: '22068-AP27',
+          ised_technologies: ['Low-power indoor access point', 'Standard-power access point']
+        }]
+      }
+    }
+  ];
+  const ap27e = catalog[1];
+  const ca = ap27e.regulatory_6ghz.ca[0];
+  assert.deepStrictEqual(
+    fmt.effectiveIsedTechnologies(ap27e, ca, catalog),
+    ['Standard-power access point']
+  );
+  assert.strictEqual(fmt.isedDiffersFromFcc(ap27e, ca, catalog), false);
+  assert.deepStrictEqual(fmt.sharedCertOtherModelNames(ap27e, ca, catalog), ['AP27']);
 });
 
 check('flyout control contract helpers exist', () => {
