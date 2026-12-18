@@ -258,7 +258,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -266,7 +266,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: two (female) RP-SMA connectors. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 500 Series QuickSpecs.'
     }));
   }
   {
@@ -281,7 +282,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -299,7 +300,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: four (female) RP-SMA connectors. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 510 Series ordering guide.'
     }));
   }
   {
@@ -401,7 +403,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -412,7 +414,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: female RP-SMA. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 730 Series ordering guide.'
     }));
   }
   {
@@ -427,7 +430,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -438,7 +441,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: female RP-SMA. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 750 Series QuickSpecs.'
     }));
   }
   {
@@ -453,7 +457,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -488,7 +492,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: female RP-SMA Wi-Fi. Mating jack on Wi-Fi from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 760 Series QuickSpecs. IoT/GNSS RP-SMA mating left null (no plug/male antenna wording found for those ports).'
     }));
   }
 
@@ -1030,7 +1035,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1038,7 +1043,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Wi-Fi 6 Antennas Guide: two RP-SMA external ports plus integrated 6 GHz. Mating jack from ML-2452-APA2-01/02 (RP-SMA plug) listed for AP3000X.'
     }));
   }
   {
@@ -1053,7 +1059,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -1077,7 +1083,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA connector_label not stated beyond family.'
+      notes: 'Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. Wi-Fi mating jack from ML-2452-APA2-01/02 (RP-SMA plug) listed for AP410e. BLE mating left null.'
     }));
   }
   {
@@ -1092,7 +1098,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               family: 'n',
               connector_label: 'N-type',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1115,7 +1121,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Installation guide: N-type Wi-Fi/BLE ports. Wi-Fi mating jack from Extreme AIO-TS06360-N datasheet (Connector N Male) listed for AP4060X. BLE mating left null (no plug/male BLE antenna wording found).'
     }));
   }
 
@@ -1132,7 +1139,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               family: 'n',
               connector_label: 'N-Type',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1176,7 +1183,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Wi-Fi mating jack from Fortinet Antenna Portfolio N-Type Male FANT antennas (e.g. FANT-04ABGN-0606-O-N). LoRaWAN/LTE/GNSS N-Type mating left null (no male antenna wording found for those ports).'
     }));
   }
   {
@@ -1191,7 +1199,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1205,7 +1213,7 @@ function buildProfiles(aps) {
               purpose: 'scan_radio',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('tri-band-scan', 2, ['2.4', '5', '6'])],
@@ -1213,7 +1221,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs.'
     }));
   }
   {
@@ -1228,7 +1237,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               family: 'n',
               connector_label: 'N-Type',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1239,7 +1248,7 @@ function buildProfiles(aps) {
               purpose: 'client_radio',
               family: 'n',
               connector_label: 'N-Type',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('tri-band-plus-scan', 4, ['2.4', '5', '6'])],
@@ -1267,7 +1276,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Wi-Fi/scan mating jack from Fortinet Antenna Portfolio N-Type Male FANT antennas (e.g. FANT-04ABGN-0606-O-N, FANT-04ABGN-8065-P-N). IoT N-Type mating left null.'
     }));
   }
   {
@@ -1290,7 +1300,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1298,7 +1308,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs.'
     }));
   }
   {
@@ -1313,7 +1324,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -1327,7 +1338,7 @@ function buildProfiles(aps) {
               purpose: 'scan_radio',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('tri-band-scan', 2, ['2.4', '5', '6'])],
@@ -1335,7 +1346,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs.'
     }));
   }
 
@@ -1799,23 +1811,23 @@ function buildProfiles(aps) {
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
   ], 'Installation guide: four external N-type female antenna connectors; all four ports are dual-band (2.4/5 GHz) client-serving.');
   simpleExternal('Extreme', 'AP305CX', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP SMA', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP SMA', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
-  ], 'Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors). Jack/plug not stated.');
+  ], 'Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors). Mating jack from Extreme Wi-Fi 6 Antennas Guide ML-2452-APA2-01/02 (RP-SMA plug) listed for AP305CX.');
   simpleExternal('Extreme', 'AP310e', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('r1', 2, ['2.4', '5']), pathGroup('r2', 2, ['2.4', '5'])] },
     { interface_id: 'ble-rpsma', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'rp-sma',
       connector_label: 'RP-SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 1-2, R2 antennas 3-4, IoT BLE separate. Datasheet says RP SMA without jack/plug.');
+  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 1-2, R2 antennas 3-4, IoT BLE separate. Wi-Fi mating jack from ML-2452-APA2-01/02 (RP-SMA plug) listed for AP310e. BLE mating left null.');
   simpleExternal('Extreme', 'AP360e', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('r2', 2, ['2.4', '5']), pathGroup('r1', 2, ['2.4', '5'])] },
     { interface_id: 'ble-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
       connector_label: 'N-type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Wi-Fi 6 Antennas Guide / AP360e IG: R1 antennas 3-4, R2 antennas 1-2; fifth port is BLE. Mode table changes R1/R2 bands; default modeled as dual-band capable paths. Gender not stated.');
+  ], 'Wi-Fi 6 Antennas Guide / AP360e IG: R1 antennas 3-4, R2 antennas 1-2; fifth port is BLE. Wi-Fi mating jack from Extreme outdoor antennas listed for AP360e with Standard N-plug / N-type plug (e.g. ML-2452-HPAG5A8-01, ML-2452-HPA6-01). BLE mating left null.');
   simpleExternal('Extreme', 'AP460e', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: null, connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: 'jack', connector_count: 8, rf_path_count: 8,
       path_groups: [
         pathGroup('r2', 4, ['5']),
         pathGroup('r1', 2, ['2.4']),
@@ -1823,7 +1835,7 @@ function buildProfiles(aps) {
       ] },
     { interface_id: 'ble-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
       connector_label: 'N-type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 5-6 (2.4), R2 antennas 1-4 (5 GHz 4x4), R3 sensor antennas 7-8. BLE separate. Gender not stated.');
+  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 5-6 (2.4), R2 antennas 1-4 (5 GHz 4x4), R3 sensor antennas 7-8. Wi-Fi mating jack from Extreme outdoor antennas listed for AP460e with Standard N-plug / N-type plug (e.g. ML-2452-HPAG5A8-01, ML-2452-HPA6-01). BLE mating left null.');
   simpleExternal('Extreme', 'AP510e', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'reverse polarity SMA jack type', mating: 'jack', connector_count: 8, rf_path_count: 8,
       path_groups: [
@@ -1834,26 +1846,26 @@ function buildProfiles(aps) {
       connector_label: 'RP-SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
   ], 'Wi-Fi 6 Antennas Guide: antenna connector is reverse polarity SMA jack type. Mode 1 uses ports 1-4 dual-band; modes 2-3 also use ports 5-8 at 5 GHz. BLE separate; BLE gender not stated.');
   simpleExternal('Extreme', 'AP510CX', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RPSMA', mating: null, connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RPSMA', mating: 'jack', connector_count: 8, rf_path_count: 8,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
-  ], 'Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors. Jack/plug not stated.');
+  ], 'Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors. Mating jack from Extreme Wi-Fi 6 Antennas Guide ML-2452-APA2-01/02 (RP-SMA plug) listed for AP510CX.');
   simpleExternal('Fortinet', 'FAP-432FR', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 5, rf_path_count: 5,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 5, rf_path_count: 5,
       path_groups: [pathGroup('dual-band', 5, ['2.4', '5'])] },
     { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
       connector_label: 'N-Type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
-  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). Gender not stated.');
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). Wi-Fi mating jack from Fortinet Antenna Portfolio N-Type Male FANT antennas (e.g. FANT-04ABGN-0606-O-N). IoT mating left null.');
   simpleExternal('Fortinet', 'FAP-233G', ['2.4', '5'], [
     { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: null, connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
   ], 'QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Gender not stated.');
   simpleExternal('Fortinet', 'FAP-432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 6, rf_path_count: 6,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 6, rf_path_count: 6,
       path_groups: [
         pathGroup('dual-band', 5, ['2.4', '5']),
         pathGroup('two-four', 1, ['2.4'])
       ] }
-  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Path groups follow shipped antenna band labels; BLE/ZigBee port not separately labeled for 432F. Gender not stated.');
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-8065-P-N (N-Type Male / N-male) install scheme for FAP-432F.');
   simpleExternal('Fortinet', 'FAP-433F', ['2.4', '5'], [
     { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [] }
   ], 'QuickStart guide lists external dipole antennas with SMA connectors but not the connector count or band map. connector_count 1 remains a schema placeholder; path_groups left empty.');
@@ -1862,8 +1874,8 @@ function buildProfiles(aps) {
       path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
   ], 'QuickStart guide: ships dipoles with RP SMA plug. AP connector_label RP-SMA; mating jack from listed mating antenna plugs.');
   simpleExternal('Fortinet', 'FAP-U432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 11, rf_path_count: 11, path_groups: [] }
-  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. Box lists 2.4/5/dual-band antennas without counts, so path_groups stay empty. Gender not stated.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 11, rf_path_count: 11, path_groups: [] }
+  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas. Box lists 2.4/5/dual-band antennas without counts, so path_groups stay empty.');
   simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
   ], 'Tech specs: directional internal antennas plus external omni gains on 2.4/5 GHz. Connector family and count not stated on UI tech specs; left unpublished. Not an integrated-only model.');
@@ -1917,7 +1929,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1926,23 +1938,23 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Installation guide: ports 2 and 4 are RP-SMA connectors for 2.4 GHz-Full and 5 GHz-Full (2x ML-2452-APA2-02 ship); ports 1 and 3 are external integral-type antennas for 5 GHz-Low and 6 GHz-Full. Which ports each radio mode uses differs between the guide pages (Antenna Connectors lists ports 1 and 3 for 5 GHz in mode 2), so the per-mode port map needs review.'
+      notes: 'Installation guide: ports 2 and 4 are RP-SMA connectors for 2.4 GHz-Full and 5 GHz-Full (2x ML-2452-APA2-02 ship); ports 1 and 3 are external integral-type antennas for 5 GHz-Low and 6 GHz-Full. Mating jack from Extreme Wi-Fi 6 Antennas Guide ML-2452-APA2 (RP-SMA plug). Which ports each radio mode uses differs between the guide pages (Antenna Connectors lists ports 1 and 3 for 5 GHz in mode 2), so the per-mode port map needs review.'
     }));
   }
 
   // --- Additions from vendor-supplied PDFs (Aruba, Juniper, Cisco) ---
   simpleExternal('Aruba', 'AP-534', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
-  ], 'Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3).');
+  ], 'Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3). Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 530 Series QuickSpecs.');
   simpleExternal('Aruba', 'AP-634', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('two-four-five', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] }
-  ], 'Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA.');
+  ], 'Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 630 Series ordering guide.');
   simpleExternal('Aruba', 'AP-654', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: 'jack', connector_count: 8, rf_path_count: 8,
       path_groups: [pathGroup('two-four-five', 4, ['2.4', '5']), pathGroup('six', 4, ['6'])] }
-  ], 'Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA.');
+  ], 'Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 650 Series ordering guide.');
   simpleExternal('Aruba', 'AP-674', ['2.4', '5', '6'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] },
@@ -1979,8 +1991,8 @@ function buildProfiles(aps) {
         pathGroup('five-six', 2, ['5', '6'])
       ] },
     { interface_id: 'gnss-sma', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'sma',
-      connector_label: 'SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
-  ], 'HIG: four RP-SMA jack connectors; ports 1-2 5 GHz 2x2 (port 1 also BLE/SIA), ports 3-4 5/6 GHz 2x2 (port 3 SIA). Separate GNSS SMA port; GNSS gender not stated.');
+      connector_label: 'SMA', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'HIG: four RP-SMA jack connectors; ports 1-2 5 GHz 2x2 (port 1 also BLE/SIA), ports 3-4 5/6 GHz 2x2 (port 3 SIA). Separate GNSS SMA port. GNSS mating jack from Cisco IW-ANT-GNSS-SMA (SMA male) listed for IW9165E.');
   simpleExternal('Cisco', '9124AXE', ['2.4', '5'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Female bulkhead', mating: 'jack', connector_count: 6, rf_path_count: 6,
       path_groups: [
@@ -2010,11 +2022,11 @@ function buildProfiles(aps) {
             iface({ interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 2, rf_path_count: 2,
               path_groups: [pathGroup('five-six', 2, ['5', '6'])], source_ids: defaultSourceIds(ap) }),
             iface({ interface_id: 'gnss-tnc', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'tnc',
-              connector_label: 'TNC', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])], source_ids: defaultSourceIds(ap) })
+              connector_label: 'TNC', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])], source_ids: defaultSourceIds(ap) })
           ]
         })
       ],
-      notes: 'HIG: selectable internal directional or external N-type female ports (2x for 5/6 GHz radio) plus GNSS TNC. GNSS gender not stated on the HIG antenna table beyond TNC.'
+      notes: 'HIG: selectable internal directional or external N-type female ports (2x for 5/6 GHz radio) plus GNSS TNC. GNSS mating jack from HIG supported antenna ANT-GNSS-OUT-TNC= (TNC male).'
     }));
   }
   {
@@ -2032,7 +2044,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rptnc',
               family: 'rp-tnc',
               connector_label: 'RP-TNC',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -2060,7 +2072,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Same Catalyst 9120AX Series GSG topology as 9120AXE: four RP-TNC dual-band ports and a DART-4 smart antenna connector (mutually exclusive configs). RP-TNC connector_label beyond family not stated in GSG.'
+      notes: 'Same Catalyst 9120AX Series GSG topology as 9120AXE: four RP-TNC dual-band ports and a DART-4 smart antenna connector (mutually exclusive configs). Mating jack from Cisco AIR-ANT2524Dx-R datasheet (connector type RP-TNC plug) listed for Catalyst 9120AX Series.'
     }));
   }
 
