@@ -1,21 +1,25 @@
 # AP profile gaps worklist
 
-**STOP FOR REVIEW.** Step 1 only. Do not fill connector data until Dan says go.
-
 Branch: `cursor/ap-profile-gaps-worklist-6a9b`
 
-Repo: ap-comparison (profile source). After approval, edit `.github/scripts/lib/build-ap-rf-source.js` and/or `data/antenna-compatibility/ap_rf_profiles_source.json`, regenerate `exports/antenna-compatibility/v1/ap-profiles.json` with `generate-ap-rf-export.js`, and run every validator in `.github/workflows/validate-data.yml`. Do not edit the antenna-comparison pinned copy; Dan re-pins after merge.
+Repo: ap-comparison (profile source). Edit `.github/scripts/lib/build-ap-rf-source.js` and/or `data/antenna-compatibility/ap_rf_profiles_source.json`, regenerate `exports/antenna-compatibility/v1/ap-profiles.json` with `generate-ap-rf-export.js`, and run every validator in `.github/workflows/validate-data.yml`. Do not edit the antenna-comparison pinned copy; Dan re-pins after merge.
 
-## Conventions (from #152)
+## Conventions (connector_label + mating)
 
-Connector gender is the connector **body**, not the center contact: plug = male, jack = female, including RP-SMA and RP-TNC. If a sheet says only "RP-SMA" or "N-type", gender stays null. Prefer the AP's own docs; if they do not state plug/jack but the same vendor's antenna doc for that AP gives the mating antenna connector (for example "RP-SMA plug"), the AP port may be recorded as the mating gender, with a source note that it comes from the vendor's listed mating antenna.
+Replaces the old `gender` field and the #152 body wording.
 
-## Baseline (current export on main)
+- Store `connector_label` as the datasheet's words verbatim (for example "RP-SMA jack", "RP-SMA male", "N-type female", or just "RP-SMA"). Sites display that label.
+- Store `mating` as `plug`, `jack`, or `null` for matching only (never displayed).
+- Map "jack"/"plug" from the document directly. Map "male"/"female" on N or SMA by usual convention (N female = jack).
+- On RP-SMA and RP-TNC, male/female are ambiguous: leave `mating` null unless the vendor's listed mating antenna settles it, and note that in the source note.
+- If the sheet says only "RP-SMA" or "N-type", set that as `connector_label` and leave `mating` null.
+
+## Baseline (export on main before fill)
 
 - Profiles: **88** (complete **35**, incomplete **53**)
-- Incomplete = any hard field still missing (family, gender, path_groups, or empty path_groups.bands)
+- Incomplete = any hard field still missing (family, connector_label, path_groups, or empty path_groups.bands)
 
-Step 3 (after fill) will also rebuild the antenna-comparison index locally against the new export and report before/after `direct_fit`, `review_required`, and APs with no checkable fit.
+Step 3 rebuilds the antenna-comparison index locally against the new export and reports before/after `direct_fit`, `review_required`, and APs with no checkable fit.
 
 ---
 
@@ -176,3 +180,29 @@ Hypothesis to verify (do not change until confirmed): AP ports recorded as male 
 - Editing antenna-comparison's pinned `ap-profiles.json`
 - Merging this PR
 - Inferring values from photos, similar models, or "should be"
+
+---
+
+## Step 2 + 3 results (filled on this branch)
+
+### Export completeness
+
+| Metric | Before | After |
+|---|---:|---:|
+| Profiles | 88 | 88 |
+| Complete | 35 | 78 |
+| Incomplete | 53 | 10 |
+
+### Local antenna index (not committed to antenna-comparison)
+
+Built in `/tmp` against the new export. Matcher still reads `gender`, so the local copy projected `mating` jack→female / plug→male for counting only.
+
+| Metric | Before | After |
+|---|---:|---:|
+| `direct_fit` | 719 | 710 |
+| `review_required` | 6127 | 4616 |
+| APs with no direct_fit | 55 | 49 |
+
+### Remaining nulls
+
+See PR body. Ten incompletes left where vendor docs omit family, path_groups, or connector_label wording.

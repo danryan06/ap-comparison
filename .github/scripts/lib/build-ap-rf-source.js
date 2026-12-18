@@ -4,7 +4,8 @@
 /**
  * Curated RF interface authoring for external-capable APs.
  * Facts are transcribed conservatively from reviewed catalog connector text + datasheet URLs.
- * Gender and other unsourced mating details stay null and are listed under completeness.missing.
+ * connector_label is the datasheet wording (displayed). mating is plug|jack|null (match only).
+ * Unsourced connector_label stays null and is listed under completeness.missing.
  * Completeness flips to complete only when every hard field is evidenced from manufacturer docs.
  * Do not use this module for runtime free-text parsing of antenna_connectors.
  */
@@ -24,7 +25,8 @@ function connector(family, extras = {}) {
   return {
     family,
     variant: extras.variant == null ? null : extras.variant,
-    gender: extras.gender == null ? null : extras.gender,
+    connector_label: extras.connector_label == null ? null : extras.connector_label,
+    mating: extras.mating == null ? null : extras.mating,
     orientation: extras.orientation == null ? null : extras.orientation
   };
 }
@@ -46,7 +48,8 @@ function iface(spec) {
     attachment: spec.attachment || 'bulkhead',
     connector: connector(spec.family, {
       variant: spec.variant,
-      gender: spec.gender,
+      connector_label: spec.connector_label,
+      mating: spec.mating,
       orientation: spec.orientation
     }),
     connector_count: spec.connector_count,
@@ -142,7 +145,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -170,6 +174,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [pathGroup('tri-band', 6, ['2.4', '5', '6'])],
@@ -181,7 +187,7 @@ function buildProfiles(aps) {
       extra_sources: [ARISTA_ANTENNA_GUIDE],
       notes: 'Datasheet: 6 RP-SMA connectors for 4x4 2.4/5/6 GHz plus a 2x2 tri-band scan radio. ' +
         'The Antenna Selection Guide lists only 6-lead tri-band antennas for the C-460E, so every path ' +
-        'is treated as needing 2.4/5/6 GHz. The per-connector map itself is not published.'
+        'is treated as needing 2.4/5/6 GHz. Mating jack from Guide listed RPSMA Male/Plug antennas for C-460E.'
     }));
   }
   {
@@ -195,6 +201,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-type',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('tri-band', 4, ['2.4', '5', '6'])],
@@ -206,7 +214,7 @@ function buildProfiles(aps) {
       extra_sources: [ARISTA_ANTENNA_GUIDE],
       notes: 'Datasheet: 4 N-type connectors for 2x2 2.4/5/6 GHz radios. The Antenna Selection Guide ' +
         'lists only 4-lead tri-band antennas for the O-405E, so every path is treated as needing ' +
-        '2.4/5/6 GHz. The per-connector map itself is not published.'
+        '2.4/5/6 GHz. Mating jack from Guide listed N-Style Plug antennas for O-405E.'
     }));
   }
   {
@@ -220,6 +228,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-type',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [pathGroup('tri-band', 6, ['2.4', '5', '6'])],
@@ -231,7 +241,7 @@ function buildProfiles(aps) {
       extra_sources: [ARISTA_ANTENNA_GUIDE],
       notes: 'Datasheet: 6 N-type connectors for 2x2 2.4/5/6 GHz access radios plus a 2x2 tri-band ' +
         'multi-function radio. The Antenna Selection Guide lists only 6-lead tri-band antennas for the ' +
-        'O-435E, so every path is treated as needing 2.4/5/6 GHz. The per-connector map is not published.'
+        'O-435E, so every path is treated as needing 2.4/5/6 GHz. Mating jack from Guide listed N-Style Plug antennas for O-435E.'
     }));
   }
 
@@ -247,7 +257,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -269,7 +280,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -301,7 +313,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -326,7 +339,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -351,7 +365,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -362,7 +377,8 @@ function buildProfiles(aps) {
               purpose: 'iot',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])],
@@ -384,7 +400,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -409,7 +426,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -434,7 +452,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'female',
+              connector_label: 'RP-SMA female',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -448,6 +467,8 @@ function buildProfiles(aps) {
               purpose: 'iot',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('ble-zigbee', 2, ['2.4'])],
@@ -458,6 +479,8 @@ function buildProfiles(aps) {
               purpose: 'gnss',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('gnss', 1, [])],
@@ -474,6 +497,7 @@ function buildProfiles(aps) {
     const ap = findAp(aps, 'Cambium', 'XE3-4TN');
     profiles.push(baseProfile(ap, {
       antenna_architecture: 'external_only',
+      notes: 'Wi-Fi N-type female from datasheet. GPS SMA mating jack from XE3-4TN Antenna Guide listing ANT-GPS-01 as SMA (M).',
       antenna_configurations: [
         config({
           active_bands: ['2.4', '5', '6'],
@@ -481,7 +505,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -495,6 +520,8 @@ function buildProfiles(aps) {
               purpose: 'gnss',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'sma',
+              connector_label: 'SMA',
+              mating: 'jack',
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('gps', 1, [])],
@@ -554,7 +581,8 @@ function buildProfiles(aps) {
         iface({
           interface_id: 'wifi-n',
           family: 'n',
-          gender: 'female',
+          connector_label: 'N-type female',
+          mating: 'jack',
           connector_count: 8,
           rf_path_count: 8,
           path_groups: [
@@ -576,7 +604,8 @@ function buildProfiles(aps) {
           purpose: 'gnss',
           requirement: 'not_part_of_wifi_antenna_solution',
           family: 'sma',
-          gender: 'female',
+          connector_label: 'SMA female',
+          mating: 'jack',
           connector_count: 1,
           rf_path_count: 1,
           path_groups: [pathGroup('gnss', 1, [])],
@@ -599,7 +628,8 @@ function buildProfiles(aps) {
         iface({
           interface_id: 'rear-n',
           family: 'n',
-          gender: 'female',
+          connector_label: 'N-type female',
+          mating: 'jack',
           connector_count: 4,
           rf_path_count: 4,
           path_groups: [
@@ -637,7 +667,8 @@ function buildProfiles(aps) {
         iface({
           interface_id: 'wifi-n',
           family: 'n',
-          gender: 'female',
+          connector_label: 'N-type female',
+          mating: 'jack',
           connector_count: 4,
           rf_path_count: 4,
           path_groups: [
@@ -651,7 +682,8 @@ function buildProfiles(aps) {
           purpose: 'gnss',
           requirement: 'not_part_of_wifi_antenna_solution',
           family: 'sma',
-          gender: 'female',
+          connector_label: 'SMA female',
+          mating: 'jack',
           connector_count: 1,
           rf_path_count: 1,
           path_groups: [pathGroup('gnss', 1, [])],
@@ -676,7 +708,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -690,7 +723,8 @@ function buildProfiles(aps) {
               purpose: 'gnss',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'tnc',
-              gender: 'female',
+              connector_label: 'TNC female',
+              mating: 'jack',
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('gnss', 1, [])],
@@ -713,6 +747,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rptnc',
               family: 'rp-tnc',
+              connector_label: 'RP-TNC',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -720,7 +756,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'GSG: four RP-TNC antenna connectors. Mating jack from Cisco AIR-ANT* IGs listing RP-TNC plug on the mating antennas.'
     }));
   }
   {
@@ -737,6 +774,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rptnc',
               family: 'rp-tnc',
+              connector_label: 'RP-TNC',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -766,7 +805,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Two mutually exclusive interface options modeled as configurations; confirm active config before matching. DART-4 serves Slot 0 (flexible dual-band). RP-TNC gender not stated in GSG.'
+      notes: 'Two mutually exclusive interface options modeled as configurations; confirm active config before matching. DART-4 serves Slot 0 (flexible dual-band). RP-TNC mating jack from Cisco AIR-ANT* RP-TNC plug antennas.'
     }));
   }
   {
@@ -810,6 +849,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rptnc',
               family: 'rp-tnc',
+              connector_label: 'RP-TNC',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -822,7 +863,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC; AP connector gender not stated.'
+      notes: 'Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC. Mating jack from Meraki/Cisco RP-TNC plug antennas listed for outdoor Meraki APs.'
     }));
   }
   {
@@ -836,7 +877,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -868,7 +910,7 @@ function buildProfiles(aps) {
               path_groups: [
                 pathGroup('dual-band', 4, ['2.4', '5']),
                 pathGroup('six', 4, ['6']),
-                pathGroup('mode-only', 4, [])
+                pathGroup('mode-only', 4, ['5', '6'])
               ],
               included_accessory_ids: ['extreme:acc-cbl-brkout-12rpsma'],
               source_ids: defaultSourceIds(ap),
@@ -923,6 +965,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -949,6 +993,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -983,6 +1029,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1004,6 +1052,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -1017,6 +1067,8 @@ function buildProfiles(aps) {
               purpose: 'iot',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('ble', 1, ['2.4'])],
@@ -1025,7 +1077,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA genders not stated.'
+      notes: 'Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA connector_label not stated beyond family.'
     }));
   }
   {
@@ -1039,6 +1091,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-type',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1052,6 +1106,8 @@ function buildProfiles(aps) {
               purpose: 'iot',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
+              connector_label: 'N-type',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('ble', 1, ['2.4'])],
@@ -1075,6 +1131,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1085,6 +1143,8 @@ function buildProfiles(aps) {
               purpose: 'lorawan',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('lorawan', 1, [])],
@@ -1095,6 +1155,8 @@ function buildProfiles(aps) {
               purpose: 'lte',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('lte', 1, [])],
@@ -1105,6 +1167,8 @@ function buildProfiles(aps) {
               purpose: 'gnss',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('gnss', 1, [])],
@@ -1126,6 +1190,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1138,6 +1204,8 @@ function buildProfiles(aps) {
               interface_id: 'scan-rpsma',
               purpose: 'scan_radio',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('tri-band-scan', 2, ['2.4', '5', '6'])],
@@ -1159,6 +1227,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1168,6 +1238,8 @@ function buildProfiles(aps) {
               interface_id: 'wifi-scan-n',
               purpose: 'client_radio',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('tri-band-plus-scan', 4, ['2.4', '5', '6'])],
@@ -1186,6 +1258,8 @@ function buildProfiles(aps) {
               purpose: 'iot',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'n',
+              connector_label: 'N-Type',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])],
@@ -1215,6 +1289,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1236,6 +1312,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -1248,6 +1326,8 @@ function buildProfiles(aps) {
               interface_id: 'scan-rpsma',
               purpose: 'scan_radio',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('tri-band-scan', 2, ['2.4', '5', '6'])],
@@ -1271,6 +1351,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1295,14 +1377,17 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              connector_label: 'N-type',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
-              path_groups: [],
+              path_groups: [pathGroup('data-radios', 4, ['2.4', '5', '6'])],
               source_ids: defaultSourceIds(ap)
             })
           ]
         })
-      ]
+      ],
+      notes: 'Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map.'
     }));
   }
   {
@@ -1460,7 +1545,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
-              gender: 'male',
+              connector_label: 'RP-SMA male',
+              mating: null,
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1470,7 +1556,8 @@ function buildProfiles(aps) {
               interface_id: 'scan-rpsma',
               purpose: 'scan_radio',
               family: 'rp-sma',
-              gender: 'male',
+              connector_label: 'RP-SMA male',
+              mating: null,
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('scan', 1, ['2.4', '5'])],
@@ -1479,7 +1566,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor).'
+      notes: 'Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label RP-SMA male; mating null under RP ambiguity (converted gender male would be plug). No direct_fit expected vs typical RP-SMA plug antennas until mating is settled.'
     }));
   }
 
@@ -1503,7 +1590,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Legacy 802.11g dual RP-TNC; connector gender not stated in the linked datasheet.'
+      notes: 'Legacy 802.11g dual RP-TNC; connector_label not stated in the linked datasheet.'
     }));
   }
 
@@ -1519,7 +1606,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -1574,7 +1662,8 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               requirement: 'required',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1616,7 +1705,8 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               requirement: 'required',
               family: 'n',
-              gender: 'female',
+              connector_label: 'N-type female',
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1673,107 +1763,137 @@ function buildProfiles(aps) {
     }));
   };
   simpleExternal('Alcatel-Lucent', 'AP1542', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 8, rf_path_count: 8,
       path_groups: [pathGroup('two-four-five', 4, ['2.4', '5']), pathGroup('five-six', 4, ['5', '6'])] }
   ], 'Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz.');
   simpleExternal('Alcatel-Lucent', 'AP1322', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('five', 2, ['5'])] }
   ], 'Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz.');
   simpleExternal('Alcatel-Lucent', 'AP1362', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 6, rf_path_count: 6,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 6, rf_path_count: 6,
       path_groups: [pathGroup('five', 4, ['5']), pathGroup('two-four', 2, ['2.4'])] }
   ], 'Datasheet: 6 N-type female connectors; ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz; integrated 6KA lightning protection.');
   simpleExternal('Allied Telesis', 'TQ7403', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2, path_groups: [] }
-  ], 'Quick installation guide: two 2.4GHz/5GHz dual band external antennas ship in the box. Connector family and the total connector count are not stated (the optional TQ0301 patch uses four cables), so the count of 2 reflects the shipped antennas only; consumers must return review_required.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'User guide: two N-type female connectors for 2.4G/5GHz dual-band antennas. Ships with two dual-band external antennas. 6 GHz/BLE use embedded antennas.');
   simpleExternal('Arista', 'C-230E', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 6, rf_path_count: 6, path_groups: [] }
-  ], 'Datasheet: 6 RP-SMA external connectors (RPSMA female type). The per-connector band map is not published.');
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RPSMA female type', mating: 'jack', connector_count: 6, rf_path_count: 6,
+      path_groups: [
+        pathGroup('access-dual-band', 2, ['2.4', '5']),
+        pathGroup('access-five', 2, ['5']),
+        pathGroup('scan-dual-band', 2, ['2.4', '5'])
+      ] }
+  ], 'Datasheet: RPSMA female type connectors. QSG port map: 2 access dual-band, 2 access 5 GHz, 2 scan dual-band. Mating jack from Antenna Selection Guide listed RPSMA Male antennas for C-230E.');
   simpleExternal('Arista', 'O-235E', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 6, rf_path_count: 6, path_groups: [] }
-  ], 'Datasheet: 6 N-Type external connectors. The per-connector band map is not published.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N Type', mating: 'jack', connector_count: 6, rf_path_count: 6,
+      path_groups: [
+        pathGroup('scan-two-four', 2, ['2.4']),
+        pathGroup('access-five', 2, ['5']),
+        pathGroup('access-two-four', 2, ['2.4'])
+      ] }
+  ], 'QSG: N Type connectors. Port map: 1 and 6 scan 2.4 GHz; 2 and 5 access 5 GHz; 3 and 4 access 2.4 GHz. Mating jack from Antenna Selection Guide N-Style Plug antennas listed for O-235E.');
   simpleExternal('Cisco Meraki', 'MR86', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Datasheet lists compatible antennas (MA-ANT-20/25/27, AIR-ANT2513P4M-N=) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
-  simpleExternal('Extreme', 'AP305CX', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
-  ], 'Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors).');
+  ], 'Installation guide: four external N-type female antenna connectors; all four ports are dual-band (2.4/5 GHz) client-serving.');
+  simpleExternal('Extreme', 'AP305CX', ['2.4', '5'], [
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP SMA', mating: null, connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
+  ], 'Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors). Jack/plug not stated.');
   simpleExternal('Extreme', 'AP310e', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4, path_groups: [] },
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: null, connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('r1', 2, ['2.4', '5']), pathGroup('r2', 2, ['2.4', '5'])] },
     { interface_id: 'ble-rpsma', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'rp-sma',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Datasheet: (4) RP SMA connectors plus (1) RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.');
+      connector_label: 'RP-SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 1-2, R2 antennas 3-4, IoT BLE separate. Datasheet says RP SMA without jack/plug.');
   simpleExternal('Extreme', 'AP360e', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 5, rf_path_count: 5, path_groups: [] }
-  ], 'Datasheet: (5) N-type connectors. The split between Wi-Fi and BLE ports and the band map are not published.');
-  simpleExternal('Extreme', 'AP460e', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: null, connector_count: 4, rf_path_count: 4,
+      path_groups: [pathGroup('r2', 2, ['2.4', '5']), pathGroup('r1', 2, ['2.4', '5'])] },
     { interface_id: 'ble-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Datasheet: 8 N-type connectors plus 1 N-type connector for BLE. The per-connector band map is not published.');
+      connector_label: 'N-type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Wi-Fi 6 Antennas Guide / AP360e IG: R1 antennas 3-4, R2 antennas 1-2; fifth port is BLE. Mode table changes R1/R2 bands; default modeled as dual-band capable paths. Gender not stated.');
+  simpleExternal('Extreme', 'AP460e', ['2.4', '5'], [
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type', mating: null, connector_count: 8, rf_path_count: 8,
+      path_groups: [
+        pathGroup('r2', 4, ['5']),
+        pathGroup('r1', 2, ['2.4']),
+        pathGroup('r3-sensor', 2, ['2.4', '5'])
+      ] },
+    { interface_id: 'ble-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
+      connector_label: 'N-type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Wi-Fi 6 Antennas Guide: R1 antennas 5-6 (2.4), R2 antennas 1-4 (5 GHz 4x4), R3 sensor antennas 7-8. BLE separate. Gender not stated.');
   simpleExternal('Extreme', 'AP510e', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'reverse polarity SMA jack type', mating: 'jack', connector_count: 8, rf_path_count: 8,
+      path_groups: [
+        pathGroup('ports-1-4', 4, ['2.4', '5']),
+        pathGroup('ports-5-8', 4, ['5'])
+      ] },
     { interface_id: 'ble-rpsma', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'rp-sma',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
-  ], 'Datasheet: 8 RP SMA connectors plus 1 RP SMA connector for BLE (BLE on certain SKUs). The per-connector band map is not published.');
+      connector_label: 'RP-SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble', 1, ['2.4'])] }
+  ], 'Wi-Fi 6 Antennas Guide: antenna connector is reverse polarity SMA jack type. Mode 1 uses ports 1-4 dual-band; modes 2-3 also use ports 5-8 at 5 GHz. BLE separate; BLE gender not stated.');
   simpleExternal('Extreme', 'AP510CX', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RPSMA', mating: null, connector_count: 8, rf_path_count: 8,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
-  ], 'Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors.');
+  ], 'Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors. Jack/plug not stated.');
   simpleExternal('Fortinet', 'FAP-432FR', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 5, rf_path_count: 5,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 5, rf_path_count: 5,
       path_groups: [pathGroup('dual-band', 5, ['2.4', '5'])] },
     { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
-  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). A1-A4 radiate Radio1/Radio2 at 2.4/5.0GHz; a scanning antenna and a BLE/Zigbee antenna are also labeled. The 5-port group includes the scanning port.');
+      connector_label: 'N-Type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). Gender not stated.');
   simpleExternal('Fortinet', 'FAP-233G', ['2.4', '5'], [
-    { interface_id: 'wifi-sma', family: 'sma', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: null, connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only the 2 detachable SMA ports are modeled.');
+  ], 'QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Gender not stated.');
   simpleExternal('Fortinet', 'FAP-432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 6, rf_path_count: 6, path_groups: [] }
-  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). The per-connector map, including which port carries BLE/ZigBee, is not published for this model.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 6, rf_path_count: 6,
+      path_groups: [
+        pathGroup('dual-band', 5, ['2.4', '5']),
+        pathGroup('two-four', 1, ['2.4'])
+      ] }
+  ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Path groups follow shipped antenna band labels; BLE/ZigBee port not separately labeled for 432F. Gender not stated.');
   simpleExternal('Fortinet', 'FAP-433F', ['2.4', '5'], [
-    { interface_id: 'wifi-sma', family: 'sma', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'QuickStart guide lists external dipole antennas with SMA connectors but not the connector count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+    { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'QuickStart guide lists external dipole antennas with SMA connectors but not the connector count or band map. connector_count 1 remains a schema placeholder; path_groups left empty.');
   simpleExternal('Fortinet', 'FAP-U433F', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 10, rf_path_count: 10,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 10, rf_path_count: 10,
       path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
-  ], 'QuickStart guide: the box includes 6 2.4/5.0 GHz antennas and 4 5.0 GHz antennas (dipole, RP SMA plug). The connector count is taken from the shipped antennas.');
+  ], 'QuickStart guide: ships dipoles with RP SMA plug. AP connector_label RP-SMA; mating jack from listed mating antenna plugs.');
   simpleExternal('Fortinet', 'FAP-U432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 11, rf_path_count: 11, path_groups: [] }
-  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. The box lists 2.4 GHz, 5 GHz, and dual band antennas without counts, so no band map is modeled.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 11, rf_path_count: 11, path_groups: [] }
+  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. Box lists 2.4/5/dual-band antennas without counts, so path_groups stay empty. Gender not stated.');
   simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Tech specs list external omni antenna gains (2.4 and 5 GHz) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  ], 'Tech specs: directional internal antennas plus external omni gains on 2.4/5 GHz. Connector family and count not stated on UI tech specs; left unpublished. Not an integrated-only model.');
   simpleExternal('Ubiquiti', 'U7 Outdoor', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: null, connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Tech specs: (2) external omni antennas and (2) RP-SMA connectors for external antenna; external omni gain is listed for 2.4 and 5 GHz.');
+  ], 'Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Jack/plug not stated.');
   simpleExternal('TP-Link Omada', 'EAP725-Outdoor', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Spec page lists external omnidirectional antenna gains but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  ], 'Spec page: external omnidirectional antennas plus internal directional. Connector family and external port count not stated; left unpublished.');
   simpleExternal('TP-Link Omada', 'EAP668-Outdoor HD', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
-  ], 'Spec page: 4x external dual-band omni antennas ship. Connector family not stated; consumers must return review_required.');
+  ], 'Omada product page: 4x External N-Type Omni Antennas (dual-band, included). AP port gender not stated.');
   simpleExternal('TP-Link Omada', 'EAP625-Outdoor HD', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Spec page: 2x external dual-band omni antennas, detachable. Connector family not stated; consumers must return review_required.');
+  ], 'Spec/datasheet: 2x external dual-band omni antennas, detachable. Connector family not stated; left unpublished.');
   simpleExternal('TP-Link Omada', 'EAP603-Outdoor', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Spec page lists external omnidirectional antenna gains (2 per band) but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'Datasheet: 2x external dual-band omnidirectional antennas. Connector family not stated on Omada datasheet/specs; left unpublished.');
 
   simpleExternal('TP-Link Omada', 'EAP775-Outdoor', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Datasheet: 2x external omnidirectional antennas per band on 2.4 and 5 GHz (2 antennas ship); 6 GHz uses internal antennas only. Connector family not stated; consumers must return review_required.');
+  ], 'Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal. Connector family not stated; left unpublished.');
   simpleExternal('Ubiquiti', 'U7 Industrial', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Tech specs list external omni antenna gains (2.4 and 5 GHz) and an omni antenna set but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+  ], 'Tech specs: directional internal (with optional reflectors) plus external omni antenna set. Connector family and count not stated on UI tech specs; left unpublished.');
   {
     const ap = findAp(aps, 'Extreme', 'AP3020X');
     const portsGuide = {
@@ -1796,6 +1916,8 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
+              connector_label: 'RP-SMA',
+              mating: null,
               connector_count: 2,
               rf_path_count: 2,
               path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])],
@@ -1810,50 +1932,62 @@ function buildProfiles(aps) {
 
   // --- Additions from vendor-supplied PDFs (Aruba, Juniper, Cisco) ---
   simpleExternal('Aruba', 'AP-534', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
   ], 'Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3).');
   simpleExternal('Aruba', 'AP-634', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('two-four-five', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] }
   ], 'Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA.');
   simpleExternal('Aruba', 'AP-654', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'female', connector_count: 8, rf_path_count: 8,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 8, rf_path_count: 8,
       path_groups: [pathGroup('two-four-five', 4, ['2.4', '5']), pathGroup('six', 4, ['6'])] }
   ], 'Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA.');
   simpleExternal('Aruba', 'AP-674', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('six', 2, ['6'])] },
-    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', gender: 'female',
+    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', connector_label: 'N-type female', mating: 'jack',
       connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] },
-    { interface_id: 'gnss-n', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', gender: 'female',
+    { interface_id: 'gnss-n', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'n', connector_label: 'N-type female', mating: 'jack',
       connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
   ], 'Datasheet: two NF dual band (2.4/5 GHz) connectors (DB0, DB1), two NF 6 GHz connectors (6G0, 6G1), one NF 2.4 GHz IoT connector (5 dBi antenna included), one NF GPS/GNSS connector (30 dBi antenna included).');
   simpleExternal('Juniper', 'AP43E', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', gender: 'male', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA male', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
-    { interface_id: 'scan-rpsma', purpose: 'scan_radio', family: 'rp-sma', gender: 'male', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'scan-rpsma', purpose: 'scan_radio', family: 'rp-sma', connector_label: 'RP-SMA male', mating: null, connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band-scan', 2, ['2.4', '5'])] }
-  ], 'Datasheet: six RP-SMA male connectors (four dual-band for client radios; two dual-band for the third radio).');
+  ], 'Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label RP-SMA male; mating null under RP ambiguity. Explains no direct_fit vs typical RP-SMA plug antennas.');
   simpleExternal('Juniper', 'AP63E', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', gender: 'female', connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
-    { interface_id: 'scan-n', purpose: 'scan_radio', family: 'n', gender: 'female', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'scan-n', purpose: 'scan_radio', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band-scan', 2, ['2.4', '5'])] }
   ], 'Datasheet: six N-type female connectors (four dual-band for client radios; two dual-band for the third radio).');
   simpleExternal('Cisco', 'IW9167E-HZ', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-n', family: 'n', connector_count: 8, rf_path_count: 8, path_groups: [] },
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 8, rf_path_count: 8,
+      path_groups: [
+        pathGroup('dual-band', 4, ['2.4', '5']),
+        pathGroup('five-six', 4, ['5', '6'])
+      ] },
     { interface_id: 'gnss-tnc', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'tnc',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
-  ], 'Datasheet (shared with IW9167E): 8x N-type antenna ports and 1x TNC GNSS antenna port; supports Self-Identifiable Antennas. The per-port band map is not published.');
+      connector_label: 'TNC female', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'Shared IW9167E Heavy Duty HIG/datasheet: eight N-type female Wi-Fi ports (1-4 dual-band, 5-8 5/6 GHz) and 1x TNC female GNSS. HZ treated as same RF port map as IW9167E.');
   simpleExternal('Cisco', 'IW9165E', ['5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_count: 4, rf_path_count: 4, path_groups: [] },
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA jack', mating: 'jack', connector_count: 4, rf_path_count: 4,
+      path_groups: [
+        pathGroup('five', 2, ['5']),
+        pathGroup('five-six', 2, ['5', '6'])
+      ] },
     { interface_id: 'gnss-sma', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'sma',
-      connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
-  ], 'Datasheet: 4x RP-SMA antenna ports and 1x SMA GNSS port; certified for antenna gains up to 15 dBi (5 GHz). Radios are 5 GHz 2x2 and 5/6 GHz 2x2; the per-port band map is not published.');
+      connector_label: 'SMA', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
+  ], 'HIG: four RP-SMA jack connectors; ports 1-2 5 GHz 2x2 (port 1 also BLE/SIA), ports 3-4 5/6 GHz 2x2 (port 3 SIA). Separate GNSS SMA port; GNSS gender not stated.');
   simpleExternal('Cisco', '9124AXE', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Datasheet states certification for antenna gains up to 13 dBi and Self-Identifiable Antenna support but not the connector family or count. connector_count 1 is a schema placeholder; consumers must return review_required.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Female bulkhead', mating: 'jack', connector_count: 6, rf_path_count: 6,
+      path_groups: [
+        pathGroup('dual-band', 4, ['2.4', '5']),
+        pathGroup('five', 2, ['5'])
+      ] }
+  ], 'HIG Hardware Features: six N-Female bulkhead ports; ports 1-4 support 2.4/5 GHz, ports 5-6 support 5 GHz only.');
   {
     const ap = findAp(aps, 'Cisco', 'IW9165D');
     profiles.push(baseProfile(ap, {
@@ -1873,13 +2007,14 @@ function buildProfiles(aps) {
           is_default: false,
           active_bands: ['5', '6'],
           external_interfaces: [
-            iface({ interface_id: 'wifi-n', family: 'n', connector_count: 2, rf_path_count: 2, path_groups: [], source_ids: defaultSourceIds(ap) }),
+            iface({ interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 2, rf_path_count: 2,
+              path_groups: [pathGroup('five-six', 2, ['5', '6'])], source_ids: defaultSourceIds(ap) }),
             iface({ interface_id: 'gnss-tnc', purpose: 'gnss', requirement: 'not_part_of_wifi_antenna_solution', family: 'tnc',
-              connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])], source_ids: defaultSourceIds(ap) })
+              connector_label: 'TNC', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])], source_ids: defaultSourceIds(ap) })
           ]
         })
       ],
-      notes: 'Datasheet lists a 15 dBi internal directional antenna (4900-5925 MHz) and, separately, 2x N-type antenna ports and 1x TNC GNSS port. How the AP switches between them is not published.'
+      notes: 'HIG: selectable internal directional or external N-type female ports (2x for 5/6 GHz radio) plus GNSS TNC. GNSS gender not stated on the HIG antenna table beyond TNC.'
     }));
   }
   {
@@ -1893,21 +2028,39 @@ function buildProfiles(aps) {
           is_default: true,
           active_bands: ['2.4', '5'],
           external_interfaces: [
-            iface({ interface_id: 'wifi-rptnc', family: 'rp-tnc', connector_count: 1, rf_path_count: 1, path_groups: [], source_ids: defaultSourceIds(ap) })
+            iface({
+              interface_id: 'wifi-rptnc',
+              family: 'rp-tnc',
+              connector_label: 'RP-TNC',
+              mating: null,
+              connector_count: 4,
+              rf_path_count: 4,
+              path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
+              source_ids: defaultSourceIds(ap)
+            })
           ]
         }),
         config({
           configuration_id: 'dart',
-          label: 'Smart antenna connector (DART interface)',
+          label: 'Smart antenna connector (DART-4)',
           is_default: false,
           active_bands: ['2.4', '5'],
           external_interfaces: [
-            iface({ interface_id: 'dart', attachment: 'proprietary_multiport', family: 'dart', variant: 'unpublished',
-              connector_count: 1, rf_path_count: 1, path_groups: [], source_ids: defaultSourceIds(ap), capabilities: ['self_identifying'] })
+            iface({
+              interface_id: 'dart',
+              attachment: 'proprietary_multiport',
+              family: 'dart',
+              variant: 'dart-4',
+              connector_count: 1,
+              rf_path_count: 4,
+              path_groups: [pathGroup('slot0-flexible', 4, ['2.4', '5'])],
+              source_ids: defaultSourceIds(ap),
+              capabilities: ['self_identifying']
+            })
           ]
         })
       ],
-      notes: 'Datasheet names RP-TNC ports (Self-Identifiable Antenna support on one RP-TNC port) and a smart antenna connector with DART interface, but not the RP-TNC port count. connector_count and rf_path_count 1 are schema placeholders; consumers must return review_required.'
+      notes: 'Same Catalyst 9120AX Series GSG topology as 9120AXE: four RP-TNC dual-band ports and a DART-4 smart antenna connector (mutually exclusive configs). RP-TNC connector_label beyond family not stated in GSG.'
     }));
   }
 
@@ -1935,7 +2088,7 @@ function main() {
 
   const sourceDoc = {
     schema_name: 'apcomparison.external-antenna-profiles-source',
-    schema_version: '1.0.0',
+    schema_version: '1.1.0',
     description:
       'Maintainer-authored RF interface profiles for external-capable APs. Generate the public export with generate-ap-rf-export.js. Do not parse antenna_connectors at runtime.',
     profile_count: profiles.length,

@@ -97,9 +97,9 @@ function collectMissing(profile) {
       if (
         family &&
         taxonomy.standard_connector_families.includes(family) &&
-        (iface.connector.gender == null || iface.connector.gender === '')
+        (iface.connector.connector_label == null || iface.connector.connector_label === '')
       ) {
-        missing.add(`${base}.connector.gender`);
+        missing.add(`${base}.connector.connector_label`);
       }
       if (
         family &&
