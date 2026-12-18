@@ -381,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 147,
+   "title": "Search: AP rules on the shared core (v2)"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 151,
    "title": "Guardrails: UTF-8 check for JSON, and AGENTS.md house rules"
   },
@@ -523,11 +528,6 @@
    "date": "2026-11-24",
    "pr": 122,
    "title": "Antenna Finder links land on the results"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 120,
-   "title": "UI cleanup pass across all pages"
   }
  ]
 }
