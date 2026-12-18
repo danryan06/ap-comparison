@@ -1,7 +1,7 @@
 // Plain-language search for the AP table, e.g. "outdoor Wi-Fi 7 Aruba with external antennas".
 // Runs entirely in the browser: no server, no AI. parseApQuery() turns the text into criteria
 // (vendor, generation, form factor, antenna, 6 GHz, power mode, PoE, port speed, streams, IoT,
-// hardened); words it can't place are reported back so the page can say what it ignored.
+// hardened) and model words; words it can't place are reported back so the page can say what it ignored.
 // Depends on ap-format.js (wifiGeneration, has6GHz, poeLevel, fastestPortGbps, entryHasClass,
 // antennaMatches); in Node pass those helpers in via the `fmt` argument.
 
@@ -132,6 +132,11 @@
   }
 
   const normModel = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  // A number on its own matches a run of digits in the model ("735" finds AP-735 but not
+  // X7-35X); anything else matches the model with punctuation and spaces removed.
+  const modelHas = (model, term) => /^\d+$/.test(term)
+    ? (String(model || '').match(/\d+/g) || []).some(run => run.includes(term))
+    : normModel(model).includes(term);
 
   // text -> { criteria: [{kind, value, label, start, end}], models: [{term, start, end}],
   //           ignored: [{text, start, end}], recognized: bool }
@@ -158,7 +163,7 @@
 
     const modelWords = new Set();
     (catalog || []).forEach(e => String(e.model || '').toLowerCase().split(/[^a-z0-9]+/).forEach(w => w && modelWords.add(w)));
-    const modelsNorm = (catalog || []).map(e => normModel(e.model));
+    const modelNames = (catalog || []).map(e => e.model);
 
     const models = [];
     const ignored = [];
@@ -168,15 +173,20 @@
       const raw = w[0].replace(/[.\-\/]+$/, '');
       const span = { start: w.index, end: w.index + raw.length };
       if (!raw || STOPWORDS.has(raw)) continue;
+      // A word with a digit that appears in a model name, written with or without punctuation
+      // ("735", "AP735", "ap-735", "u7"), or a whole word of a model name ("nano", "lite"),
+      // narrows by model. "C9136I" also finds "Catalyst 9136I". Decimals like "5.4" are
+      // version numbers, not models. Anything else is reported as not used.
       const n = normModel(raw);
-      // A word with a digit that appears in a model name ("735", "ap-735", "u7"), or a whole
-      // word of a model name ("nano", "lite"), narrows by model. Anything else is reported.
-      const isModel = n && ((/\d/.test(n) && modelsNorm.some(mn => mn.includes(n))) || modelWords.has(raw));
-      if (isModel) models.push(Object.assign({ term: n, label: `Model contains "${original.slice(span.start, span.end)}"` }, span));
+      const tries = /\./.test(raw) ? [] : [n, n.replace(/^c(?=9\d{3})/, '')];
+      const term = tries.find(t => t && /\d/.test(t) && modelNames.some(m => modelHas(m, t))) ||
+        (modelWords.has(raw) ? n : '');
+      if (term) models.push(Object.assign({ term, label: `Model contains "${original.slice(span.start, span.end)}"` }, span));
       else ignored.push(Object.assign({ text: original.slice(span.start, span.end) }, span));
     }
     criteria.sort((a, b) => a.start - b.start);
-    return { criteria, models, ignored, recognized: criteria.length > 0 };
+    // Model words count too, so "AP735" finds "AP-735" (the old substring search can't).
+    return { criteria, models, ignored, recognized: criteria.length > 0 || models.length > 0 };
   }
 
   function countPorts(value) {
@@ -235,8 +245,7 @@
         if (!iot.every(re => re.test(text))) return false;
       }
       if (terms.length) {
-        const m = normModel(entry.model);
-        if (!terms.every(t => m.includes(t))) return false;
+        if (!terms.every(t => modelHas(entry.model, t))) return false;
       }
       return true;
     };

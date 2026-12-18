@@ -37,7 +37,12 @@ assert.deepStrictEqual(parse('an AP with a 4x4 radio').ignored, []);
 
 // Model words narrow by model; plain text with no criteria keeps the old substring search.
 assert.ok(run('Aruba AP-735').every(e => e.model === 'AP-735'));
-assert.strictEqual(parse('U7 Pro').recognized, false, 'model-only queries fall back to the substring search');
+assert.deepStrictEqual(run('AP735').map(e => e.model), ['AP-735'], 'model found without its hyphen');
+assert.deepStrictEqual(run('ap 735').map(e => e.model), ['AP-735']);
+assert.ok(run('C9136I').some(e => e.model === 'Catalyst 9136I'), 'C9136I finds Catalyst 9136I');
+assert.ok(run('U7 Pro').length && run('U7 Pro').every(e => /U7 Pro/.test(e.model)));
+assert.deepStrictEqual(parse('BLE 5.4').models, [], 'a version number is not a model');
+assert.strictEqual(parse('contech').recognized, false, 'nothing recognized keeps the old substring search');
 
 // Same kind is OR, different kinds AND, "not" excludes.
 const aj = run('Aruba or Juniper wifi 7');
