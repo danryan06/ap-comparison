@@ -214,36 +214,112 @@ function canadaRelListed(caItem) {
   return !/^Not listed for 6 GHz in Canada \(ISED\)$/i.test(info.trim());
 }
 
-function canadaSummaryLine(caItem) {
-  if (!caItem) return '';
-  return canadaRelListed(caItem)
-    ? 'Canada: 6 GHz certified (ISED)'
-    : 'Canada: not listed for 6 GHz (ISED)';
+/** True when every Technology value is outside the RSS-248 LPI/SP/Subordinate/VLP set. */
+function isedTechnologiesNonClassOnly(techs) {
+  const list = Array.isArray(techs) ? techs.filter(Boolean) : [];
+  return list.length > 0 && list.every(t => !ISED_TECH_TO_FCC[t]);
 }
 
-/** True when ISED Technology set does not match FCC classes (canonical types only). */
-function isedDiffersFromFcc(entry, caItem) {
-  const techs = Array.isArray(caItem && caItem.ised_technologies) ? caItem.ised_technologies : [];
-  if (!techs.length) return false;
-  const mapped = new Set();
-  let hasNonClass = false;
-  techs.forEach(t => {
-    const code = ISED_TECH_TO_FCC[t];
-    if (code) mapped.add(code);
-    else hasNonClass = true;
+function canadaSummaryLine(caItem) {
+  if (!caItem) return '';
+  if (!canadaRelListed(caItem)) return 'Canada: not listed for 6 GHz (ISED)';
+  const techs = Array.isArray(caItem.ised_technologies) ? caItem.ised_technologies.filter(Boolean) : [];
+  if (isedTechnologiesNonClassOnly(techs)) {
+    return 'Canada: 6 GHz certified (ISED); power class not stated';
+  }
+  return 'Canada: 6 GHz certified (ISED)';
+}
+
+/** Other APs that share this Canada IC ID (ISED types are per certification). */
+function modelsSharingIcId(entry, caItem, catalog) {
+  const ic = caItem && caItem.ic_id;
+  if (!ic || !Array.isArray(catalog) || !entry) return [];
+  return catalog.filter(a => {
+    if (!a || a === entry) return false;
+    if (a.vendor === entry.vendor && a.model === entry.model) return false;
+    const caList = a.regulatory_6ghz && Array.isArray(a.regulatory_6ghz.ca)
+      ? a.regulatory_6ghz.ca
+      : [];
+    return caList.some(c => c && c.ic_id === ic);
   });
-  if (hasNonClass) return true;
+}
+
+/**
+ * External-antenna / SP-only variants omit 6ID on the US side. When they share an IC
+ * with an internal twin, do not attribute the certification's LPI Technology to them.
+ */
+function stripsSharedCertLpi(entry, caItem, catalog) {
+  return modelsSharingIcId(entry, caItem, catalog).length > 0 && !entryHasClass(entry, '6ID');
+}
+
+/** ISED Technology values to show/compare for this model (may omit shared-cert LPI). */
+function effectiveIsedTechnologies(entry, caItem, catalog) {
+  const techs = Array.isArray(caItem && caItem.ised_technologies)
+    ? caItem.ised_technologies.filter(Boolean)
+    : [];
+  if (!stripsSharedCertLpi(entry, caItem, catalog)) return techs.slice();
+  return techs.filter(t => t !== 'Low-power indoor access point');
+}
+
+/** Sorted unique other model names that share this IC (for flyout copy). */
+function sharedCertOtherModelNames(entry, caItem, catalog) {
+  const own = entry && entry.model ? String(entry.model) : '';
+  const seen = new Set();
+  const out = [];
+  modelsSharingIcId(entry, caItem, catalog).forEach(a => {
+    const m = a && a.model ? String(a.model) : '';
+    if (!m || m === own || seen.has(m)) return;
+    seen.add(m);
+    out.push(m);
+  });
+  return out.sort((a, b) => a.localeCompare(b));
+}
+
+function isedLpiSpSet(techs) {
+  const s = new Set();
+  const list = Array.isArray(techs) ? techs : [];
+  if (list.includes('Low-power indoor access point')) s.add('6ID');
+  if (list.includes('Standard-power access point')) s.add('6SD');
+  return s;
+}
+
+function fccLpiSpSet(entry) {
   const fcc = new Set();
   usGrantClasses(entry).forEach(g => {
     (g.equipment_classes || []).forEach(c => {
       const u = String(c || '').toUpperCase();
-      if (u === '6ID' || u === '6SD' || u === '6PP' || u === '6XD') fcc.add(u);
+      if (u === '6ID' || u === '6SD') fcc.add(u);
     });
   });
-  if (!fcc.size) return mapped.size > 0;
-  if (mapped.size !== fcc.size) return true;
-  for (const c of mapped) if (!fcc.has(c)) return true;
-  return false;
+  return fcc;
+}
+
+/**
+ * True for a real LPI/SP conflict with the FCC grant.
+ * Ignores Subordinate and non-class labels. Quiet SP-only underrepresentation
+ * (ISED has LPI, FCC has LPI+SP) is not flagged. Shared-cert external variants
+ * omit certification LPI before comparing.
+ */
+function isedDiffersFromFcc(entry, caItem, catalog) {
+  const raw = Array.isArray(caItem && caItem.ised_technologies)
+    ? caItem.ised_technologies.filter(Boolean)
+    : [];
+  if (!raw.length) return false;
+  if (isedTechnologiesNonClassOnly(raw)) return false;
+
+  const techs = effectiveIsedTechnologies(entry, caItem, catalog);
+  const ised = isedLpiSpSet(techs);
+  if (stripsSharedCertLpi(entry, caItem, catalog) && ised.size === 0) return false;
+
+  const fcc = fccLpiSpSet(entry);
+  if (ised.size === fcc.size && [...ised].every(c => fcc.has(c))) return false;
+
+  // Quiet underrepresentation: ISED ⊆ FCC and the only gap is SP.
+  if (ised.size > 0 && [...ised].every(c => fcc.has(c))) {
+    const missing = [...fcc].filter(c => !ised.has(c));
+    if (missing.length === 1 && missing[0] === '6SD') return false;
+  }
+  return true;
 }
 
 /** CSV / compare plain text, e.g. "LPI; SP" or "Indoor SKU: LPI; SP | Outdoor SKU: SP". */
@@ -577,7 +653,14 @@ if (typeof module !== "undefined" && module.exports) {
     hasRemovable6GHzAntennas,
     powerModeMarker,
     canadaRelListed,
+    isedTechnologiesNonClassOnly,
     canadaSummaryLine,
+    modelsSharingIcId,
+    stripsSharedCertLpi,
+    effectiveIsedTechnologies,
+    sharedCertOtherModelNames,
+    isedLpiSpSet,
+    fccLpiSpSet,
     isedDiffersFromFcc,
     formatPowerModesCsv,
     matchesPowerModeFilter,
