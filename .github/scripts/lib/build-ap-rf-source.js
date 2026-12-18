@@ -1365,7 +1365,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [
@@ -1377,7 +1377,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'AccelTex Hubbell Mist AP27E compatibility lists ATS-03561 (RPSMA Plug) but Installation Type is cable/flush mount, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576.'
+      notes: 'Mating jack from AccelTex ATS-03561 (RPSMA Plug on leads) listed for Mist AP27E on AccelTex compatibility: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576 (product https://www.hubbell.com/acceltex/en/products/2-456ghz-466-dbi-4-element-omni-antenna-w-rpsma/p/19383186).'
     }));
   }
   {
@@ -1392,7 +1392,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-n',
               family: 'n',
               connector_label: 'N-type',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('data-radios', 4, ['2.4', '5', '6'])],
@@ -1401,7 +1401,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map. AccelTex Hubbell Mist AP66E compatibility lists ATS-03478 (N-Style Plug) but it is cable-mounted, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578.'
+      notes: 'Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map not stated beyond N-type; modeled as one interchangeable tri-band group. Mating jack from AccelTex ATS-03478 (N-Style Plug on leads) listed for Mist AP66E on AccelTex compatibility: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578 (product https://www.hubbell.com/acceltex/en/products/2-456ghz-466-dbi-4-element-omni-antenna-w-n-style/p/19383183).'
     }));
   }
   {
