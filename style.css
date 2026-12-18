@@ -3708,9 +3708,6 @@ td a.model-link,
   border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
   color: var(--accent);
 }
-.pm-pill-off {
-  opacity: 0.72;
-}
 .pm-pill-check {
   flex: 0 0 auto;
 }

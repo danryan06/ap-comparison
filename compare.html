@@ -102,13 +102,10 @@
         if (!us.length) return '';
         const multi = us.length > 1;
         const chunks = us.map(grant => {
-          const pills = [];
-          const on = (code, label) => grantHasClass(grant, code)
-            ? `<span class="pm-pill pm-pill-on">${label}</span>`
-            : `<span class="pm-pill pm-pill-off">${label}</span>`;
-          pills.push(on('6ID', 'LPI'));
-          pills.push(on('6SD', 'SP'));
-          if (grantHasClass(grant, '6PP')) pills.push(`<span class="pm-pill pm-pill-on">Subordinate</span>`);
+          // Only modes the AP holds; a missing pill means not certified.
+          const pills = [['6ID', 'LPI'], ['6SD', 'SP'], ['6PP', 'Subordinate']]
+            .filter(([code]) => grantHasClass(grant, code))
+            .map(([, label]) => `<span class="pm-pill pm-pill-on">${label}</span>`);
           const sku = multi ? `<span class="pm-sku-label">${powerModeSkuLabel(grant) || grant.fcc_id || 'SKU'}</span>` : '';
           return `${sku}${pills.join('')}`;
         });
