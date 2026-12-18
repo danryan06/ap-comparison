@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=17" />
+  <link rel="stylesheet" href="style.css?v=18" />
   <script src="usage.js?v=1" data-site="ap" data-page="table"></script>
   <script data-goatcounter="https://apcomparison.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -37,10 +37,13 @@
           type="text" 
           id="search" 
           class="search-input" 
-          placeholder="Search vendor, model, features, PoE..."
-          aria-label="Search access points"
+          placeholder='Try "outdoor Wi-Fi 7 Aruba with external antennas" or a model name'
+          aria-label="Search access points in plain language"
+          aria-describedby="search-understood"
         >
       </div>
+      <!-- What the search understood: one chip per phrase, plus words it didn't use -->
+      <div id="search-understood" class="search-understood" hidden aria-live="polite"></div>
       
       <!-- Filter Dropdowns -->
       <div class="filter-group">
@@ -151,12 +154,67 @@
   <button id="compare-fab" class="btn-primary floating-compare" style="display:none;" type="button" disabled>Compare (0)</button>
 
   <script src="ap-format.js?v=11"></script>
+  <script src="smart-search.js?v=1"></script>
   <script>
     // Path to the data file in your repo root
     const DATA_URL = 'ap_data.json';
 
     let apData = [];
     let currentQuery = '';
+    // Plain-language search: parsed once per query text. When the parser recognizes at least one
+    // criterion it replaces the substring search; otherwise the old substring search runs as before.
+    const smart = { query: null, parsed: null, matcher: null };
+    function refreshSmartSearch() {
+      if (smart.query === currentQuery) return;
+      smart.query = currentQuery;
+      smart.parsed = currentQuery.trim() && window.SmartSearch
+        ? SmartSearch.parseApQuery(currentQuery, apData)
+        : null;
+      smart.matcher = smart.parsed && smart.parsed.recognized
+        ? SmartSearch.buildMatcher(smart.parsed, window)
+        : null;
+      renderSmartChips();
+    }
+    function renderSmartChips() {
+      const box = document.getElementById('search-understood');
+      if (!box) return;
+      const p = smart.parsed;
+      box.textContent = '';
+      if (!p || !p.recognized) { box.hidden = true; return; }
+      box.hidden = false;
+      const chip = (label, start, end, cls) => {
+        const el = document.createElement('span');
+        el.className = 'sq-chip' + (cls ? ' ' + cls : '');
+        el.appendChild(document.createTextNode(label));
+        const x = document.createElement('button');
+        x.type = 'button';
+        x.className = 'sq-chip-x';
+        x.setAttribute('aria-label', 'Remove ' + label);
+        x.textContent = '\u00d7';
+        x.addEventListener('click', () => {
+          currentQuery = SmartSearch.removeSpan(currentQuery, start, end);
+          const searchEl = document.getElementById('search');
+          if (searchEl) searchEl.value = currentQuery;
+          renderTable();
+          updateUrl();
+        });
+        el.appendChild(x);
+        return el;
+      };
+      const lead = document.createElement('span');
+      lead.className = 'sq-lead';
+      lead.textContent = 'Searching for:';
+      box.appendChild(lead);
+      p.criteria.forEach(c => box.appendChild(chip(c.label, c.start, c.end)));
+      p.models.forEach(m => box.appendChild(chip(m.label, m.start, m.end)));
+      if (p.ignored.length) {
+        const ig = document.createElement('span');
+        ig.className = 'sq-lead sq-lead-ignored';
+        ig.textContent = 'Not used:';
+        box.appendChild(ig);
+        p.ignored.forEach(w => box.appendChild(chip(w.text, w.start, w.end, 'sq-chip-ignored')));
+      }
+    }
     const currentFilters = { vendor: '', antenna: '', form: '', gen: '' };
     let currentSort = { key: 'vendor', dir: 'asc' };
     const TABLE_COLUMN_KEYS = [
@@ -444,6 +502,7 @@
       const errorEl = document.getElementById('error-message');
 
       // filter data
+      refreshSmartSearch();
       const q = currentQuery.trim().toLowerCase();
       const filtered = apData.filter(entry => {
         if (currentFilters.vendor && entry.vendor !== currentFilters.vendor) return false;
@@ -451,6 +510,7 @@
         if (currentFilters.form && (entry.form_factor || '').toLowerCase() !== currentFilters.form.toLowerCase()) return false;
         if (currentFilters.gen && wifiGeneration(entry.wifi_gen_radios) !== currentFilters.gen) return false;
         if (!q) return true;
+        if (smart.matcher) return smart.matcher(entry);
         const haystack =
           [
             'vendor',

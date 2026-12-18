@@ -40,7 +40,7 @@ function block(start) {
   throw new Error(`unbalanced block after ${start}`);
 }
 
-const pageScript = html.match(/<script src="ap-format\.js[^"]*"><\/script>\s*<script>/);
+const pageScript = html.match(/<script src="ap-format\.js[^"]*"><\/script>\s*(?:<script src="smart-search\.js[^"]*"><\/script>\s*)?<script>/);
 const formatSrc = fs.readFileSync(path.join(root, 'ap-format.js'), 'utf8');
 function sandbox(search) {
   const ctx = {
@@ -54,6 +54,7 @@ function sandbox(search) {
     let apData = [], currentQuery = '';
     const currentFilters = { vendor: '', antenna: '', form: '', gen: '' };
     let currentSort = { key: 'vendor', dir: 'asc' };
+    const smart = { matcher: null }; // plain-language search is tested in test-smart-search.js
     const hiddenColumns = new Set();
     function normalizeString(v) { return v == null ? '' : String(v); }
     ${block('function readStateFromUrl()')}
