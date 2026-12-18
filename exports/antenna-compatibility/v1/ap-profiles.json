@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:03:35Z",
-  "source_revision": "de6b89b35388a0812a02b3f6aaca725be8493956",
+  "generated_at": "2026-12-18T22:17:49Z",
+  "source_revision": "ead38beda55fdaee102efbeb30f8ab43b2b52727",
   "profile_count": 88,
   "profiles": [
     {
@@ -5925,7 +5925,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP ports are fixed threaded mounts; antennas use a fastening collar) from FortiAP 241K-243K QuickStart Guide page 11 Antenna Installation (FAP-243K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-241k-243k-quick-start-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/cfef8737-b7ed-11ef-9411-ae1fcf29f169/FAP-241K-243K-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-432f",
@@ -6417,7 +6417,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (detachable antennas use a fastening collar onto fixed AP mounts) from FortiAP 431G/433G Series QSG page 9 Antenna Installation (FAP-433G only), fastening collar callout: https://docs.fortinet.com/document/fortiap/hardware/fortiap-431g-433g-series-qsg (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/baa97fc5-765b-11ed-8e6d-fa163e15d75b/FAP-431G-433G-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-443k",
@@ -6534,7 +6534,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP Wi-Fi and GPS ports show external threads on fixed barrels; antennas use a fastening collar) from FortiAP 441K-443K QuickStart Guide page 7 Antenna Installation (FAP-443K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-441k-443k-quickstart-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a4b46ddb-b575-11ee-8673-fa163e15d75b/FAP-441K-443K-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-u432f",
