@@ -132,9 +132,22 @@
   }
 
   const normModel = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  // "AP-7XX" -> a pattern that starts at a word boundary, lets a space or hyphen sit between any
+  // two characters, and turns each trailing x into one digit (* into any digits).
+  function family(raw) {
+    const m = String(raw).toLowerCase().replace(/[\s-]/g, '').match(/^([a-z]*\d[a-z0-9]*?)(x+|\*)$/);
+    if (!m) return null;
+    const head = m[1].split('').map(c => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\\s-]?');
+    // Each x is exactly one digit (AP-5XX is AP-505, not AP5020); * is any number of digits.
+    const tail = m[2] === '*' ? '[\\s-]?\\d*' : m[2].split('').map(() => '[\\s-]?\\d').join('') + '(?!\\d)';
+    const bare = /^c(?=9\d)/.test(m[1]) ? '|' + m[1].slice(1).split('').join('[\\s-]?') + tail : '';
+    return new RegExp('(?<![a-z0-9])(?:' + head + tail + bare + ')', 'i');
+  }
+
   // A number on its own matches a run of digits in the model ("735" finds AP-735 but not
   // X7-35X); anything else matches the model with punctuation and spaces removed.
-  const modelHas = (model, term) => /^\d+$/.test(term)
+  const modelHas = (model, term) => term instanceof RegExp ? term.test(String(model || ''))
+    : /^\d+$/.test(term)
     ? (String(model || '').match(/\d+/g) || []).some(run => run.includes(term))
     : normModel(model).includes(term);
 
@@ -167,7 +180,7 @@
 
     const models = [];
     const ignored = [];
-    const wordRe = /[a-z0-9][a-z0-9.+\-\/]*/g;
+    const wordRe = /[a-z0-9][a-z0-9.+*\-\/]*/g;
     let w;
     while ((w = wordRe.exec(work))) {
       const raw = w[0].replace(/[.\-\/]+$/, '');
@@ -178,11 +191,23 @@
       // narrows by model. "C9136I" also finds "Catalyst 9136I". Decimals like "5.4" are
       // version numbers, not models. Anything else is reported as not used.
       const n = normModel(raw);
-      const tries = /\./.test(raw) ? [] : [n, n.replace(/^c(?=9\d{3})/, '')];
+      const tries = /\.|\*/.test(raw) ? [] : [n, n.replace(/^c(?=9\d{3})/, '')];
       const term = tries.find(t => t && /\d/.test(t) && modelNames.some(m => modelHas(m, t))) ||
         (modelWords.has(raw) ? n : '');
-      if (term) models.push(Object.assign({ term, label: `Model contains "${original.slice(span.start, span.end)}"` }, span));
-      else ignored.push(Object.assign({ text: original.slice(span.start, span.end) }, span));
+      const typed = original.slice(span.start, span.end);
+      if (term) {
+        models.push(Object.assign({ term, label: `Model contains "${typed}"` }, span));
+        continue;
+      }
+      // Family wildcards: trailing x's or * after a digit, e.g. "AP-7XX", "CW917X", "9xxx", "AP7*".
+      // Each x is one digit; * is any digits. Tried only when the literal text matches no model,
+      // so a real model ending in X (AP3020X) still means that model.
+      const wild = family(raw);
+      if (wild && modelNames.some(m => wild.test(m))) {
+        models.push(Object.assign({ term: wild, label: `Model family "${typed}"` }, span));
+        continue;
+      }
+      ignored.push(Object.assign({ text: original.slice(span.start, span.end) }, span));
     }
     criteria.sort((a, b) => a.start - b.start);
     // Model words count too, so "AP735" finds "AP-735" (the old substring search can't).
@@ -245,7 +270,11 @@
         if (!iot.every(re => re.test(text))) return false;
       }
       if (terms.length) {
-        if (!terms.every(t => modelHas(entry.model, t))) return false;
+        // Model words all have to match ("U7 Pro"); families are alternatives ("AP-7XX or CW917X").
+        const words = terms.filter(t => !(t instanceof RegExp));
+        const families = terms.filter(t => t instanceof RegExp);
+        if (!words.every(t => modelHas(entry.model, t))) return false;
+        if (families.length && !families.some(t => modelHas(entry.model, t))) return false;
       }
       return true;
     };

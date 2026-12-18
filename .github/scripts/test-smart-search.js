@@ -42,6 +42,16 @@ assert.deepStrictEqual(run('ap 735').map(e => e.model), ['AP-735']);
 assert.ok(run('C9136I').some(e => e.model === 'Catalyst 9136I'), 'C9136I finds Catalyst 9136I');
 assert.ok(run('U7 Pro').length && run('U7 Pro').every(e => /U7 Pro/.test(e.model)));
 assert.deepStrictEqual(parse('BLE 5.4').models, [], 'a version number is not a model');
+// Family wildcards: each x is one digit, * any digits, matched from the start of a model word.
+const fam = q => run(q).map(e => e.model);
+assert.ok(fam('AP-7XX').length && fam('AP-7XX').every(m => /^AP-7\d\d(?!\d)/.test(m)), 'AP-7XX is the AP-7xx family');
+assert.ok(fam('AP7XX').length === fam('AP-7XX').length, 'with or without the hyphen');
+assert.ok(!fam('AP7XX').some(m => /^EAP/.test(m)), 'does not match inside EAP772');
+assert.ok(!fam('AP-5XX').includes('AP5020'), 'x is exactly one digit');
+assert.ok(fam('CW917X').length && fam('CW917X').every(m => /^CW917\d/.test(m)));
+assert.ok(fam('AP7*').every(m => /^AP-?7/.test(m)));
+assert.deepStrictEqual(fam('AP3020X'), ['AP3020X'], 'a real model ending in X is that model');
+assert.strictEqual(fam('AP-7XX or CW917X').length, fam('AP-7XX').length + fam('CW917X').length, 'families are OR');
 assert.strictEqual(parse('contech').recognized, false, 'nothing recognized keeps the old substring search');
 
 // Same kind is OR, different kinds AND, "not" excludes.
