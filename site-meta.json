@@ -381,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 153,
+   "title": "Fill AP RF profile gaps; connector_label + mating (draft)"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 147,
    "title": "Search: AP rules on the shared core (v2)"
   },
@@ -523,11 +528,6 @@
    "date": "2026-11-25",
    "pr": 123,
    "title": "Vendor-only mount & accessory images (re-audit)"
-  },
-  {
-   "date": "2026-11-24",
-   "pr": 122,
-   "title": "Antenna Finder links land on the results"
   }
  ]
 }
