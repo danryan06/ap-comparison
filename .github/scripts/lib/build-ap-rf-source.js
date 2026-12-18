@@ -316,7 +316,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA female',
-              mating: null,
+              mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
               path_groups: [
@@ -327,7 +327,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet: six RP-SMA female connectors (2x 2.4 GHz, 4x 5 GHz). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Aruba/HP AP-518: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997.'
     }));
   }
   {
@@ -1375,7 +1376,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'AccelTex Hubbell Mist AP27E compatibility lists ATS-03561 (RPSMA Plug) but Installation Type is cable/flush mount, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576.'
     }));
   }
   {
@@ -1399,7 +1401,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map.'
+      notes: 'Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map. AccelTex Hubbell Mist AP66E compatibility lists ATS-03478 (N-Style Plug) but it is cable-mounted, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578.'
     }));
   }
   {
@@ -1558,7 +1560,7 @@ function buildProfiles(aps) {
               interface_id: 'wifi-rpsma',
               family: 'rp-sma',
               connector_label: 'RP-SMA male',
-              mating: null,
+              mating: 'jack',
               connector_count: 4,
               rf_path_count: 4,
               path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
@@ -1569,7 +1571,7 @@ function buildProfiles(aps) {
               purpose: 'scan_radio',
               family: 'rp-sma',
               connector_label: 'RP-SMA male',
-              mating: null,
+              mating: 'jack',
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('scan', 1, ['2.4', '5'])],
@@ -1578,7 +1580,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label RP-SMA male; mating null under RP ambiguity (converted gender male would be plug). No direct_fit expected vs typical RP-SMA plug antennas until mating is settled.'
+      notes: 'Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label kept as RP-SMA male (RP wording ambiguity). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Mist AP32e: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997.'
     }));
   }
 
@@ -1964,11 +1966,11 @@ function buildProfiles(aps) {
       connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('gnss', 1, [])] }
   ], 'Datasheet: two NF dual band (2.4/5 GHz) connectors (DB0, DB1), two NF 6 GHz connectors (6G0, 6G1), one NF 2.4 GHz IoT connector (5 dBi antenna included), one NF GPS/GNSS connector (30 dBi antenna included).');
   simpleExternal('Juniper', 'AP43E', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA male', mating: null, connector_count: 4, rf_path_count: 4,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA male', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
-    { interface_id: 'scan-rpsma', purpose: 'scan_radio', family: 'rp-sma', connector_label: 'RP-SMA male', mating: null, connector_count: 2, rf_path_count: 2,
+    { interface_id: 'scan-rpsma', purpose: 'scan_radio', family: 'rp-sma', connector_label: 'RP-SMA male', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band-scan', 2, ['2.4', '5'])] }
-  ], 'Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label RP-SMA male; mating null under RP ambiguity. Explains no direct_fit vs typical RP-SMA plug antennas.');
+  ], 'Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label kept as RP-SMA male (RP wording ambiguity). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Mist AP43e: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997.');
   simpleExternal('Juniper', 'AP63E', ['2.4', '5'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] },
