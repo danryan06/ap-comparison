@@ -955,16 +955,14 @@
         const POWER_MODE_EXPLAINER =
           'LPI: low power indoor, no AFC needed. SP: standard power, higher power indoors or outdoors, requires an AFC service. Subordinate: can act as a 6 GHz mesh or wireless-uplink node under an LPI AP. These are FCC certifications; whether a mode is enabled also depends on the vendor\'s software.';
 
-        const appendPowerModePill = (parent, label, certified) => {
+        // Only modes the AP holds get a pill; a missing pill means not certified.
+        const appendPowerModePill = (parent, label) => {
           const pill = document.createElement('button');
           pill.type = 'button';
-          pill.className = 'pm-pill' + (certified ? ' pm-pill-on' : ' pm-pill-off');
-          pill.setAttribute('aria-pressed', certified ? 'true' : 'false');
-          if (certified) {
-            const check = iconSvg(CHECK_ICON, 12);
-            check.classList.add('pm-pill-check');
-            pill.appendChild(check);
-          }
+          pill.className = 'pm-pill pm-pill-on';
+          const check = iconSvg(CHECK_ICON, 12);
+          check.classList.add('pm-pill-check');
+          pill.appendChild(check);
           pill.appendChild(document.createTextNode(label));
           parent.appendChild(pill);
           return pill;
@@ -1024,11 +1022,9 @@
               if (!grant) {
                 // should not reach here for disabled
               } else {
-                triggers.push(appendPowerModePill(pills, 'LPI', grantHasClass(grant, '6ID')));
-                triggers.push(appendPowerModePill(pills, 'SP', grantHasClass(grant, '6SD')));
-                if (grantHasClass(grant, '6PP')) {
-                  triggers.push(appendPowerModePill(pills, 'Subordinate', true));
-                }
+                [['6ID', 'LPI'], ['6SD', 'SP'], ['6PP', 'Subordinate']].forEach(([code, label]) => {
+                  if (grantHasClass(grant, code)) triggers.push(appendPowerModePill(pills, label));
+                });
               }
               line.appendChild(pills);
               row.appendChild(line);
