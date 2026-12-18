@@ -380,6 +380,11 @@
  },
  "changes": [
   {
+   "date": "2026-12-18",
+   "pr": 145,
+   "title": "Add Wi-Fi generation filter to the main table"
+  },
+  {
    "date": "2026-12-17",
    "pr": 144,
    "title": "6 GHz power modes: show only held modes"
@@ -523,11 +528,6 @@
    "date": "2026-11-23",
    "pr": 111,
    "title": "Data: Extreme power profiles from vendor docs, MW08 weight, convention checks"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 109,
-   "title": "Shrink oversized product images and the favicon"
   }
  ]
 }
