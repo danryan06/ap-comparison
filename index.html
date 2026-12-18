@@ -61,6 +61,13 @@
           <option value="Outdoor">Outdoor</option>
           <option value="Wallplate">Wallplate</option>
         </select>
+        
+        <select id="filter-gen" class="filter-select" aria-label="Filter by Wi-Fi generation">
+          <option value="">All Wi-Fi Generations</option>
+          <option value="wifi7">Wi-Fi 7</option>
+          <option value="wifi6e">Wi-Fi 6E</option>
+          <option value="wifi6">Wi-Fi 6</option>
+        </select>
       </div>
       
       <!-- Action Buttons -->
@@ -150,7 +157,7 @@
 
     let apData = [];
     let currentQuery = '';
-    const currentFilters = { vendor: '', antenna: '', form: '' };
+    const currentFilters = { vendor: '', antenna: '', form: '', gen: '' };
     let currentSort = { key: 'vendor', dir: 'asc' };
     const TABLE_COLUMN_KEYS = [
       'vendor',
@@ -442,6 +449,7 @@
         if (currentFilters.vendor && entry.vendor !== currentFilters.vendor) return false;
         if (currentFilters.antenna && !antennaMatches(entry.antenna_type, currentFilters.antenna)) return false;
         if (currentFilters.form && (entry.form_factor || '').toLowerCase() !== currentFilters.form.toLowerCase()) return false;
+        if (currentFilters.gen && wifiGeneration(entry.wifi_gen_radios) !== currentFilters.gen) return false;
         if (!q) return true;
         const haystack =
           [
@@ -599,10 +607,10 @@
         td.innerHTML = `
           <div class="empty-state-enhanced">
             <h3>No APs match your criteria</h3>
-            <p>${currentQuery || currentFilters.vendor || currentFilters.antenna || currentFilters.form
+            <p>${currentQuery || currentFilters.vendor || currentFilters.antenna || currentFilters.form || currentFilters.gen
               ? 'Try adjusting your filters or search terms'
               : 'No APs defined yet. Add entries to ap_data.json.'}</p>
-            ${currentQuery || currentFilters.vendor || currentFilters.antenna || currentFilters.form
+            ${currentQuery || currentFilters.vendor || currentFilters.antenna || currentFilters.form || currentFilters.gen
               ? '<button class="btn-clear-filters" onclick="document.getElementById(\'reset-btn\').click()">Clear All Filters</button>'
               : ''}
           </div>
@@ -684,6 +692,7 @@
       currentFilters.vendor = params.get('v') || '';
       currentFilters.antenna = params.get('a') || '';
       currentFilters.form = params.get('f') || '';
+      currentFilters.gen = params.get('g') || '';
       const s = params.get('s');
       const d = params.get('d');
       if (s) currentSort.key = s;
@@ -701,6 +710,7 @@
       if (currentFilters.vendor) params.set('v', currentFilters.vendor);
       if (currentFilters.antenna) params.set('a', currentFilters.antenna);
       if (currentFilters.form) params.set('f', currentFilters.form);
+      if (currentFilters.gen) params.set('g', currentFilters.gen);
       if (currentSort.key !== 'vendor') params.set('s', currentSort.key);
       if (currentSort.dir !== 'asc') params.set('d', currentSort.dir);
       if (hiddenColumns.size > 0) params.set('cols', Array.from(hiddenColumns).join(','));
@@ -749,10 +759,12 @@
         const vendorEl = document.getElementById('filter-vendor');
         const antennaEl = document.getElementById('filter-antenna');
         const formEl = document.getElementById('filter-form');
+        const genEl = document.getElementById('filter-gen');
         if (searchEl) searchEl.value = currentQuery;
         if (vendorEl) vendorEl.value = currentFilters.vendor || '';
         if (antennaEl) antennaEl.value = currentFilters.antenna || '';
         if (formEl) formEl.value = currentFilters.form || '';
+        if (genEl) genEl.value = currentFilters.gen || '';
         buildColumnsPanel();
         // Validate data (console only; no banner here to avoid alarming users)
         renderTable();
@@ -861,6 +873,12 @@
         renderTable();
         updateUrl();
       });
+      const genEl = document.getElementById('filter-gen');
+      genEl.addEventListener('change', () => {
+        currentFilters.gen = genEl.value;
+        renderTable();
+        updateUrl();
+      });
 
       // Header sort click handlers
       document.querySelectorAll('th.sortable').forEach(th => {
@@ -920,6 +938,7 @@
         currentFilters.vendor = '';
         currentFilters.antenna = '';
         currentFilters.form = '';
+        currentFilters.gen = '';
         currentSort = { key: 'vendor', dir: 'asc' };
         const def = defaultHiddenColumns();
         hiddenColumns.clear();
@@ -929,10 +948,12 @@
         const vendorEl = document.getElementById('filter-vendor');
         const antennaEl = document.getElementById('filter-antenna');
         const formEl = document.getElementById('filter-form');
+        const genEl = document.getElementById('filter-gen');
         if (searchEl) searchEl.value = '';
         if (vendorEl) vendorEl.value = '';
         if (antennaEl) antennaEl.value = '';
         if (formEl) formEl.value = '';
+        if (genEl) genEl.value = '';
         buildColumnsPanel();
         renderTable();
         updateUrl();
