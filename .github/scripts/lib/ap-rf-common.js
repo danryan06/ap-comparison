@@ -101,6 +101,16 @@ function collectMissing(profile) {
       ) {
         missing.add(`${base}.connector.connector_label`);
       }
+      // Matching needs mating for standard coax (n, rp-sma, sma, rp-tnc, tnc, qn).
+      // connector_label is display-only and cannot complete a profile by itself.
+      // Proprietary families (dart, juniper-pin-block, vendor-proprietary / msoc) skip mating.
+      if (
+        family &&
+        taxonomy.standard_connector_families.includes(family) &&
+        (iface.connector.mating == null || iface.connector.mating === '')
+      ) {
+        missing.add(`${base}.connector.mating`);
+      }
       if (
         family &&
         taxonomy.proprietary_connector_families.includes(family) &&

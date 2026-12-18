@@ -185,24 +185,12 @@ Hypothesis to verify (do not change until confirmed): AP ports recorded as male 
 
 ## Step 2 + 3 results (filled on this branch)
 
-### Export completeness
+### Export completeness (after mating completeness fix)
 
-| Metric | Before | After |
+| Metric | Before (main) | After |
 |---|---:|---:|
 | Profiles | 88 | 88 |
-| Complete | 35 | 78 |
-| Incomplete | 53 | 10 |
+| Complete | 35 | 38 |
+| Incomplete | 53 | 50 |
 
-### Local antenna index (not committed to antenna-comparison)
-
-Built in `/tmp` against the new export. Matcher still reads `gender`, so the local copy projected `mating` jack→female / plug→male for counting only.
-
-| Metric | Before | After |
-|---|---:|---:|
-| `direct_fit` | 719 | 710 |
-| `review_required` | 6127 | 4616 |
-| APs with no direct_fit | 55 | 49 |
-
-### Remaining nulls
-
-See PR body. Ten incompletes left where vendor docs omit family, path_groups, or connector_label wording.
+Of the 50 incomplete, 40 are incomplete only because standard-coax `mating` is null (labels present). See PR body for the list. Antenna-site matcher still reads gender, so direct_fit/review counts are not reported here.

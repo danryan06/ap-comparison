@@ -5,7 +5,7 @@
  * Curated RF interface authoring for external-capable APs.
  * Facts are transcribed conservatively from reviewed catalog connector text + datasheet URLs.
  * connector_label is the datasheet wording (displayed). mating is plug|jack|null (match only).
- * Unsourced connector_label stays null and is listed under completeness.missing.
+ * Unsourced connector_label or (for standard coax) null mating is listed under completeness.missing.
  * Completeness flips to complete only when every hard field is evidenced from manufacturer docs.
  * Do not use this module for runtime free-text parsing of antenna_connectors.
  */

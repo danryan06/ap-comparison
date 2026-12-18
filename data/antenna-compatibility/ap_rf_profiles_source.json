@@ -90,8 +90,10 @@
       },
       "notes": "Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -272,8 +274,10 @@
       },
       "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1108,8 +1112,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1197,8 +1203,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1286,8 +1294,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1368,8 +1378,10 @@
       },
       "notes": "Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3).",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1662,8 +1674,10 @@
       },
       "notes": "Datasheet: A0 & A1 for the 2.4 GHz and 5 GHz radios, B0 & B1 for the 6 GHz radio; female RP-SMA.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1754,8 +1768,10 @@
       },
       "notes": "Datasheet: A0-A3 for the 2.4 GHz and 5 GHz radios, B0-B3 for the 6 GHz radio; female RP-SMA.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -1998,8 +2014,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -2090,8 +2108,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -2242,8 +2262,12 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.gnss-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.iot-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -3408,8 +3432,10 @@
       },
       "notes": "Same Catalyst 9120AX Series GSG topology as 9120AXE: four RP-TNC dual-band ports and a DART-4 smart antenna connector (mutually exclusive configs). RP-TNC connector_label beyond family not stated in GSG.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.mating"
+        ]
       }
     },
     {
@@ -4164,8 +4190,10 @@
       },
       "notes": "HIG: selectable internal directional or external N-type female ports (2x for 5/6 GHz radio) plus GNSS TNC. GNSS gender not stated on the HIG antenna table beyond TNC.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.external-n.external_interfaces.gnss-tnc.connector.mating"
+        ]
       }
     },
     {
@@ -4283,8 +4311,10 @@
       },
       "notes": "HIG: four RP-SMA jack connectors; ports 1-2 5 GHz 2x2 (port 1 also BLE/SIA), ports 3-4 5/6 GHz 2x2 (port 3 SIA). Separate GNSS SMA port; GNSS gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.gnss-sma.connector.mating"
+        ]
       }
     },
     {
@@ -4620,8 +4650,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -4722,8 +4754,10 @@
       },
       "notes": "Installation guide: ports 2 and 4 are RP-SMA connectors for 2.4 GHz-Full and 5 GHz-Full (2x ML-2452-APA2-02 ship); ports 1 and 3 are external integral-type antennas for 5 GHz-Low and 6 GHz-Full. Which ports each radio mode uses differs between the guide pages (Antenna Connectors lists ports 1 and 3 for 5 GHz in mode 2), so the per-mode port map needs review.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -4804,8 +4838,10 @@
       },
       "notes": "Datasheet: (4) external omnidirectional 2.4/5 GHz dual band antennas (RP SMA connectors). Jack/plug not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -4926,8 +4962,11 @@
       },
       "notes": "Wi-Fi 6 Antennas Guide: R1 antennas 1-2, R2 antennas 3-4, IoT BLE separate. Datasheet says RP SMA without jack/plug.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -5048,8 +5087,11 @@
       },
       "notes": "Wi-Fi 6 Antennas Guide / AP360e IG: R1 antennas 3-4, R2 antennas 1-2; fifth port is BLE. Mode table changes R1/R2 bands; default modeled as dual-band capable paths. Gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -5157,8 +5199,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -5267,8 +5311,10 @@
       },
       "notes": "External ports operate with permanently attached 6 GHz antennas simultaneously; IoT/5 GHz role on one path needs review.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -5391,8 +5437,11 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -5512,8 +5561,11 @@
       },
       "notes": "Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA connector_label not stated beyond family.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -5641,8 +5693,11 @@
       },
       "notes": "Wi-Fi 6 Antennas Guide: R1 antennas 5-6 (2.4), R2 antennas 1-4 (5 GHz 4x4), R3 sensor antennas 7-8. BLE separate. Gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -5876,8 +5931,10 @@
       },
       "notes": "Datasheet: 4x 2.4 GHz/5 GHz RPSMA connectors and 4x 5 GHz RPSMA connectors. Jack/plug not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -5997,8 +6054,10 @@
       },
       "notes": "Wi-Fi 6 Antennas Guide: antenna connector is reverse polarity SMA jack type. Mode 1 uses ports 1-4 dual-band; modes 2-3 also use ports 5-8 at 5 GHz. BLE separate; BLE gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -6166,8 +6225,13 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.gnss-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.lorawan-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.lte-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -6249,8 +6313,10 @@
       },
       "notes": "QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-sma.connector.mating"
+        ]
       }
     },
     {
@@ -6374,8 +6440,11 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -6464,8 +6533,10 @@
       },
       "notes": "QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Path groups follow shipped antenna band labels; BLE/ZigBee port not separately labeled for 432F. Gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -6577,8 +6648,11 @@
       },
       "notes": "QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). Gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.iot-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -6732,8 +6806,12 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.iot-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-scan-n.connector.mating"
+        ]
       }
     },
     {
@@ -6806,6 +6884,7 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-sma.connector.mating",
           "antenna_configurations.default.external_interfaces.wifi-sma.path_groups"
         ]
       }
@@ -6901,8 +6980,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -7026,8 +7107,11 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -7100,6 +7184,7 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating",
           "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
         ]
       }
@@ -7282,8 +7367,10 @@
       },
       "notes": null,
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -7396,8 +7483,11 @@
       },
       "notes": "Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label RP-SMA male; mating null under RP ambiguity (converted gender male would be plug). No direct_fit expected vs typical RP-SMA plug antennas until mating is settled.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -7649,8 +7739,11 @@
       },
       "notes": "Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label RP-SMA male; mating null under RP ambiguity. Explains no direct_fit vs typical RP-SMA plug antennas.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
@@ -8137,8 +8230,10 @@
       },
       "notes": "Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -8216,7 +8311,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.connector_label"
+          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.connector_label",
+          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.mating"
         ]
       }
     },
@@ -8765,8 +8861,10 @@
       },
       "notes": "Omada product page: 4x External N-Type Omni Antennas (dual-band, included). AP port gender not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       }
     },
     {
@@ -9086,8 +9184,10 @@
       },
       "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Jack/plug not stated.",
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       }
     },
     {
