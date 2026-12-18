@@ -13,8 +13,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -103,8 +102,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -389,8 +387,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -412,7 +409,7 @@
               "connector": {
                 "family": "n",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 8,
@@ -464,12 +461,10 @@
         "antenna_connectors": "8× N-type (4× 5 GHz, 4× 2.4/5 GHz dual-band)",
         "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf"
       },
-      "notes": null,
+      "notes": "User guide: N-type female Wi-Fi ports.",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -556,8 +551,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -725,8 +719,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -988,8 +981,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1070,8 +1062,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1159,8 +1150,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1248,8 +1238,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1330,8 +1319,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1419,8 +1407,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2466,7 +2453,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -2499,10 +2504,8 @@
       },
       "notes": "Hardware twin of Cisco CW9174E; distinct ap_id and claim provenance.",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -2739,8 +2742,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2767,7 +2769,34 @@
               },
               "connector_count": 6,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "client-dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 1,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "ble",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -2796,12 +2825,11 @@
         "antenna_connectors": "6× RP-TNC",
         "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet"
       },
-      "notes": null,
+      "notes": "Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC; AP connector gender not stated.",
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rptnc.path_groups"
+          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.gender"
         ]
       }
     },
@@ -2814,8 +2842,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2896,8 +2923,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2971,8 +2997,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3055,8 +3080,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3126,7 +3150,17 @@
               },
               "connector_count": 1,
               "rf_path_count": 4,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "slot0-flexible",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -3157,11 +3191,10 @@
         "antenna_connectors": "4× RP-TNC (4× 2.4/5 GHz) + 1× 4-port Smart Antenna (DART) connector",
         "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html"
       },
-      "notes": "Two mutually exclusive interface options modeled as configurations; confirm active config before matching.",
+      "notes": "Two mutually exclusive interface options modeled as configurations; confirm active config before matching. DART-4 serves Slot 0 (flexible dual-band). RP-TNC gender not stated in GSG.",
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.dart-4.external_interfaces.dart-4.path_groups",
           "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.gender"
         ]
       }
@@ -3175,8 +3208,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3286,8 +3318,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3361,8 +3392,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3389,7 +3419,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five-secondary",
+                  "count": 4,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -3420,12 +3468,10 @@
         "antenna_connectors": "1× 8-port Smart Antenna (DART-8) connector",
         "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat-9130-ser-ap-ds-cte-en.html"
       },
-      "notes": "DART-8; detailed per-path band topology left incomplete in v1.",
+      "notes": "DART-8; Deployment Guide: A-D dual-band, E-H secondary 5 GHz.",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -3585,7 +3631,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -3616,12 +3680,10 @@
         "antenna_connectors": "1× 8-port Smart Antenna (DART-8) connector",
         "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html"
       },
-      "notes": "DART-8 multiport; per-path bands not authored in v1.",
+      "notes": "DART-8 multiport; CW9174 Deployment Guide: ports A-D 6 GHz, E-H 2.4/5.",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -4108,12 +4170,31 @@
               "connector": {
                 "family": "n",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 8,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five-six",
+                  "count": 4,
+                  "bands": [
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -4129,7 +4210,7 @@
               "connector": {
                 "family": "tnc",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 1,
@@ -4170,14 +4251,10 @@
         "antenna_connectors": "8× N-type (Wi-Fi) + 1× TNC (GNSS)",
         "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html"
       },
-      "notes": "Wi-Fi path band map not published in catalog connector text.",
+      "notes": "HIG: N-type female Wi-Fi ports 1-4 dual-band, ports 5-8 5/6; TNC female GNSS.",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.gnss-tnc.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -4491,8 +4568,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -4575,8 +4651,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -4681,8 +4756,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5102,8 +5176,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5130,7 +5203,25 @@
               },
               "connector_count": 6,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "r1-r2-shared",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "r3",
+                  "count": 2,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -5189,13 +5280,12 @@
         "antenna_connectors": "7× RP-SMA (6× Wi-Fi, 1× BLE)",
         "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/8575c683463142ea8e0b9685b38e9a28?v=531b8602"
       },
-      "notes": "Datasheet: 6 RP-SMA connectors for 4x4 5 GHz + 2x2 2.4 GHz radios. The per-connector band map is not published, and Extreme lists both dual-band dipoles and quad-feed antennas for this AP, so the 6 ports are likely not one uniform group. Left without path groups.",
+      "notes": "Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA genders not stated.",
       "completeness": {
         "status": "incomplete",
         "missing": [
           "antenna_configurations.default.external_interfaces.ble-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
         ]
       }
     },
@@ -5208,8 +5298,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5456,8 +5545,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5548,8 +5636,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6034,8 +6121,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6109,8 +6195,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6380,8 +6465,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6677,8 +6761,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6752,8 +6835,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6937,8 +7019,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7102,7 +7183,17 @@
               },
               "connector_count": 1,
               "rf_path_count": 4,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -7123,7 +7214,16 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 6,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -7153,13 +7253,10 @@
         "antenna_connectors": "None (internal directional antennas); optional pluggable external antenna connectors: 2.4/5 GHz (4-pin) and 6 GHz (6-pin)",
         "datasheet_url": "https://www.hpe.com/psnow/doc/a50014091enw"
       },
-      "notes": "Pin-block path counts are approximate from pin naming; path groups left empty until vendor topology is confirmed.",
+      "notes": "Pluggable pin blocks: 4-pin 2.4/5 and 6-pin 6 GHz (datasheet / Hubbell ATS-02624).",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.pluggable-blocks.external_interfaces.dual-band-4pin.path_groups",
-          "antenna_configurations.pluggable-blocks.external_interfaces.six-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -7171,8 +7268,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7344,7 +7440,26 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [
@@ -7380,12 +7495,10 @@
         "antenna_connectors": "Two pluggable antenna connectors: 2.4/5 (4 pin), 6+Scan (6 pin)",
         "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap45-datasheet.pdf"
       },
-      "notes": "Proprietary pin blocks cannot be reduced to N× standard coax; exact RF-path topology incomplete.",
+      "notes": "Proprietary pin blocks: 4-pin 2.4/5 and 6-pin 6+Scan (datasheet / AccelTex 10MPC).",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.six-scan-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -7426,7 +7539,18 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "tri-band",
+                  "count": 6,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -7447,7 +7571,26 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -7506,13 +7649,10 @@
         "antenna_connectors": "Three pluggable antenna connectors: 2.4/5/6 GHz (6 pin), 6 GHz + Scan (6 pin), and 5 GHz (4 pin)",
         "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf"
       },
-      "notes": "Three proprietary pin blocks; path-band maps incomplete where not stated.",
+      "notes": "Three proprietary pin blocks: 6MPC tri-band, 6MPC 6+Scan, 4-pin 5 GHz (JP AP47E guide).",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.six-scan-6pin.path_groups",
-          "antenna_configurations.default.external_interfaces.tri-band-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       }
     },
     {
@@ -7524,8 +7664,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7791,8 +7930,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7882,8 +8020,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "selectable",
       "antenna_configurations": [
@@ -7921,7 +8058,7 @@
             {
               "interface_id": "wifi-n",
               "purpose": "client_radio",
-              "requirement": "optional",
+              "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
                 "family": "n",
@@ -7971,7 +8108,7 @@
         "antenna_connectors": "2× N-type (for optional external antenna; internal 120° sector otherwise)",
         "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/t350/ds-ruckus-t350.pdf"
       },
-      "notes": null,
+      "notes": "Datasheet/QSG: internal 120 deg sector or external N-type female Wi-Fi ports (2).",
       "completeness": {
         "status": "complete",
         "missing": []
@@ -7986,8 +8123,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "selectable",
       "antenna_configurations": [
@@ -8025,7 +8161,7 @@
             {
               "interface_id": "wifi-n",
               "purpose": "client_radio",
-              "requirement": "optional",
+              "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
                 "family": "n",
@@ -8075,7 +8211,7 @@
         "antenna_connectors": "4× N-type (for optional external antennas; internal 120° sector otherwise)",
         "datasheet_url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db"
       },
-      "notes": null,
+      "notes": "Datasheet/QSG: internal 120 deg sector or external N-type female Wi-Fi ports (4).",
       "completeness": {
         "status": "complete",
         "missing": []
@@ -8090,8 +8226,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -8165,8 +8300,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -8249,8 +8383,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [

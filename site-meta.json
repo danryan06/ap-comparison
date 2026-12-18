@@ -381,6 +381,16 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 149,
+   "title": "Port AP RF connector fills from antenna-comparison #84"
+  },
+  {
+   "date": "2026-12-18",
+   "pr": 148,
+   "title": "RF export: Wi-Fi 6 APs were exported with a 6 GHz band"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 146,
    "title": "Prototype: plain-language search on the AP table"
   },
@@ -518,16 +528,6 @@
    "date": "2026-11-23",
    "pr": 119,
    "title": "Data: environmental certifications for hardened APs, IP ratings, HazLoc wording"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 118,
-   "title": "Data: 802.3bt (class not stated) where the vendor gives no class"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 117,
-   "title": "Guide: certification-based hardened rule, Wi-Fi formats in use"
   }
  ]
 }

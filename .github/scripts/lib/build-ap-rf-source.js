@@ -142,6 +142,7 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              gender: 'female',
               connector_count: 8,
               rf_path_count: 8,
               path_groups: [
@@ -152,7 +153,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'User guide: N-type female Wi-Fi ports.'
     }));
   }
 
@@ -527,7 +529,10 @@ function buildProfiles(aps) {
           variant: 'dart-8',
           connector_count: 1,
           rf_path_count: 8,
-          path_groups: [],
+          path_groups: [
+            pathGroup('six', 4, ['6']),
+            pathGroup('dual-band', 4, ['2.4', '5'])
+          ],
           source_ids: defaultSourceIds(ap),
           capabilities: ['self_identifying']
         })
@@ -535,7 +540,7 @@ function buildProfiles(aps) {
     })
   ];
   pushCiscoTwin('Cisco', 'CW9174E', 'external_only', cw9174eConfigs, 'cisco:cw9174e',
-    'DART-8 multiport; per-path bands not authored in v1.');
+    'DART-8 multiport; CW9174 Deployment Guide: ports A-D 6 GHz, E-H 2.4/5.');
   pushCiscoTwin('Cisco Meraki', 'CW9174E', 'external_only', cw9174eConfigs, 'cisco:cw9174e',
     'Hardware twin of Cisco CW9174E; distinct ap_id and claim provenance.');
 
@@ -671,9 +676,13 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
+              gender: 'female',
               connector_count: 8,
               rf_path_count: 8,
-              path_groups: [],
+              path_groups: [
+                pathGroup('dual-band', 4, ['2.4', '5']),
+                pathGroup('five-six', 4, ['5', '6'])
+              ],
               source_ids: defaultSourceIds(ap)
             }),
             iface({
@@ -681,6 +690,7 @@ function buildProfiles(aps) {
               purpose: 'gnss',
               requirement: 'not_part_of_wifi_antenna_solution',
               family: 'tnc',
+              gender: 'female',
               connector_count: 1,
               rf_path_count: 1,
               path_groups: [pathGroup('gnss', 1, [])],
@@ -689,7 +699,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Wi-Fi path band map not published in catalog connector text.'
+      notes: 'HIG: N-type female Wi-Fi ports 1-4 dual-band, ports 5-8 5/6; TNC female GNSS.'
     }));
   }
   {
@@ -747,14 +757,16 @@ function buildProfiles(aps) {
               variant: 'dart-4',
               connector_count: 1,
               rf_path_count: 4,
-              path_groups: [],
+              path_groups: [
+                pathGroup('slot0-flexible', 4, ['2.4', '5'])
+              ],
               source_ids: defaultSourceIds(ap),
               capabilities: ['self_identifying']
             })
           ]
         })
       ],
-      notes: 'Two mutually exclusive interface options modeled as configurations; confirm active config before matching.'
+      notes: 'Two mutually exclusive interface options modeled as configurations; confirm active config before matching. DART-4 serves Slot 0 (flexible dual-band). RP-TNC gender not stated in GSG.'
     }));
   }
   {
@@ -772,14 +784,17 @@ function buildProfiles(aps) {
               variant: 'dart-8',
               connector_count: 1,
               rf_path_count: 8,
-              path_groups: [],
+              path_groups: [
+                pathGroup('dual-band', 4, ['2.4', '5']),
+                pathGroup('five-secondary', 4, ['5'])
+              ],
               source_ids: defaultSourceIds(ap),
               capabilities: ['self_identifying']
             })
           ]
         })
       ],
-      notes: 'DART-8; detailed per-path band topology left incomplete in v1.'
+      notes: 'DART-8; Deployment Guide: A-D dual-band, E-H secondary 5 GHz.'
     }));
   }
 
@@ -797,12 +812,17 @@ function buildProfiles(aps) {
               family: 'rp-tnc',
               connector_count: 6,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [
+                pathGroup('client-dual-band', 4, ['2.4', '5']),
+                pathGroup('scan', 1, ['2.4', '5']),
+                pathGroup('ble', 1, ['2.4'])
+              ],
               source_ids: defaultSourceIds(ap)
             })
           ]
         })
-      ]
+      ],
+      notes: 'Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC; AP connector gender not stated.'
     }));
   }
   {
@@ -986,7 +1006,10 @@ function buildProfiles(aps) {
               family: 'rp-sma',
               connector_count: 6,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [
+                pathGroup('r1-r2-shared', 4, ['2.4', '5']),
+                pathGroup('r3', 2, ['5'])
+              ],
               source_ids: defaultSourceIds(ap)
             }),
             iface({
@@ -1002,9 +1025,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Datasheet: 6 RP-SMA connectors for 4x4 5 GHz + 2x2 2.4 GHz radios. The per-connector ' +
-        'band map is not published, and Extreme lists both dual-band dipoles and quad-feed antennas ' +
-        'for this AP, so the 6 ports are likely not one uniform group. Left without path groups.'
+      notes: 'Extreme WiFi6 Antennas Guide: R1/R2 on sockets 1-4, R3 on 5-6; BLE separate. RP-SMA genders not stated.'
     }));
   }
   {
@@ -1317,7 +1338,7 @@ function buildProfiles(aps) {
               variant: '4-pin-2.4-5',
               connector_count: 1,
               rf_path_count: 4,
-              path_groups: [],
+              path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])],
               source_ids: defaultSourceIds(ap)
             }),
             iface({
@@ -1327,13 +1348,13 @@ function buildProfiles(aps) {
               variant: '6-pin-6',
               connector_count: 1,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [pathGroup('six', 6, ['6'])],
               source_ids: defaultSourceIds(ap)
             })
           ]
         })
       ],
-      notes: 'Pin-block path counts are approximate from pin naming; path groups left empty until vendor topology is confirmed.'
+      notes: 'Pluggable pin blocks: 4-pin 2.4/5 and 6-pin 6 GHz (datasheet / Hubbell ATS-02624).'
     }));
   }
   {
@@ -1361,7 +1382,10 @@ function buildProfiles(aps) {
               variant: '6-pin-6-scan',
               connector_count: 1,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [
+                pathGroup('six', 4, ['6']),
+                pathGroup('scan', 2, ['2.4', '5', '6'])
+              ],
               source_ids: defaultSourceIds(ap),
               restrictions: [
                 {
@@ -1375,7 +1399,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Proprietary pin blocks cannot be reduced to N× standard coax; exact RF-path topology incomplete.'
+      notes: 'Proprietary pin blocks: 4-pin 2.4/5 and 6-pin 6+Scan (datasheet / AccelTex 10MPC).'
     }));
   }
   {
@@ -1393,7 +1417,7 @@ function buildProfiles(aps) {
               variant: '6-pin-2.4-5-6',
               connector_count: 1,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [pathGroup('tri-band', 6, ['2.4', '5', '6'])],
               source_ids: defaultSourceIds(ap)
             }),
             iface({
@@ -1403,7 +1427,10 @@ function buildProfiles(aps) {
               variant: '6-pin-6-scan',
               connector_count: 1,
               rf_path_count: 6,
-              path_groups: [],
+              path_groups: [
+                pathGroup('six', 4, ['6']),
+                pathGroup('scan', 2, ['2.4', '5', '6'])
+              ],
               source_ids: defaultSourceIds(ap)
             }),
             iface({
@@ -1419,7 +1446,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Three proprietary pin blocks; path-band maps incomplete where not stated.'
+      notes: 'Three proprietary pin blocks: 6MPC tri-band, 6MPC 6+Scan, 4-pin 5 GHz (JP AP47E guide).'
     }));
   }
   {
@@ -1545,7 +1572,7 @@ function buildProfiles(aps) {
           external_interfaces: [
             iface({
               interface_id: 'wifi-n',
-              requirement: 'optional',
+              requirement: 'required',
               family: 'n',
               gender: 'female',
               connector_count: 2,
@@ -1555,7 +1582,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet/QSG: internal 120 deg sector or external N-type female Wi-Fi ports (2).'
     }));
   }
   {
@@ -1586,7 +1614,7 @@ function buildProfiles(aps) {
           external_interfaces: [
             iface({
               interface_id: 'wifi-n',
-              requirement: 'optional',
+              requirement: 'required',
               family: 'n',
               gender: 'female',
               connector_count: 4,
@@ -1596,7 +1624,8 @@ function buildProfiles(aps) {
             })
           ]
         })
-      ]
+      ],
+      notes: 'Datasheet/QSG: internal 120 deg sector or external N-type female Wi-Fi ports (4).'
     }));
   }
 

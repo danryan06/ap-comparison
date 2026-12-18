@@ -2,6 +2,8 @@
 
 Use this template when submitting new AP entries. Every factual value must come from vendor documentation.
 
+Save `ap_data.json` as UTF-8: write characters such as °, × and é as themselves, not as `\u00b0`-style escapes, and keep the file's 2-space indentation and trailing newline. CI rejects escaped characters (`check-json-utf8.js`). Agents: see AGENTS.md.
+
 There are two template files:
 
 - `ap_template.json` is the core entry: the required fields plus `image_url`. Copy it and replace the sample values.
