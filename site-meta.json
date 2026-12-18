@@ -381,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 146,
+   "title": "Prototype: plain-language search on the AP table"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 145,
    "title": "Add Wi-Fi generation filter to the main table"
   },
@@ -523,11 +528,6 @@
    "date": "2026-11-23",
    "pr": 117,
    "title": "Guide: certification-based hardened rule, Wi-Fi formats in use"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 111,
-   "title": "Data: Extreme power profiles from vendor docs, MW08 weight, convention checks"
   }
  ]
 }
