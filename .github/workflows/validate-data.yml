@@ -59,6 +59,8 @@ jobs:
         run: node .github/scripts/test-gen-filter.js
       - name: Test plain-language search
         run: node .github/scripts/test-smart-search.js
+      - name: Test RF export bands
+        run: node .github/scripts/test-rf-bands.js
       - name: Test 6 GHz power-mode helpers
         run: node .github/scripts/test-power-modes.js
       - name: Test data validator rules
