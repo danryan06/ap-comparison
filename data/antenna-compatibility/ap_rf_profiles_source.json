@@ -13,8 +13,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -103,8 +102,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -389,8 +387,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -556,8 +553,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -725,8 +721,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -988,8 +983,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1070,8 +1064,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1159,8 +1152,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1248,8 +1240,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1330,8 +1321,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -1419,8 +1409,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2739,8 +2728,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2814,8 +2802,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2896,8 +2883,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -2971,8 +2957,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3055,8 +3040,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3175,8 +3159,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3286,8 +3269,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -3361,8 +3343,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -4491,8 +4472,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -4575,8 +4555,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -4681,8 +4660,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5102,8 +5080,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5208,8 +5185,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5456,8 +5432,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -5548,8 +5523,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6034,8 +6008,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6109,8 +6082,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6380,8 +6352,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6677,8 +6648,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6752,8 +6722,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -6937,8 +6906,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7171,8 +7139,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7524,8 +7491,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7791,8 +7757,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -7882,8 +7847,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "selectable",
       "antenna_configurations": [
@@ -7986,8 +7950,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "selectable",
       "antenna_configurations": [
@@ -8090,8 +8053,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -8165,8 +8127,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [
@@ -8249,8 +8210,7 @@
       "status": "active",
       "supported_bands": [
         "2.4",
-        "5",
-        "6"
+        "5"
       ],
       "antenna_architecture": "external_only",
       "antenna_configurations": [

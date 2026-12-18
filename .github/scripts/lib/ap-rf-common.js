@@ -56,8 +56,12 @@ function isExternalCapable(entry) {
   return types.some(t => String(t).toLowerCase() === 'external');
 }
 
+// Bands come from the parentheses ("Wi-Fi 6 (2.4/5)"), not the generation name: the "6" in
+// "Wi-Fi 6" is not a 6 GHz radio. Text without parentheses is read whole.
 function bandsFromWifiGen(wifiGenRadios) {
-  const text = String(wifiGenRadios || '').toLowerCase();
+  const raw = String(wifiGenRadios || '').toLowerCase();
+  const paren = raw.match(/\(([^)]*)\)/);
+  const text = paren ? paren[1] : raw.replace(/wi-?fi\s*\d+e?/g, ' ');
   const bands = [];
   if (/\b2\.4\b/.test(text)) bands.push('2.4');
   if (/\b5\b/.test(text)) bands.push('5');
