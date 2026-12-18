@@ -85,7 +85,17 @@ const ar = parse(q).criteria.find(c => c.label === 'Aruba');
 assert.strictEqual(S.removeSpan(q, ar.start, ar.end), 'outdoor wifi 7');
 
 // The page loads the parser after ap-format.js and has a place for the chips.
-assert.ok(/<script src="ap-format\.js[^"]*"><\/script>\s*<script src="smart-search\.js[^"]*"><\/script>/.test(html));
+assert.ok(/<script src="ap-format\.js[^"]*"><\/script>\s*<script src="search-core\.js[^"]*"><\/script>\s*<script src="smart-search\.js[^"]*"><\/script>/.test(html),
+  'ap-format.js, then the shared core, then the AP rules');
+
+// The shared core: same file as the switch and antenna sites (version 2), loaded as a plain script.
+const coreSrc = fs.readFileSync(path.join(root, 'search-core.js'), 'utf8');
+assert.ok(/SEARCH_CORE_VERSION 2\./.test(coreSrc) && require('../../search-core.js').SEARCH_CORE_VERSION === 2);
+assert.ok(!/^\s*(export|import)\s/m.test(coreSrc), 'core has no import/export');
+
+// What the shared core adds: "not" before a model, and SKUs read whole before any rule.
+assert.ok(!run('aruba not AP-735 wifi 7').some(e => e.model === 'AP-735') && run('aruba not AP-735 wifi 7').length > 0);
+assert.deepStrictEqual(parse('AP-735').criteria, [], 'a model name is not read as specs');
 assert.ok(/id="search-understood"/.test(html));
 
 console.log('Plain-language search tests passed.');

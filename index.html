@@ -154,7 +154,8 @@
   <button id="compare-fab" class="btn-primary floating-compare" style="display:none;" type="button" disabled>Compare (0)</button>
 
   <script src="ap-format.js?v=11"></script>
-  <script src="smart-search.js?v=1"></script>
+  <script src="search-core.js?v=2"></script>
+  <script src="smart-search.js?v=2"></script>
   <script>
     // Path to the data file in your repo root
     const DATA_URL = 'ap_data.json';
@@ -176,44 +177,14 @@
       renderSmartChips();
     }
     function renderSmartChips() {
-      const box = document.getElementById('search-understood');
-      if (!box) return;
-      const p = smart.parsed;
-      box.textContent = '';
-      if (!p || !p.recognized) { box.hidden = true; return; }
-      box.hidden = false;
-      const chip = (label, start, end, cls) => {
-        const el = document.createElement('span');
-        el.className = 'sq-chip' + (cls ? ' ' + cls : '');
-        el.appendChild(document.createTextNode(label));
-        const x = document.createElement('button');
-        x.type = 'button';
-        x.className = 'sq-chip-x';
-        x.setAttribute('aria-label', 'Remove ' + label);
-        x.textContent = '\u00d7';
-        x.addEventListener('click', () => {
-          currentQuery = SmartSearch.removeSpan(currentQuery, start, end);
-          const searchEl = document.getElementById('search');
-          if (searchEl) searchEl.value = currentQuery;
-          renderTable();
-          updateUrl();
-        });
-        el.appendChild(x);
-        return el;
-      };
-      const lead = document.createElement('span');
-      lead.className = 'sq-lead';
-      lead.textContent = 'Searching for:';
-      box.appendChild(lead);
-      p.criteria.forEach(c => box.appendChild(chip(c.label, c.start, c.end)));
-      p.models.forEach(m => box.appendChild(chip(m.label, m.start, m.end)));
-      if (p.ignored.length) {
-        const ig = document.createElement('span');
-        ig.className = 'sq-lead sq-lead-ignored';
-        ig.textContent = 'Not used:';
-        box.appendChild(ig);
-        p.ignored.forEach(w => box.appendChild(chip(w.text, w.start, w.end, 'sq-chip-ignored')));
-      }
+      // Chips come from search-core.js, the same on all three sites.
+      SmartSearch.renderChips(document.getElementById('search-understood'), smart.parsed, (start, end) => {
+        currentQuery = SmartSearch.removeSpan(currentQuery, start, end);
+        const searchEl = document.getElementById('search');
+        if (searchEl) searchEl.value = currentQuery;
+        renderTable();
+        updateUrl();
+      });
     }
     const currentFilters = { vendor: '', antenna: '', form: '', gen: '' };
     let currentSort = { key: 'vendor', dir: 'asc' };
