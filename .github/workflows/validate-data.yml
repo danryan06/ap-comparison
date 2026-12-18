@@ -45,6 +45,8 @@ jobs:
           node-version: '22'
       - name: Validate AP data
         run: node .github/scripts/validate-data.js
+      - name: Check JSON files are UTF-8 (no \u escapes)
+        run: node .github/scripts/check-json-utf8.js
       - name: Validate site data and assets
         run: node .github/scripts/validate-site.js
       - name: Validate AP RF compatibility export
