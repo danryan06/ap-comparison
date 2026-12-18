@@ -218,14 +218,15 @@ function buildSchema(taxonomy) {
       connector: {
         type: 'object',
         additionalProperties: false,
-        required: ['family', 'variant', 'gender', 'orientation'],
+        required: ['family', 'variant', 'connector_label', 'mating', 'orientation'],
         properties: {
           family: { type: 'string', enum: taxonomy.connector_families },
           variant: { type: ['string', 'null'] },
-          gender: {
+          connector_label: { type: ['string', 'null'], minLength: 1 },
+          mating: {
             anyOf: [
               { type: 'null' },
-              { type: 'string', enum: taxonomy.genders }
+              { type: 'string', enum: taxonomy.matings }
             ]
           },
           orientation: { type: ['string', 'null'] }

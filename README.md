@@ -159,7 +159,7 @@ node .github/scripts/generate-ap-rf-export.js
 node .github/scripts/validate-ap-rf-export.js
 ```
 
-Existing browse/detail/compare display fields are unchanged. Profiles mark unsourced mating facts (for example connector gender) under `completeness.missing` so consumers can require review instead of guessing.
+Existing browse/detail/compare display fields are unchanged. Profiles mark unsourced connector facts under `completeness.missing` so consumers can require review instead of guessing. `connector_label` is display-only; `mating` (`plug`/`jack`/`null`) is for matching only and is never displayed. For standard coax families, a null `mating` keeps the profile incomplete (a present label alone does not complete it). Proprietary families do not require `mating`.
 
 ### Browser Support
 

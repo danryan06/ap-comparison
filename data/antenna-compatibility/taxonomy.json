@@ -1,6 +1,6 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "bands": ["2.4", "5", "5-lower", "5-upper", "6"],
   "antenna_architectures": [
     "integrated_only",
@@ -41,7 +41,7 @@
     "juniper-pin-block",
     "vendor-proprietary"
   ],
-  "genders": ["male", "female"],
+  "matings": ["plug", "jack"],
   "standard_connector_families": [
     "rp-sma",
     "sma",
