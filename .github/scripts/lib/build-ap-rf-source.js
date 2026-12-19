@@ -1881,13 +1881,14 @@ function buildProfiles(aps) {
       path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
   ], 'QuickStart guide: ships dipoles with RP SMA plug. AP connector_label RP-SMA; mating jack from listed mating antenna plugs.');
   simpleExternal('Fortinet', 'FAP-U432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 11, rf_path_count: 11,
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 10, rf_path_count: 10,
       path_groups: [
         pathGroup('dual-band', 6, ['2.4', '5']),
-        pathGroup('five', 4, ['5']),
-        pathGroup('ble-zigbee', 1, ['2.4'])
-      ] }
-  ], 'QuickStart guide: supports 11 external N-Type antennas; box lists 2.4 GHz / 5 GHz / dual-band antennas without per-port counts (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a56c59a0-5d77-11ec-bdf2-fa163e15d75b/FortiAP-U432F-234F.pdf). Path map from FCC ID TVE-4111BBE0671 antenna table: Radio 1 Ant 1-4 dual-band 2.4/5; Radio 2 Ant 5-8 5 GHz only; Radio 3 Ant 9-10 dual-band 2.4/5; Ant 11 BT/Zigbee only (https://fccid.ai/m/e358d4780d8c23158e486aac0c45d598fc16771073d348f4f0554eecac6d8abf.pdf). Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas.');
+        pathGroup('five', 4, ['5'])
+      ] },
+    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
+      connector_label: 'N-Type', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
+  ], 'QuickStart guide: supports 11 external N-Type antennas (Ant 11 BT/Zigbee is modeled as a separate iot-n port, so the Wi-Fi interface is Ant 1-10); box lists 2.4 GHz / 5 GHz / dual-band antennas without per-port counts (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a56c59a0-5d77-11ec-bdf2-fa163e15d75b/FortiAP-U432F-234F.pdf). Path map from FCC ID TVE-4111BBE0671 antenna table: Radio 1 Ant 1-4 dual-band 2.4/5; Radio 2 Ant 5-8 5 GHz only; Radio 3 Ant 9-10 dual-band 2.4/5; Ant 11 BT/Zigbee only (https://fccid.ai/m/e358d4780d8c23158e486aac0c45d598fc16771073d348f4f0554eecac6d8abf.pdf). Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas.');
   simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
