@@ -380,6 +380,11 @@
  },
  "changes": [
   {
+   "date": "2026-12-19",
+   "pr": 156,
+   "title": "Fill last AP connector-family gaps"
+  },
+  {
    "date": "2026-12-18",
    "pr": 155,
    "title": "Fill remaining AP RF review gaps from vendor docs"
@@ -523,11 +528,6 @@
    "date": "2026-11-26",
    "sha": "d4bdbb7",
    "title": "Fresh take: ruled detail sheet, provenance, family strip, reworked Finder"
-  },
-  {
-   "date": "2026-11-26",
-   "sha": "0667936",
-   "title": "Reskin to match switchcomparison.com"
   }
  ]
 }
