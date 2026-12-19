@@ -1758,7 +1758,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Connector family unpublished; consumers must return review_required. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found on Meter MW09 hardware docs.'
+      notes: 'Meter MW09 hardware docs: 4 detachable antennas (2x 2.4 GHz, 2x 5 GHz) with path map; connector family not named on docs.meter.com. FCC ID 2AVVV-MW09 test report 15.203: Antenna connector is brass not a standard connector (https://fccid.ai/m/10001b3e2c055c67457df7657159d43c34f93666eeb5f80683adf7c44811038c.pdf). Left as vendor-proprietary/unpublished. Mating left null (proprietary family; no Plug listing).'
     }));
   }
 
@@ -1784,7 +1784,7 @@ function buildProfiles(aps) {
   simpleExternal('Alcatel-Lucent', 'AP1322', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA female', mating: null, connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5']), pathGroup('five', 2, ['5'])] }
-  ], 'Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz. Mating left null: RP female alone is ambiguous; OmniAccess Stellar Antenna Guide ANT-O-6 listed for AP1322 says Connector RPSMA-J (not Plug); datasheet product photo has antennas attached so port threads are not visible; no AccelTex Plug listing found.');
+  ], 'Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz (https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf). Mating left null: RP female alone is ambiguous for RP-SMA; OmniAccess Stellar Antenna Guide ANT-O-6 listed for AP1322 says Connector RPSMA-J (not Plug) (https://www.al-enterprise.com/api/media/file/omniaccess-stellar-antenna-guide-en.pdf); older VoWLAN Design Guide lists ANT-O-6 as 1x RP-SMA/m which conflicts with RPSMA-J and is not the word Plug; datasheet product photo has antennas attached so port threads are not visible; no AccelTex Plug listing found.');
   simpleExternal('Alcatel-Lucent', 'AP1362', ['2.4', '5'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-type female', mating: 'jack', connector_count: 6, rf_path_count: 6,
       path_groups: [pathGroup('five', 4, ['5']), pathGroup('two-four', 2, ['2.4'])] }
@@ -1870,45 +1870,57 @@ function buildProfiles(aps) {
       ] }
   ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-8065-P-N (N-Type Male / N-male) install scheme for FAP-432F.');
   simpleExternal('Fortinet', 'FAP-433F', ['2.4', '5'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'FortiAP Series datasheet: FAP-433F has 5 External (RP-SMA) antennas / Antenna Type Support RP-SMA (5 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. connector_count 1 remains a schema placeholder; path_groups left empty (QSG does not state band map). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports.');
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 5, rf_path_count: 5,
+      path_groups: [
+        pathGroup('dual-band', 4, ['2.4', '5']),
+        pathGroup('scan', 1, ['2.4', '5'])
+      ] }
+  ], 'FortiAP Series datasheet: FAP-433F has 5 External (RP-SMA) antennas / Antenna Type Support RP-SMA (5 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. FAP-431F/433F QSG Antenna Installation (FAP-433F only): A1-A4 labeled 2.4/5.0GHz (Radio1/Radio2); A5 labeled Scanning at 2.4/5.0GHz (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/bfec28b6-b9c0-11ea-8b7d-00505692583a/FAP-431F-433F-QSG.pdf). Same A1-A4 service / A5 scan map in Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R and FANT-04ABGN-0606-P-R install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf. Mating jack from those FANT antennas (RPSMA Plug on leads); QSG Contents figure also shows external threads on AP ports.');
   simpleExternal('Fortinet', 'FAP-U433F', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 10, rf_path_count: 10,
       path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }
   ], 'QuickStart guide: ships dipoles with RP SMA plug. AP connector_label RP-SMA; mating jack from listed mating antenna plugs.');
   simpleExternal('Fortinet', 'FAP-U432F', ['2.4', '5'], [
-    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 11, rf_path_count: 11, path_groups: [] }
-  ], 'QuickStart guide: supports 11 external 5dBi 2.4/5GHz dual band omni antennas; N-Type antenna connector. Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas. Box lists 2.4/5/dual-band antennas without counts, so path_groups stay empty.');
+    { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 10, rf_path_count: 10,
+      path_groups: [
+        pathGroup('dual-band', 6, ['2.4', '5']),
+        pathGroup('five', 4, ['5'])
+      ] },
+    { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
+      connector_label: 'N-Type', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
+  ], 'QuickStart guide: supports 11 external N-Type antennas (Ant 11 BT/Zigbee is modeled as a separate iot-n port, so the Wi-Fi interface is Ant 1-10); box lists 2.4 GHz / 5 GHz / dual-band antennas without per-port counts (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a56c59a0-5d77-11ec-bdf2-fa163e15d75b/FortiAP-U432F-234F.pdf). Path map from FCC ID TVE-4111BBE0671 antenna table: Radio 1 Ant 1-4 dual-band 2.4/5; Radio 2 Ant 5-8 5 GHz only; Radio 3 Ant 9-10 dual-band 2.4/5; Ant 11 BT/Zigbee only (https://fccid.ai/m/e358d4780d8c23158e486aac0c45d598fc16771073d348f4f0554eecac6d8abf.pdf). Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas.');
   simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Tech specs: directional internal antennas plus external omni gains on 2.4/5 GHz. Connector family and count not stated on UI tech specs; left unpublished. Not an integrated-only model. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
+  ], 'Ubiquiti U7 Pro Outdoor datasheet: (2) RP-SMA connectors for optional external antennas; Antennas (1) Directional internal antenna (2) RP-SMA connectors for external antenna; external omni gains listed for 2.4/5 GHz only (6 GHz external dash): https://www.westbase.io/shop/files/0/2025/01/14/14/40/ME1AYDfH_Ubiquiti%20U7%20Pro%20Outdoor%20Datasheet.pdf (UniFi datasheet copy). Mating jack from the same datasheet product photo (two bottom ports with external threads). Tech specs page also lists external omni gains on 2.4/5 GHz: https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us.');
   simpleExternal('Ubiquiti', 'U7 Outdoor', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
   ], 'Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Mating jack from Ubiquiti Store U7 Outdoor product photo (two ports with external threads on the top edge): https://store.ui.com/us/en/products/u7-outdoor (cdn image https://cdn.ecomm.ui.com/products/62cc30b7-9559-480f-9668-b9edf40c0772/2707abf2-1d65-4c5f-86a9-03d5ca47069c.png).');
   simpleExternal('TP-Link Omada', 'EAP725-Outdoor', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Spec page: external omnidirectional antennas plus internal directional. Connector family and external port count not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])], mating: 'jack' }
+  ], 'Datasheet: internal directional plus detachable external omnidirectional antennas; auto-sensing internal/external modes (https://static.tp-link.com/upload/product-overview/2025/202509/20250926/Datasheet_EAP725-Outdoor%20v1.pdf). Connector family not stated on datasheet; left unpublished. QIG External Antenna Installation / Antenna Orientation: two top ports, both labeled 2.4/5 GHz; ports show external threads so mating jack (https://static.tp-link.com/upload/manual/2025/202511/20251104/7100002231_EAP725-Outdoor_120x110_IG%20[OmadaNewVI].pdf).');
   simpleExternal('TP-Link Omada', 'EAP668-Outdoor HD', ['2.4', '5'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 4, rf_path_count: 4,
       path_groups: [pathGroup('dual-band', 4, ['2.4', '5'])] }
   ], 'Omada product page: 4x External N-Type Omni Antennas (dual-band, included). Mating jack from EAP668-Outdoor HD Quick Installation Guide Hardware Overview / Package Contents figures (four ports with external threads): https://static.tp-link.com/upload/manual/2025/202502/20250226/7106511951_EAP668-Outdoor%20HD_IG_V1%EF%BC%88170x110%EF%BC%89.pdf.');
   simpleExternal('TP-Link Omada', 'EAP625-Outdoor HD', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
-      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Spec/datasheet: 2x external dual-band omni antennas, detachable. Connector family not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+      path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])], mating: 'jack' }
+  ], 'Datasheet: 2x detachable external dual-band omni antennas (https://static.tp-link.com/upload/product-overview/2023/202312/20231228/Datasheet_EAP625-Outdoor%20HD.pdf). Connector family not stated; left unpublished. Mating jack from EAP625-Outdoor HD QIG Antenna Installation figure (two top ports with external threads): https://static.tp-link.com/upload/manual/2026/202605/20260529/7100002797_EAP625-Outdoor%20HD_1.20_IG_140x120%EF%BC%88OmadaNewVI%EF%BC%89.pdf.');
   simpleExternal('TP-Link Omada', 'EAP603-Outdoor', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Datasheet: 2x external dual-band omnidirectional antennas. Connector family not stated on Omada datasheet/specs; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+  ], 'Datasheet: 2x external dual-band omnidirectional antennas; connector family not stated (https://static.tp-link.com/upload/product-overview/2025/202506/20250613/Datasheet_EAP603-Outdoor%20v1.pdf). QIG package contents show antennas already on the unit and do not list separate antennas or name a connector; port threads not clearly visible with antennas attached (https://static.tp-link.com/upload/manual/2025/202504/20250428/7106500052_EAP603-Outdoor_IG_140x120.pdf). Left unpublished; mating left null (no Plug listing / no clear port-thread photo). Not treated as integrated-only because the datasheet still calls them external antennas.');
 
-  simpleExternal('TP-Link Omada', 'EAP775-Outdoor', ['2.4', '5'], [
-    { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 2, rf_path_count: 2,
+  simpleExternal('TP-Link Omada', 'EAP775-Outdoor', ['2.4', '5', '6'], [
+    { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal. Connector family not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+  ], 'Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal omni/directional; Connector Type SMA, male Note: external antenna type (https://static.tp-link.com/upload/product-overview/2026/202609/20260915/Datasheet_EAP775-Outdoor%20v1.pdf). Antenna-side SMA male (standard SMA) => AP mating jack; connector_label SMA. QIG External Antenna Installation also shows two top ports with external threads (jack): https://static.tp-link.com/upload/manual/2026/202608/20260821/7100003408_EAP775-Outdoor_140x120_IG.pdf.');
   simpleExternal('Ubiquiti', 'U7 Industrial', ['2.4', '5'], [
     { interface_id: 'wifi-unknown', family: 'vendor-proprietary', variant: 'unpublished', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'Tech specs: directional internal (with optional reflectors) plus external omni antenna set. Connector family and count not stated on UI tech specs; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found.');
+  ], 'Tech specs: directional internal (with optional reflectors) plus external omni antenna set / Omni antenna set weight listed, but connector family and port count are not stated (https://techspecs.ui.com/unifi/wifi/u7-industrial). Unlike U7 Outdoor / U7 Pro Outdoor datasheets, no RP-SMA callout found on UI tech specs or store Technical section. Left unpublished; mating left null. Not integrated-only: external omni option is documented.');
   {
     const ap = findAp(aps, 'Extreme', 'AP3020X');
     const portsGuide = {
