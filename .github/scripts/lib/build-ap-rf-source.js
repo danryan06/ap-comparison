@@ -1859,9 +1859,9 @@ function buildProfiles(aps) {
       connector_label: 'N-Type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
   ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4GHz/5.0GHz, 1x 2.4GHz). Wi-Fi mating jack from Fortinet Antenna Portfolio N-Type Male FANT antennas (e.g. FANT-04ABGN-0606-O-N). IoT mating left null.');
   simpleExternal('Fortinet', 'FAP-233G', ['2.4', '5'], [
-    { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (detachable A1/A4 mounts with external threads / antenna fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf.');
+  ], 'FortiAP Series datasheet: Antenna Type Support RP-SMA (2 total) Dual Band Antenna (2); highlights 2 External RPSMA Connectors + 2 permanently attached: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG ships 2 detachable 2.4/5GHz dipoles and 2 non-detachable 2.4/5/6GHz; only detachable ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (A1/A4 mounts with external threads / fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf.');
   simpleExternal('Fortinet', 'FAP-432F', ['2.4', '5'], [
     { interface_id: 'wifi-n', family: 'n', connector_label: 'N-Type', mating: 'jack', connector_count: 6, rf_path_count: 6,
       path_groups: [
@@ -1870,8 +1870,8 @@ function buildProfiles(aps) {
       ] }
   ], 'QuickStart guide: 6x N-Type omni antennas ship (5x 2.4/5.0GHz, 1x 2.4GHz). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-8065-P-N (N-Type Male / N-male) install scheme for FAP-432F.');
   simpleExternal('Fortinet', 'FAP-433F', ['2.4', '5'], [
-    { interface_id: 'wifi-sma', family: 'sma', connector_label: 'SMA', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [] }
-  ], 'QuickStart guide lists external dipole antennas with SMA connectors but not the connector count or band map. connector_count 1 remains a schema placeholder; path_groups left empty. Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports.');
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [] }
+  ], 'FortiAP Series datasheet: FAP-433F has 5 External (RP-SMA) antennas / Antenna Type Support RP-SMA (5 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. connector_count 1 remains a schema placeholder; path_groups left empty (QSG does not state band map). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports.');
   simpleExternal('Fortinet', 'FAP-U433F', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 10, rf_path_count: 10,
       path_groups: [pathGroup('dual-band', 6, ['2.4', '5']), pathGroup('five', 4, ['5'])] }

@@ -6216,14 +6216,14 @@
           "integrated_antenna_groups": [],
           "external_interfaces": [
             {
-              "interface_id": "wifi-sma",
+              "interface_id": "wifi-rpsma",
               "purpose": "client_radio",
               "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
-                "family": "sma",
+                "family": "rp-sma",
                 "variant": null,
-                "connector_label": "SMA",
+                "connector_label": "RP-SMA",
                 "mating": "jack",
                 "orientation": null
               },
@@ -6268,7 +6268,7 @@
         "antenna_connectors": "2× SMA (detachable 2.4/5GHz dipoles) + 2× non-detachable 2.4/5/6GHz dipole antennas",
         "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg"
       },
-      "notes": "QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (detachable A1/A4 mounts with external threads / antenna fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf.",
+      "notes": "FortiAP Series datasheet: Antenna Type Support RP-SMA (2 total) Dual Band Antenna (2); highlights 2 External RPSMA Connectors + 2 permanently attached: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG ships 2 detachable 2.4/5GHz dipoles and 2 non-detachable 2.4/5/6GHz; only detachable ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (A1/A4 mounts with external threads / fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf.",
       "completeness": {
         "status": "complete",
         "missing": []
@@ -6785,14 +6785,14 @@
           "integrated_antenna_groups": [],
           "external_interfaces": [
             {
-              "interface_id": "wifi-sma",
+              "interface_id": "wifi-rpsma",
               "purpose": "client_radio",
               "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
-                "family": "sma",
+                "family": "rp-sma",
                 "variant": null,
-                "connector_label": "SMA",
+                "connector_label": "RP-SMA",
                 "mating": "jack",
                 "orientation": null
               },
@@ -6827,11 +6827,11 @@
         "antenna_connectors": "SMA (external dipole antennas)",
         "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg"
       },
-      "notes": "QuickStart guide lists external dipole antennas with SMA connectors but not the connector count or band map. connector_count 1 remains a schema placeholder; path_groups left empty. Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports.",
+      "notes": "FortiAP Series datasheet: FAP-433F has 5 External (RP-SMA) antennas / Antenna Type Support RP-SMA (5 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. connector_count 1 remains a schema placeholder; path_groups left empty (QSG does not state band map). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports.",
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-sma.path_groups"
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
         ]
       }
     },
