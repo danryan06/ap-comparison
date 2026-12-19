@@ -503,7 +503,7 @@ function buildProfiles(aps) {
     const ap = findAp(aps, 'Cambium', 'XE3-4TN');
     profiles.push(baseProfile(ap, {
       antenna_architecture: 'external_only',
-      notes: 'Wi-Fi N-type female from datasheet. GPS SMA mating jack from XE3-4TN Antenna Guide listing ANT-GPS-01 as SMA (M).',
+      notes: 'Wi-Fi label N-type per the XE3-4TN data sheet ("N-type Antenna Connectors"; it does not say female). Mating jack: the ordering lines pair N-female antennas with N-type M-to-M cables, which only join two jacks (https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf). GPS SMA mating jack from XE3-4TN Antenna Guide listing ANT-GPS-01 as SMA (M).',
       antenna_configurations: [
         config({
           active_bands: ['2.4', '5', '6'],
@@ -511,7 +511,7 @@ function buildProfiles(aps) {
             iface({
               interface_id: 'wifi-n',
               family: 'n',
-              connector_label: 'N-type female',
+              connector_label: 'N-type',
               mating: 'jack',
               connector_count: 6,
               rf_path_count: 6,
@@ -869,7 +869,7 @@ function buildProfiles(aps) {
           ]
         })
       ],
-      notes: 'Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC. Mating jack from Meraki/Cisco RP-TNC plug antennas listed for outdoor Meraki APs.'
+      notes: 'Meraki antenna FAQ: 4 client + scan + BLE on six RP-TNC. Mating jack: AccelTex ATS-03023 lists Meraki MR46E under Compatibility with Connector Type RPTNC Plug and 6 leads (https://www.hubbell.com/hubbell/en/products/2-45-ghz-810-dbi-6-element-indooroutdoor-patch-antenna-with-rptnc-v2/p/14675245).'
     }));
   }
   {
@@ -1887,12 +1887,12 @@ function buildProfiles(aps) {
         pathGroup('five', 4, ['5'])
       ] },
     { interface_id: 'iot-n', purpose: 'iot', requirement: 'not_part_of_wifi_antenna_solution', family: 'n',
-      connector_label: 'N-Type', mating: 'jack', connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
-  ], 'QuickStart guide: supports 11 external N-Type antennas (Ant 11 BT/Zigbee is modeled as a separate iot-n port, so the Wi-Fi interface is Ant 1-10); box lists 2.4 GHz / 5 GHz / dual-band antennas without per-port counts (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a56c59a0-5d77-11ec-bdf2-fa163e15d75b/FortiAP-U432F-234F.pdf). Path map from FCC ID TVE-4111BBE0671 antenna table: Radio 1 Ant 1-4 dual-band 2.4/5; Radio 2 Ant 5-8 5 GHz only; Radio 3 Ant 9-10 dual-band 2.4/5; Ant 11 BT/Zigbee only (https://fccid.ai/m/e358d4780d8c23158e486aac0c45d598fc16771073d348f4f0554eecac6d8abf.pdf). Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas.');
+      connector_label: 'N-Type', mating: null, connector_count: 1, rf_path_count: 1, path_groups: [pathGroup('ble-zigbee', 1, ['2.4'])] }
+  ], 'QuickStart guide: supports 11 external N-Type antennas (Ant 11 BT/Zigbee is modeled as a separate iot-n port, so the Wi-Fi interface is Ant 1-10; IoT port mating left null, no source settles it); box lists 2.4 GHz / 5 GHz / dual-band antennas without per-port counts (https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a56c59a0-5d77-11ec-bdf2-fa163e15d75b/FortiAP-U432F-234F.pdf). Path map from FCC ID TVE-4111BBE0671 antenna table: Radio 1 Ant 1-4 dual-band 2.4/5; Radio 2 Ant 5-8 5 GHz only; Radio 3 Ant 9-10 dual-band 2.4/5; Ant 11 BT/Zigbee only (https://fccid.ai/m/e358d4780d8c23158e486aac0c45d598fc16771073d348f4f0554eecac6d8abf.pdf). Mating jack from Fortinet Antenna Portfolio N-Type Male / N-Male FANT antennas.');
   simpleExternal('Ubiquiti', 'U7 Pro Outdoor', ['2.4', '5', '6'], [
-    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
+    { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: null, connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
-  ], 'Ubiquiti U7 Pro Outdoor datasheet: (2) RP-SMA connectors for optional external antennas; Antennas (1) Directional internal antenna (2) RP-SMA connectors for external antenna; external omni gains listed for 2.4/5 GHz only (6 GHz external dash): https://www.westbase.io/shop/files/0/2025/01/14/14/40/ME1AYDfH_Ubiquiti%20U7%20Pro%20Outdoor%20Datasheet.pdf (UniFi datasheet copy). Mating jack from the same datasheet product photo (two bottom ports with external threads). Tech specs page also lists external omni gains on 2.4/5 GHz: https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us.');
+  ], 'Ubiquiti U7 Pro Outdoor datasheet: (2) RP-SMA connectors for optional external antennas; Antennas (1) Directional internal antenna (2) RP-SMA connectors for external antenna; external omni gains listed for 2.4/5 GHz only (6 GHz external dash): https://www.westbase.io/shop/files/0/2025/01/14/14/40/ME1AYDfH_Ubiquiti%20U7%20Pro%20Outdoor%20Datasheet.pdf (UniFi datasheet copy). Mating left null: the datasheet photo does not show the port threads clearly (audit 2026-12-19). Tech specs page also lists external omni gains on 2.4/5 GHz: https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us.');
   simpleExternal('Ubiquiti', 'U7 Outdoor', ['2.4', '5'], [
     { interface_id: 'wifi-rpsma', family: 'rp-sma', connector_label: 'RP-SMA', mating: 'jack', connector_count: 2, rf_path_count: 2,
       path_groups: [pathGroup('dual-band', 2, ['2.4', '5'])] }
