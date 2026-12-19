@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "entries": {
   "allied-telesis-tq6403-gen2": "2026-12-17",
   "allied-telesis-tq6702e-gen2": "2026-12-17",
@@ -381,6 +381,11 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 154,
+   "title": "FILL B: settle mating for 16 remaining APs (draft)"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 153,
    "title": "Fill AP RF profile gaps; connector_label + mating (draft)"
   },
@@ -523,11 +528,6 @@
    "date": "2026-11-26",
    "sha": "b3fc88d",
    "title": "Show mount photos for in-box parts"
-  },
-  {
-   "date": "2026-11-25",
-   "pr": 123,
-   "title": "Vendor-only mount & accessory images (re-audit)"
   }
  ]
 }
