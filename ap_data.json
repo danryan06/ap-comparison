@@ -219,6 +219,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2025-08/ati-tq3403-qig-en.pdf",
+    "image_url": "images/allied-telesis/allied-telesis-tq3403.png",
     "dimensions": "200 x 210 x 45 mm (7.9 x 8.3 x 1.8 in)",
     "weight": "1.1 kg (2.43 lb)",
     "antenna_connectors": "None (internal omni-directional antennas)",
@@ -291,6 +292,7 @@
       "Zigbee"
     ],
     "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf",
+    "image_url": "images/allied-telesis/allied-telesis-tq7403.png",
     "dimensions": "200 x 210 x 45 mm (7.9 x 8.3 x 1.8 in) without external antennas; 270 x 210 x 160 mm (11 x 8.3 x 6.3 in) with external antennas",
     "weight": "1.2 kg (2.6 lb) with external antennas",
     "antenna_connectors": "External antenna connectors (count and type not stated); two 2.4GHz/5GHz dual band external antennas ship in the box",
@@ -369,6 +371,7 @@
     "form_factor": "Indoor",
     "radios_iot_features": [],
     "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/documents/installation-guides/ati-tq6602-ap_ig.pdf",
+    "image_url": "images/allied-telesis/allied-telesis-tq6602.png",
     "dimensions": "205 x 225 x 51 mm (8.07 x 8.86 x 2.01 in)",
     "weight": "1.6 kg (3.5 lb) without mounting bracket; 1.8 kg (4.0 lb) with mounting bracket",
     "antenna_connectors": "None (internal antennas)",
@@ -8460,6 +8463,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9162_Datasheet",
+    "image_url": "images/meraki/meraki-cw9162i.png",
     "dimensions": "200 x 200 x 44.45 mm (7.8 x 7.8 x 1.7 in)",
     "weight": "0.93 kg (2.05 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -8691,6 +8695,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9166_Datasheet",
+    "image_url": "images/meraki/meraki-cw9166d1.png",
     "dimensions": "241.3 x 241.3 x 57.9 mm (9.5 x 9.5 x 2.28 in)",
     "weight": "1.59 kg (3.50 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -8810,6 +8815,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR45_and_MR55_Datasheet",
+    "image_url": "images/meraki/meraki-mr55.png",
     "dimensions": "32.6 x 14.8 x 4.47 cm (12.83 x 5.54 x 1.76 in)",
     "weight": "1 kg (35.27 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -8844,6 +8850,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR45_and_MR55_Datasheet",
+    "image_url": "images/meraki/meraki-mr45.png",
     "dimensions": "30.6 x 12.84 x 4.426 cm (12.05 x 5.06 x 1.74 in)",
     "weight": "800 g (28.22 oz)",
     "antenna_connectors": "None (internal antennas)",
@@ -11007,6 +11014,7 @@
       "BLE/Zigbee"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
+    "image_url": "images/fortinet/fortinet-fap-231g.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "None (internal PIFA antennas, IPEX)",
@@ -11302,6 +11310,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
+    "image_url": "images/fortinet/fortinet-fap-433f.png",
     "dimensions": "not stated",
     "weight": "not stated",
     "antenna_connectors": "SMA (external dipole antennas)",
@@ -12905,6 +12914,7 @@
       "GNSS (L1/L5)"
     ],
     "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
+    "image_url": "images/juniper/juniper-ap66.jpg",
     "dimensions": "232 x 232 x 71 mm (9.13 x 9.13 x 2.80 in)",
     "weight": "2.36 kg (5.20 lb)",
     "antenna_connectors": "4× N-type (data radios)",
@@ -17104,6 +17114,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1361d.png",
     "dimensions": "243 x 243 x 85 mm (9.56 x 9.56 x 3.34 in)",
     "weight": "2500 g (5.51 lb)",
     "antenna_connectors": "None (internal directional antennas)",
@@ -17130,6 +17141,7 @@
       "Scanning radio"
     ],
     "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
+    "image_url": "images/alcatel-lucent/alcatel-lucent-ap1362.png",
     "dimensions": "243 x 243 x 85 mm (9.56 x 9.56 x 3.34 in)",
     "weight": "2684 g (5.91 lb)",
     "antenna_connectors": "6× N-type female (ANT0-ANT3 5 GHz, ANT4-ANT5 2.4 GHz), integrated 6KA lightning protection",
@@ -19456,6 +19468,7 @@
       "Scanning radio (sensor mode)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810",
+    "image_url": "images/extreme/extreme-ap360e.png",
     "dimensions": "190 x 145 x 50 mm (7.4 x 5.7 x 1.9 in)",
     "weight": "estimate 1.0 kg (2.2 lb)",
     "antenna_connectors": "5× N-type",
@@ -19638,6 +19651,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/515beaa815014f54ad9f0fd1727aaadf?v=0a83c82f",
+    "image_url": "images/extreme/extreme-ap460c.png",
     "dimensions": "237.6 x 237.6 x 72.5 mm (9.4 x 9.4 x 2.9 in)",
     "weight": "1.8 kg (3.9 lb)",
     "antenna_connectors": "None (internal antennas)",
@@ -19686,6 +19700,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/515beaa815014f54ad9f0fd1727aaadf?v=0a83c82f",
+    "image_url": "images/extreme/extreme-ap460s6c.png",
     "dimensions": "237.6 x 237.6 x 90 mm (9.4 x 9.4 x 3.5 in)",
     "weight": "1.8 kg (4 lb)",
     "antenna_connectors": "None (internal 60° sector antennas)",
@@ -19734,6 +19749,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/515beaa815014f54ad9f0fd1727aaadf?v=0a83c82f",
+    "image_url": "images/extreme/extreme-ap460s12c.png",
     "dimensions": "237.6 x 237.6 x 90 mm (9.4 x 9.4 x 3.5 in)",
     "weight": "1.8 kg (4 lb)",
     "antenna_connectors": "None (internal 120° sector antennas)",
@@ -19909,6 +19925,7 @@
       "BLE"
     ],
     "datasheet_url": "https://documentation.extremenetworks.com/wireless/AP_Guides/9035992-02_RevAA_ExtremeMobility_AP505i_Installation_Guide.pdf",
+    "image_url": "images/extreme/extreme-ap505i.png",
     "dimensions": "210 x 210 x 48 mm (8.26 x 8.26 x 1.89 in)",
     "weight": "3.21 lb",
     "antenna_connectors": "None (internal antennas)",
@@ -19967,6 +19984,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://documentation.extremenetworks.com/wireless/AP_Guides/AP560i/downloads/AP560i_Installation_Guide.pdf",
+    "image_url": "images/extreme/extreme-ap560i.png",
     "dimensions": "288 x 254 x 75 mm (11.3 x 10 x 2.9 in)",
     "weight": "4.08 kg (8.99 lb)",
     "antenna_connectors": "None (internal antennas: eight Wi-Fi, one BLE)",
@@ -19998,6 +20016,7 @@
       "Scanning radio (sensor)"
     ],
     "datasheet_url": "https://documentation.extremenetworks.com/wireless/AP_Guides/AP560h/GUID-3E72A856-4EB0-440B-9E44-4D91BBF2D54A.shtml",
+    "image_url": "images/extreme/extreme-ap560h.png",
     "dimensions": "288 x 481 x 88 mm (11.3 x 18.9 x 3.5 in)",
     "weight": "4.77 kg (10.5 lb)",
     "antenna_connectors": "None (two software selectable internal 30 degree and 70 degree directional antennas)",
